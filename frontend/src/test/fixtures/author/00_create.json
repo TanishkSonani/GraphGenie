@@ -1,0 +1,64 @@
+{
+  "run_id": "run-de2b4293e1",
+  "task_id": "task-bd4b00d2dc",
+  "journey": "author",
+  "state": "Ready",
+  "steps": [
+    {
+      "agent": "Conversation / Intake",
+      "state": "Ready",
+      "title": "Workspace created",
+      "summary": "Authoring journey initialized. Awaiting study data.",
+      "started_at": "2026-08-16T20:24:55.614575+00:00",
+      "finished_at": "2026-08-16T20:24:55.614579+00:00",
+      "artifacts": []
+    }
+  ],
+  "task_context": {
+    "task_id": "task-bd4b00d2dc",
+    "journey": "author",
+    "study_id": null,
+    "user_objective": "Create a publication-ready figure showing longitudinal treatment response over time and summarize the evidence.",
+    "audience": null,
+    "output_type": null,
+    "publication_target": null,
+    "selected_sop_ids": [],
+    "pending_clarifications": [],
+    "resolved_clarifications": [],
+    "created_at": "2026-08-16T20:24:55.614418+00:00"
+  },
+  "study_context": null,
+  "data_profiles": [],
+  "evidence": null,
+  "analysis_plan": null,
+  "figures": [],
+  "tables": [],
+  "sections": [],
+  "findings": [],
+  "recommendations": [],
+  "approvals": [],
+  "audit": [
+    {
+      "event_id": "evt-c7072c8d4d",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "intake",
+      "action": "journey_started",
+      "detail": {
+        "journey": "author",
+        "study_id": null
+      },
+      "timestamp": "2026-08-16T20:24:55.614514+00:00"
+    }
+  ],
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Started a new **Authoring** workspace. I'll help you create evidence-grounded figures, tables and narrative — without assuming any scientific definitions. Upload your study datasets or load the synthetic demo to begin.",
+      "timestamp": "2026-08-16T20:24:55.614543+00:00",
+      "cards": [],
+      "agent": "Conversation / Intake"
+    }
+  ],
+  "pending_clarifications": [],
+  "completed": false
+}

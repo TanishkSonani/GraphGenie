@@ -1,0 +1,4 @@
+Study_ID,Visit_Name,Cohort,Analysis_N,Mean_Change,SD_Change,Responder_Rate_Pct,Endpoint_Name,Interpretation_Note
+SYN-GNEM-016,Month 18,Cohort A,40,1.01,2.2,2.5,Synthetic Functional Change Endpoint,Descriptive; no inferential claim intended
+SYN-GNEM-016,Month 18,Cohort B,39,1.69,1.59,5.1,Synthetic Functional Change Endpoint,Descriptive; no inferential claim intended
+SYN-GNEM-016,Month 18,Cohort C,38,3.18,1.91,18.4,Synthetic Functional Change Endpoint,Descriptive; no inferential claim intended

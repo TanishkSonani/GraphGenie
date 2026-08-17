@@ -1,0 +1,8 @@
+Document_ID,Title,Document_Type,Reason_Selected
+SOP-001,Clinical Figure Authoring SOP (Synthetic),SOP,Figure specification & error-bar rules
+SOP-002,Report Review and Traceability SOP (Synthetic),SOP,Independent assurance & data integrity
+SOP-003,Statistical Graphic Selection Guidance (Synthetic),Standard,Chart type & misleading encoding
+SOP-004,Publication Readiness Standard (Synthetic),Standard,Publication-ready criteria & open findings
+STD-005,Visual Design Standard (Synthetic),Standard,"Labels, units, legend, accessibility"
+GUIDE-006,Scientific Data-to-Insight Guidance (Synthetic),Guidance,Causal vs association language
+SOP-011,Cross-Content Consistency SOP (Synthetic),SOP,Figure vs table vs narrative consistency

@@ -1,0 +1,3020 @@
+{
+  "run_id": "run-de2b4293e1",
+  "task_id": "task-bd4b00d2dc",
+  "journey": "author",
+  "state": "Approved",
+  "steps": [
+    {
+      "agent": "Conversation / Intake",
+      "state": "Ready",
+      "title": "Workspace created",
+      "summary": "Authoring journey initialized. Awaiting study data.",
+      "started_at": "2026-08-16T20:24:55.614575+00:00",
+      "finished_at": "2026-08-16T20:24:55.614579+00:00",
+      "artifacts": []
+    },
+    {
+      "agent": "Data Profiling & Quality",
+      "state": "Processing",
+      "title": "Data loaded & profiled",
+      "summary": "10 datasets profiled; row counts, schema, missing values, duplicates and units captured.",
+      "started_at": "2026-08-16T20:24:55.887594+00:00",
+      "finished_at": "2026-08-16T20:24:55.887603+00:00",
+      "artifacts": [
+        "study_metadata (14 rows)",
+        "data_dictionary (9 rows)",
+        "demographics (120 rows)",
+        "treatment_exposure (120 rows)",
+        "visits (583 rows)",
+        "functional_assessments (583 rows)",
+        "efficacy_endpoints (583 rows)",
+        "biomarker_results (583 rows)",
+        "adverse_events (87 rows)",
+        "statistical_outputs (3 rows)"
+      ]
+    },
+    {
+      "agent": "Study Context",
+      "state": "Needs Your Input",
+      "title": "Study context requires confirmation",
+      "summary": "Population, primary endpoint and statistical method are ambiguous and must be confirmed by the user.",
+      "started_at": "2026-08-16T20:24:55.888650+00:00",
+      "finished_at": "2026-08-16T20:24:55.888663+00:00",
+      "artifacts": [
+        "analysis_population",
+        "primary_endpoint",
+        "statistical_method"
+      ]
+    },
+    {
+      "agent": "Evidence / RAG",
+      "state": "Needs Your Input",
+      "title": "Select applicable SOPs",
+      "summary": "Candidate SOPs retrieved from the Knowledge Base; user must select.",
+      "started_at": "2026-08-16T20:24:55.929433+00:00",
+      "finished_at": "2026-08-16T20:24:55.929443+00:00",
+      "artifacts": [
+        "SOP-001",
+        "SOP-002",
+        "SOP-003",
+        "SOP-004",
+        "STD-005",
+        "GUIDE-006",
+        "SOP-011"
+      ]
+    },
+    {
+      "agent": "Evidence / RAG",
+      "state": "Ready",
+      "title": "Standards selected",
+      "summary": "3 SOPs/standards selected: SOP-001, STD-005, GUIDE-006",
+      "started_at": "2026-08-16T20:24:55.942639+00:00",
+      "finished_at": "2026-08-16T20:24:55.942646+00:00",
+      "artifacts": [
+        "SOP-001",
+        "STD-005",
+        "GUIDE-006"
+      ]
+    },
+    {
+      "agent": "Analysis",
+      "state": "Processing",
+      "title": "Analysis plan proposed",
+      "summary": "Endpoint=Synthetic Functional Change Endpoint; cohorts=['Cohort A', 'Cohort B', 'Cohort C']; method=Descriptive (mean ± SD, no inferential claim)",
+      "started_at": "2026-08-16T20:24:55.993967+00:00",
+      "finished_at": "2026-08-16T20:24:55.993972+00:00",
+      "artifacts": [
+        "3 deterministic calculations"
+      ]
+    },
+    {
+      "agent": "Visualization & Authoring",
+      "state": "Processing",
+      "title": "Figure, table & narrative authored",
+      "summary": "line rendered from FigureSpec; 3 evidence-grounded claims.",
+      "started_at": "2026-08-16T20:24:55.995850+00:00",
+      "finished_at": "2026-08-16T20:24:55.995854+00:00",
+      "artifacts": [
+        "Longitudinal Functional Response by Cohort (Synthetic)",
+        "Month 18 Functional Endpoint Summary by Cohort (Synthetic)"
+      ]
+    },
+    {
+      "agent": "Recommendation / Remediation",
+      "state": "Awaiting Approval",
+      "title": "Recommendations ready; awaiting human approval",
+      "summary": "0 recommendation(s); 0 open findings.",
+      "started_at": "2026-08-16T20:24:55.995965+00:00",
+      "finished_at": "2026-08-16T20:24:55.995970+00:00",
+      "artifacts": []
+    },
+    {
+      "agent": "Human Approval Gate",
+      "state": "Approved",
+      "title": "Human approval recorded",
+      "summary": "decision=approved; publication_ready=True",
+      "started_at": "2026-08-16T20:24:56.011721+00:00",
+      "finished_at": "2026-08-16T20:24:56.011727+00:00",
+      "artifacts": [
+        "appr-d59e7f6227"
+      ]
+    }
+  ],
+  "task_context": {
+    "task_id": "task-bd4b00d2dc",
+    "journey": "author",
+    "study_id": null,
+    "user_objective": "Create a publication-ready figure showing longitudinal treatment response over time and summarize the evidence.",
+    "audience": null,
+    "output_type": null,
+    "publication_target": null,
+    "selected_sop_ids": [
+      "SOP-001",
+      "STD-005",
+      "GUIDE-006"
+    ],
+    "pending_clarifications": [],
+    "resolved_clarifications": [
+      {
+        "question_id": "q_population",
+        "question": "The dataset contains all enrolled synthetic subjects (N=120) but the analysis population is not defined in the source metadata. Which analysis population should be used?",
+        "field": "analysis_population",
+        "options": [
+          "All enrolled (N=120)",
+          "Month-18 analysis set (N=117)",
+          "Per-cohort Month-18 (40/39/38)"
+        ],
+        "allow_multi": false,
+        "required": true,
+        "rationale": "The study metadata explicitly leaves the analysis population to be confirmed; GraphGenie will not assume it."
+      },
+      {
+        "question_id": "q_endpoint",
+        "question": "Two endpoints are present (functional change, biomarker). Which endpoint should be treated as the primary visualization target?",
+        "field": "primary_endpoint",
+        "options": [
+          "Synthetic Functional Change Endpoint",
+          "Synthetic Biomarker"
+        ],
+        "allow_multi": false,
+        "required": true,
+        "rationale": "The primary endpoint is not prescribed by the dataset; the user must confirm it."
+      },
+      {
+        "question_id": "q_method",
+        "question": "Which statistical basis should the figure and summary use?",
+        "field": "statistical_method",
+        "options": [
+          "Descriptive (mean ± SD, no inferential claim)",
+          "Descriptive with 95% CI",
+          "Inferential (requires pre-specified method)"
+        ],
+        "allow_multi": false,
+        "required": true,
+        "rationale": "The statistical method is not specified; selecting inferential without a pre-specified method would be an unsupported assumption."
+      }
+    ],
+    "created_at": "2026-08-16T20:24:55.614418+00:00"
+  },
+  "study_context": {
+    "study_id": "SYN-GNEM-016",
+    "study_title": "UX016 GNE Myopathy Demonstration Study — Synthetic Data",
+    "study_version": "DEMO-1.0",
+    "population": "Month-18 analysis set (N=117)",
+    "analysis_population_n": 117,
+    "population_confirmed": true,
+    "cohorts": [
+      "Cohort A",
+      "Cohort B",
+      "Cohort C"
+    ],
+    "timepoints": [
+      "Baseline",
+      "Month 3",
+      "Month 6",
+      "Month 12",
+      "Month 18"
+    ],
+    "endpoints": [
+      {
+        "name": "Synthetic Functional Change Endpoint",
+        "unit": "score_0_100",
+        "direction": "higher_better",
+        "is_primary": true,
+        "definition": null,
+        "confirmed_by_user": true
+      },
+      {
+        "name": "Synthetic Biomarker",
+        "unit": "Synthetic Biomarker Units",
+        "direction": null,
+        "is_primary": false,
+        "definition": null,
+        "confirmed_by_user": false
+      }
+    ],
+    "primary_endpoint": "Synthetic Functional Change Endpoint",
+    "statistical_method": "Descriptive (mean ± SD, no inferential claim)",
+    "statistical_method_confirmed": true,
+    "notes": null,
+    "ambiguity_flags": [
+      "Analysis population not defined in source metadata.",
+      "Primary endpoint not prescribed in source metadata.",
+      "Statistical method not specified."
+    ]
+  },
+  "data_profiles": [
+    {
+      "dataset_id": "ds-73ba28187e",
+      "dataset_name": "study_metadata",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.638769+00:00",
+      "row_count": 14,
+      "column_count": 2,
+      "columns": [
+        {
+          "name": "Field",
+          "dtype": "str",
+          "non_null": 14,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 14,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "Study_ID",
+            "Study_Title",
+            "Study_Version"
+          ]
+        },
+        {
+          "name": "Value",
+          "dtype": "str",
+          "non_null": 14,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 14,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "SYN-GNEM-016",
+            "UX016 GNE Myopathy Demonstration Study — Synthetic Data",
+            "DEMO-1.0"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {},
+      "categorical_labels": {
+        "Field": [
+          "Study_ID",
+          "Study_Title",
+          "Study_Version",
+          "Data_Status",
+          "Scenario",
+          "Important_Note",
+          "Intended_Use",
+          "Analysis_Population",
+          "Primary_Endpoint_Definition",
+          "Functional_Endpoint_Unit",
+          "Biomarker_Unit",
+          "Visit_Schedule",
+          "Cohorts",
+          "Source"
+        ],
+        "Value": [
+          "SYN-GNEM-016",
+          "UX016 GNE Myopathy Demonstration Study — Synthetic Data",
+          "DEMO-1.0",
+          "Synthetic / Illustrative / Demo only",
+          "Substrate replacement therapy for potential treatment of GNE myopathy",
+          "All subject-level values are fabricated and are not real clinical observations.",
+          "GraphGenie authoring, review, RAG-grounded validation and demo workflows",
+          "To be confirmed by user in GraphGenie; dataset contains all enrolled synthetic subjects",
+          "Not prescribed by this dataset; GraphGenie must ask user to confirm intended endpoint",
+          "Synthetic score, 0-100",
+          "Synthetic Biomarker Units",
+          "Baseline, Month 3, Month 6, Month 12, Month 18",
+          "Cohort A, Cohort B, Cohort C",
+          "User-requested synthetic PoC dataset"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-fe6beb5069",
+      "dataset_name": "data_dictionary",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.658308+00:00",
+      "row_count": 9,
+      "column_count": 7,
+      "columns": [
+        {
+          "name": "Dataset",
+          "dtype": "str",
+          "non_null": 9,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 7,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Demographics",
+            "Treatment",
+            "Visits"
+          ]
+        },
+        {
+          "name": "Field",
+          "dtype": "str",
+          "non_null": 9,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 9,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "Subject_ID",
+            "Cohort",
+            "Age_Years"
+          ]
+        },
+        {
+          "name": "Definition",
+          "dtype": "str",
+          "non_null": 9,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 9,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "Synthetic participant identifier",
+            "Synthetic treatment cohort",
+            "Age at enrollment"
+          ]
+        },
+        {
+          "name": "Type",
+          "dtype": "str",
+          "non_null": 9,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "string",
+            "categorical",
+            "numeric"
+          ]
+        },
+        {
+          "name": "Unit",
+          "dtype": "str",
+          "non_null": 5,
+          "null_count": 4,
+          "null_pct": 44.44,
+          "unique_count": 5,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "years",
+            "demo units",
+            "0-100 score"
+          ]
+        },
+        {
+          "name": "Required",
+          "dtype": "str",
+          "non_null": 9,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 2,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "name": "Notes",
+          "dtype": "str",
+          "non_null": 9,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 9,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "No real identifiers",
+            "Requires user confirmation in workflow",
+            "Synthetic"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 4,
+      "units": {},
+      "categorical_labels": {
+        "Dataset": [
+          "Demographics",
+          "Treatment",
+          "Visits",
+          "Functional",
+          "Efficacy",
+          "Biomarker",
+          "Safety"
+        ],
+        "Field": [
+          "Subject_ID",
+          "Cohort",
+          "Age_Years",
+          "Dose_Level",
+          "Visit_Name",
+          "Function_Score",
+          "Change_From_Baseline",
+          "Biomarker_Value",
+          "Event_Term"
+        ],
+        "Definition": [
+          "Synthetic participant identifier",
+          "Synthetic treatment cohort",
+          "Age at enrollment",
+          "Synthetic relative exposure indicator",
+          "Scheduled study visit",
+          "Synthetic continuous functional score",
+          "Synthetic change in functional endpoint",
+          "Synthetic biomarker measurement",
+          "Synthetic adverse-event term"
+        ],
+        "Type": [
+          "string",
+          "categorical",
+          "numeric"
+        ],
+        "Unit": [
+          "years",
+          "demo units",
+          "0-100 score",
+          "score units",
+          "Synthetic Biomarker Units"
+        ],
+        "Required": [
+          "Yes",
+          "No"
+        ],
+        "Notes": [
+          "No real identifiers",
+          "Requires user confirmation in workflow",
+          "Synthetic",
+          "Not a real clinical dose",
+          "Synthetic schedule",
+          "Not a validated clinical scale",
+          "Derived deterministically from synthetic data",
+          "Not a real assay",
+          "Illustrative only"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-0b7719eec6",
+      "dataset_name": "demographics",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.684790+00:00",
+      "row_count": 120,
+      "column_count": 7,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 120,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Age_Years",
+          "dtype": "int64",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 38,
+          "unit": "years",
+          "is_candidate_key": false,
+          "sample_values": [
+            "26",
+            "25",
+            "33"
+          ]
+        },
+        {
+          "name": "Sex",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 2,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Female",
+            "Male"
+          ]
+        },
+        {
+          "name": "Disease_Duration_Years",
+          "dtype": "float64",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 84,
+          "unit": "years",
+          "is_candidate_key": false,
+          "sample_values": [
+            15.1,
+            12.9,
+            12.4
+          ]
+        },
+        {
+          "name": "Enrollment_Status",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Enrolled"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {
+        "Age_Years": "years",
+        "Disease_Duration_Years": "years"
+      },
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Sex": [
+          "Female",
+          "Male"
+        ],
+        "Enrollment_Status": [
+          "Enrolled"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-7483b9cfe0",
+      "dataset_name": "treatment_exposure",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.703145+00:00",
+      "row_count": 120,
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 120,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Treatment_Date",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 56,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "2025-03-10 00:00:00",
+            "2025-02-14 00:00:00",
+            "2025-03-08 00:00:00"
+          ]
+        },
+        {
+          "name": "Route",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "IV"
+          ]
+        },
+        {
+          "name": "Product_Lot",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 26,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "LOT-110",
+            "LOT-121",
+            "LOT-108"
+          ]
+        },
+        {
+          "name": "Treatment_Status",
+          "dtype": "str",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Completed"
+          ]
+        },
+        {
+          "name": "Dose_Level_Demo",
+          "dtype": "float64",
+          "non_null": 120,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            1.3,
+            1.83,
+            2.27
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {},
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Treatment_Date": [
+          "2025-03-10 00:00:00",
+          "2025-02-14 00:00:00",
+          "2025-03-08 00:00:00",
+          "2025-01-20 00:00:00",
+          "2025-03-22 00:00:00",
+          "2025-02-11 00:00:00",
+          "2025-02-26 00:00:00",
+          "2025-03-13 00:00:00",
+          "2025-02-05 00:00:00",
+          "2025-03-17 00:00:00",
+          "2025-03-16 00:00:00",
+          "2025-01-18 00:00:00",
+          "2025-02-13 00:00:00",
+          "2025-01-30 00:00:00",
+          "2025-02-28 00:00:00",
+          "2025-02-21 00:00:00",
+          "2025-01-14 00:00:00",
+          "2025-01-25 00:00:00",
+          "2025-01-21 00:00:00",
+          "2025-03-14 00:00:00"
+        ],
+        "Route": [
+          "IV"
+        ],
+        "Product_Lot": [
+          "LOT-110",
+          "LOT-121",
+          "LOT-108",
+          "LOT-102",
+          "LOT-113",
+          "LOT-122",
+          "LOT-120",
+          "LOT-116",
+          "LOT-104",
+          "LOT-112",
+          "LOT-107",
+          "LOT-115",
+          "LOT-106",
+          "LOT-119",
+          "LOT-105",
+          "LOT-114",
+          "LOT-109",
+          "LOT-111",
+          "LOT-100",
+          "LOT-125"
+        ],
+        "Treatment_Status": [
+          "Completed"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-3fec0099b6",
+      "dataset_name": "visits",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.723079+00:00",
+      "row_count": 583,
+      "column_count": 5,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 120,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Baseline",
+            "Month 3",
+            "Month 6"
+          ]
+        },
+        {
+          "name": "Visit_Month",
+          "dtype": "int64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": "months",
+          "is_candidate_key": false,
+          "sample_values": [
+            "0",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "name": "Visit_Date",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 276,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "2025-03-10 00:00:00",
+            "2025-06-08 00:00:00",
+            "2025-09-06 00:00:00"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {
+        "Visit_Month": "months"
+      },
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Visit_Name": [
+          "Baseline",
+          "Month 3",
+          "Month 6",
+          "Month 12",
+          "Month 18"
+        ],
+        "Visit_Date": [
+          "2025-03-10 00:00:00",
+          "2025-06-08 00:00:00",
+          "2025-09-06 00:00:00",
+          "2026-03-05 00:00:00",
+          "2026-09-01 00:00:00",
+          "2025-02-14 00:00:00",
+          "2025-05-15 00:00:00",
+          "2025-08-13 00:00:00",
+          "2026-02-09 00:00:00",
+          "2026-08-08 00:00:00",
+          "2025-03-08 00:00:00",
+          "2025-06-06 00:00:00",
+          "2025-09-04 00:00:00",
+          "2026-03-03 00:00:00",
+          "2026-08-30 00:00:00",
+          "2025-01-20 00:00:00",
+          "2025-04-20 00:00:00",
+          "2025-07-19 00:00:00",
+          "2026-01-15 00:00:00",
+          "2026-07-14 00:00:00"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-2fabf77d94",
+      "dataset_name": "functional_assessments",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.759852+00:00",
+      "row_count": 583,
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 120,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            "Baseline",
+            "Month 3",
+            "Month 6"
+          ]
+        },
+        {
+          "name": "Visit_Month",
+          "dtype": "int64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            "0",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "name": "Function_Score",
+          "dtype": "float64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 536,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            68.92,
+            70.59,
+            72.97
+          ]
+        },
+        {
+          "name": "Change_From_Baseline",
+          "dtype": "float64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 394,
+          "unit": "score_0_100",
+          "is_candidate_key": false,
+          "sample_values": [
+            0.72,
+            2.39,
+            4.77
+          ]
+        },
+        {
+          "name": "Unit",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "score_0_100"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {
+        "Subject_ID": "score_0_100",
+        "Study_ID": "score_0_100",
+        "Cohort": "score_0_100",
+        "Visit_Name": "score_0_100",
+        "Visit_Month": "score_0_100",
+        "Function_Score": "score_0_100",
+        "Change_From_Baseline": "score_0_100"
+      },
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Visit_Name": [
+          "Baseline",
+          "Month 3",
+          "Month 6",
+          "Month 12",
+          "Month 18"
+        ],
+        "Unit": [
+          "score_0_100"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-47970e6a91",
+      "dataset_name": "efficacy_endpoints",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.806022+00:00",
+      "row_count": 583,
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 120,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Baseline",
+            "Month 3",
+            "Month 6"
+          ]
+        },
+        {
+          "name": "Visit_Month",
+          "dtype": "int64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": "months",
+          "is_candidate_key": false,
+          "sample_values": [
+            "0",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "name": "Change_From_Baseline",
+          "dtype": "float64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 394,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            0.72,
+            2.39,
+            4.77
+          ]
+        },
+        {
+          "name": "Responder_5pt",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 2,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "No",
+            "Yes"
+          ]
+        },
+        {
+          "name": "Endpoint_Name",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Synthetic Functional Change Endpoint"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {
+        "Visit_Month": "months"
+      },
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Visit_Name": [
+          "Baseline",
+          "Month 3",
+          "Month 6",
+          "Month 12",
+          "Month 18"
+        ],
+        "Responder_5pt": [
+          "No",
+          "Yes"
+        ],
+        "Endpoint_Name": [
+          "Synthetic Functional Change Endpoint"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-65bfdfae21",
+      "dataset_name": "biomarker_results",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.833935+00:00",
+      "row_count": 583,
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 120,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            "S001",
+            "S002",
+            "S003"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            "Baseline",
+            "Month 3",
+            "Month 6"
+          ]
+        },
+        {
+          "name": "Visit_Month",
+          "dtype": "int64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 5,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            "0",
+            "3",
+            "6"
+          ]
+        },
+        {
+          "name": "Biomarker_Value",
+          "dtype": "float64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 541,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            58.14,
+            57.28,
+            59.28
+          ]
+        },
+        {
+          "name": "Change_From_Baseline",
+          "dtype": "float64",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 503,
+          "unit": "Synthetic Biomarker Units",
+          "is_candidate_key": false,
+          "sample_values": [
+            1.74,
+            0.88,
+            2.88
+          ]
+        },
+        {
+          "name": "Unit",
+          "dtype": "str",
+          "non_null": 583,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Synthetic Biomarker Units"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {
+        "Subject_ID": "Synthetic Biomarker Units",
+        "Study_ID": "Synthetic Biomarker Units",
+        "Cohort": "Synthetic Biomarker Units",
+        "Visit_Name": "Synthetic Biomarker Units",
+        "Visit_Month": "Synthetic Biomarker Units",
+        "Biomarker_Value": "Synthetic Biomarker Units",
+        "Change_From_Baseline": "Synthetic Biomarker Units"
+      },
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Visit_Name": [
+          "Baseline",
+          "Month 3",
+          "Month 6",
+          "Month 12",
+          "Month 18"
+        ],
+        "Unit": [
+          "Synthetic Biomarker Units"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-ca6d86a5b9",
+      "dataset_name": "adverse_events",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.859089+00:00",
+      "row_count": 87,
+      "column_count": 10,
+      "columns": [
+        {
+          "name": "Subject_ID",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 69,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "S001",
+            "S003",
+            "S006"
+          ]
+        },
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Event_ID",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 87,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "AE-S001-1",
+            "AE-S003-1",
+            "AE-S003-2"
+          ]
+        },
+        {
+          "name": "Event_Date",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 78,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "2025-03-11 00:00:00",
+            "2025-09-05 00:00:00",
+            "2025-09-09 00:00:00"
+          ]
+        },
+        {
+          "name": "Event_Term",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 6,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Nausea",
+            "Headache",
+            "Fatigue"
+          ]
+        },
+        {
+          "name": "Severity",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Mild",
+            "Severe",
+            "Moderate"
+          ]
+        },
+        {
+          "name": "Relationship",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Probably related",
+            "Possibly related",
+            "Unrelated"
+          ]
+        },
+        {
+          "name": "Serious",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "No"
+          ]
+        },
+        {
+          "name": "Outcome",
+          "dtype": "str",
+          "non_null": 87,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 2,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Resolved",
+            "Ongoing"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {},
+      "categorical_labels": {
+        "Subject_ID": [
+          "S001",
+          "S003",
+          "S006",
+          "S007",
+          "S008",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S016",
+          "S018",
+          "S022",
+          "S023",
+          "S026",
+          "S027",
+          "S028",
+          "S032",
+          "S034",
+          "S035",
+          "S037"
+        ],
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Event_ID": [
+          "AE-S001-1",
+          "AE-S003-1",
+          "AE-S003-2",
+          "AE-S006-1",
+          "AE-S007-1",
+          "AE-S008-1",
+          "AE-S011-1",
+          "AE-S012-1",
+          "AE-S013-1",
+          "AE-S014-1",
+          "AE-S016-1",
+          "AE-S018-1",
+          "AE-S022-1",
+          "AE-S023-1",
+          "AE-S026-1",
+          "AE-S026-2",
+          "AE-S027-1",
+          "AE-S028-1",
+          "AE-S032-1",
+          "AE-S034-1"
+        ],
+        "Event_Date": [
+          "2025-03-11 00:00:00",
+          "2025-09-05 00:00:00",
+          "2025-09-09 00:00:00",
+          "2026-02-10 00:00:00",
+          "2025-06-05 00:00:00",
+          "2025-03-20 00:00:00",
+          "2025-04-23 00:00:00",
+          "2025-03-18 00:00:00",
+          "2025-07-25 00:00:00",
+          "2025-03-15 00:00:00",
+          "2025-05-17 00:00:00",
+          "2025-04-09 00:00:00",
+          "2026-01-16 00:00:00",
+          "2025-09-20 00:00:00",
+          "2025-08-06 00:00:00",
+          "2025-04-24 00:00:00",
+          "2025-06-03 00:00:00",
+          "2025-08-02 00:00:00",
+          "2025-01-25 00:00:00",
+          "2025-07-23 00:00:00"
+        ],
+        "Event_Term": [
+          "Nausea",
+          "Headache",
+          "Fatigue",
+          "Injection-site discomfort",
+          "Upper respiratory infection",
+          "Muscle discomfort"
+        ],
+        "Severity": [
+          "Mild",
+          "Severe",
+          "Moderate"
+        ],
+        "Relationship": [
+          "Probably related",
+          "Possibly related",
+          "Unrelated"
+        ],
+        "Serious": [
+          "No"
+        ],
+        "Outcome": [
+          "Resolved",
+          "Ongoing"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-bf56471b77",
+      "dataset_name": "statistical_outputs",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "authoring_demo",
+      "timestamp": "2026-08-16T20:24:55.887296+00:00",
+      "row_count": 3,
+      "column_count": 9,
+      "columns": [
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Month 18"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Analysis_N",
+          "dtype": "int64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "40",
+            "39",
+            "38"
+          ]
+        },
+        {
+          "name": "Mean_Change",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            1.01,
+            1.69,
+            3.18
+          ]
+        },
+        {
+          "name": "SD_Change",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            2.2,
+            1.59,
+            1.91
+          ]
+        },
+        {
+          "name": "Responder_Rate_Pct",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            2.5,
+            5.1,
+            18.4
+          ]
+        },
+        {
+          "name": "Endpoint_Name",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Synthetic Functional Change Endpoint"
+          ]
+        },
+        {
+          "name": "Interpretation_Note",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Descriptive; no inferential claim intended"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 0,
+      "units": {},
+      "categorical_labels": {
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Visit_Name": [
+          "Month 18"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Endpoint_Name": [
+          "Synthetic Functional Change Endpoint"
+        ],
+        "Interpretation_Note": [
+          "Descriptive; no inferential claim intended"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    }
+  ],
+  "evidence": {
+    "evidence_id": "ev-a10ca01b68",
+    "citations": [],
+    "selected_sop_ids": [
+      "SOP-001",
+      "STD-005",
+      "GUIDE-006"
+    ],
+    "candidate_sop_ids": [
+      "SOP-001",
+      "SOP-002",
+      "SOP-003",
+      "SOP-004",
+      "STD-005",
+      "GUIDE-006",
+      "SOP-011"
+    ],
+    "needs_user_selection": false,
+    "note": "Several SOPs appear potentially applicable. Please select which apply."
+  },
+  "analysis_plan": {
+    "plan_id": "plan-300f40ca54",
+    "objective": "Create a publication-ready figure showing longitudinal treatment response over time and summarize the evidence.",
+    "population": "Month-18 analysis set (N=117)",
+    "cohorts": [
+      "Cohort A",
+      "Cohort B",
+      "Cohort C"
+    ],
+    "timepoints": [
+      "Baseline",
+      "Month 3",
+      "Month 6",
+      "Month 12",
+      "Month 18"
+    ],
+    "endpoint": "Synthetic Functional Change Endpoint",
+    "endpoint_unit": "score_0_100",
+    "variables": [
+      {
+        "name": "Cohort",
+        "role": "grouping",
+        "source_dataset": "functional_assessments",
+        "unit": null
+      },
+      {
+        "name": "Visit_Name",
+        "role": "timepoint",
+        "source_dataset": "functional_assessments",
+        "unit": null
+      },
+      {
+        "name": "Change_From_Baseline",
+        "role": "outcome",
+        "source_dataset": "functional_assessments",
+        "unit": "score_0_100"
+      }
+    ],
+    "statistical_method": "Descriptive (mean ± SD, no inferential claim)",
+    "statistical_basis_note": "Descriptive statistics computed deterministically; no inferential claim is made for this synthetic PoC.",
+    "calculations": [
+      {
+        "calc_id": "calc-descstats-292e12d4",
+        "name": "mean_change_by_cohort_timepoint",
+        "formula": "mean/median/sd/se of Change_From_Baseline by Cohort at Visit_Name",
+        "inputs": {
+          "value_col": "Change_From_Baseline",
+          "group_col": "Cohort",
+          "timepoint_col": "Visit_Name",
+          "filters": {}
+        },
+        "result": {
+          "Cohort A": {
+            "Baseline": {
+              "n": 40,
+              "mean": 0.2752,
+              "median": 0.53,
+              "sd": 1.4532,
+              "se": 0.2298,
+              "min": -2.41,
+              "max": 3.43
+            },
+            "Month 12": {
+              "n": 39,
+              "mean": 0.841,
+              "median": 0.89,
+              "sd": 1.6698,
+              "se": 0.2674,
+              "min": -3.43,
+              "max": 4.7
+            },
+            "Month 18": {
+              "n": 40,
+              "mean": 1.013,
+              "median": 0.74,
+              "sd": 2.1991,
+              "se": 0.3477,
+              "min": -4.39,
+              "max": 7.35
+            },
+            "Month 3": {
+              "n": 39,
+              "mean": 0.831,
+              "median": 0.84,
+              "sd": 1.3678,
+              "se": 0.219,
+              "min": -1.91,
+              "max": 4.21
+            },
+            "Month 6": {
+              "n": 39,
+              "mean": 1.0528,
+              "median": 0.91,
+              "sd": 1.7771,
+              "se": 0.2846,
+              "min": -2.77,
+              "max": 4.77
+            }
+          },
+          "Cohort B": {
+            "Baseline": {
+              "n": 39,
+              "mean": 0.1815,
+              "median": 0.29,
+              "sd": 1.5684,
+              "se": 0.2511,
+              "min": -3.94,
+              "max": 3.84
+            },
+            "Month 12": {
+              "n": 39,
+              "mean": 1.9569,
+              "median": 2.19,
+              "sd": 1.9869,
+              "se": 0.3182,
+              "min": -3.15,
+              "max": 5.85
+            },
+            "Month 18": {
+              "n": 39,
+              "mean": 1.6938,
+              "median": 1.54,
+              "sd": 1.5872,
+              "se": 0.2542,
+              "min": -1.64,
+              "max": 6.08
+            },
+            "Month 3": {
+              "n": 36,
+              "mean": 0.7217,
+              "median": 0.835,
+              "sd": 1.7043,
+              "se": 0.2841,
+              "min": -2.39,
+              "max": 3.87
+            },
+            "Month 6": {
+              "n": 40,
+              "mean": 1.4545,
+              "median": 1.37,
+              "sd": 1.6087,
+              "se": 0.2544,
+              "min": -3.13,
+              "max": 4.66
+            }
+          },
+          "Cohort C": {
+            "Baseline": {
+              "n": 40,
+              "mean": 0.044,
+              "median": 0.02,
+              "sd": 1.7412,
+              "se": 0.2753,
+              "min": -3.82,
+              "max": 4.04
+            },
+            "Month 12": {
+              "n": 37,
+              "mean": 2.7654,
+              "median": 2.7,
+              "sd": 2.2258,
+              "se": 0.3659,
+              "min": -1.7,
+              "max": 7.59
+            },
+            "Month 18": {
+              "n": 38,
+              "mean": 3.1821,
+              "median": 3.105,
+              "sd": 1.9108,
+              "se": 0.31,
+              "min": -0.49,
+              "max": 7.81
+            },
+            "Month 3": {
+              "n": 38,
+              "mean": 1.6955,
+              "median": 1.62,
+              "sd": 1.828,
+              "se": 0.2965,
+              "min": -1.4,
+              "max": 7.35
+            },
+            "Month 6": {
+              "n": 40,
+              "mean": 1.9072,
+              "median": 2.1,
+              "sd": 1.6651,
+              "se": 0.2633,
+              "min": -2.21,
+              "max": 5.2
+            }
+          }
+        },
+        "dataset_id": "ds-2fabf77d94",
+        "filter_conditions": {},
+        "timestamp": "2026-08-16T20:24:55.979237+00:00",
+        "notes": "SD uses sample std (ddof=1); SE = SD/sqrt(N)."
+      },
+      {
+        "calc_id": "calc-responder-b1a65839",
+        "name": "responder_rate",
+        "formula": "responders / analysis_N * 100  (denominator = distinct subjects)",
+        "inputs": {
+          "responder_col": "Responder_5pt",
+          "subject_col": "Subject_ID",
+          "group_col": "Cohort",
+          "filters": {}
+        },
+        "result": {
+          "Cohort A": {
+            "analysis_n": 40,
+            "responders": 1,
+            "responder_rate_pct": 2.5
+          },
+          "Cohort B": {
+            "analysis_n": 39,
+            "responders": 2,
+            "responder_rate_pct": 5.13
+          },
+          "Cohort C": {
+            "analysis_n": 38,
+            "responders": 7,
+            "responder_rate_pct": 18.42
+          }
+        },
+        "dataset_id": "ds-47970e6a91",
+        "filter_conditions": {},
+        "timestamp": "2026-08-16T20:24:55.990905+00:00",
+        "notes": "Responder = subject with >=1 positive response; denominator is distinct subjects, not rows, to avoid visit inflation."
+      },
+      {
+        "calc_id": "calc-subject_count-049ea70e",
+        "name": "subject_count",
+        "formula": "nunique(Cohort) grouped by Cohort",
+        "inputs": {
+          "subject_col": "Cohort",
+          "group_col": "Cohort",
+          "filters": {
+            "Visit_Name": "Month 18"
+          }
+        },
+        "result": {
+          "by_group": {
+            "Cohort A": 1,
+            "Cohort B": 1,
+            "Cohort C": 1
+          },
+          "total": 3
+        },
+        "dataset_id": "ds-bf56471b77",
+        "filter_conditions": {
+          "Visit_Name": "Month 18"
+        },
+        "timestamp": "2026-08-16T20:24:55.993798+00:00",
+        "notes": null
+      }
+    ],
+    "recommended_visualization": "Longitudinal line chart of mean change from baseline by cohort vs timepoint (Mean ± SD)",
+    "visualization_rationale": "A repeated functional outcome across cohorts over time is best shown as a line chart with one series per cohort and error bars (per SOP-003 §1). Baseline anchors at zero change.",
+    "insufficient_evidence_flags": []
+  },
+  "figures": [
+    {
+      "figure_id": "fig-0df5b60a",
+      "title": "Longitudinal Functional Response by Cohort (Synthetic)",
+      "chart_type": "line",
+      "x_field": "Visit_Name",
+      "y_field": "Change_From_Baseline",
+      "group_field": "Cohort",
+      "x_label": "Visit",
+      "y_label": "Mean change from baseline",
+      "y_unit": "score_0_100",
+      "legend_label": "Cohort",
+      "error_bar": "SD",
+      "error_bar_defined": true,
+      "annotations": [
+        "Analysis N (Month 18) = 117",
+        "Error bars: SD (SE not defined in source)",
+        "Synthetic / illustrative data — not real clinical evidence."
+      ],
+      "data": [
+        {
+          "cohort": "Cohort A",
+          "timepoint": "Baseline",
+          "mean": 0.2752,
+          "sd": 1.4532,
+          "se": null,
+          "n": 40
+        },
+        {
+          "cohort": "Cohort A",
+          "timepoint": "Month 12",
+          "mean": 0.841,
+          "sd": 1.6698,
+          "se": null,
+          "n": 39
+        },
+        {
+          "cohort": "Cohort A",
+          "timepoint": "Month 18",
+          "mean": 1.013,
+          "sd": 2.1991,
+          "se": null,
+          "n": 40
+        },
+        {
+          "cohort": "Cohort A",
+          "timepoint": "Month 3",
+          "mean": 0.831,
+          "sd": 1.3678,
+          "se": null,
+          "n": 39
+        },
+        {
+          "cohort": "Cohort A",
+          "timepoint": "Month 6",
+          "mean": 1.0528,
+          "sd": 1.7771,
+          "se": null,
+          "n": 39
+        },
+        {
+          "cohort": "Cohort B",
+          "timepoint": "Baseline",
+          "mean": 0.1815,
+          "sd": 1.5684,
+          "se": null,
+          "n": 39
+        },
+        {
+          "cohort": "Cohort B",
+          "timepoint": "Month 12",
+          "mean": 1.9569,
+          "sd": 1.9869,
+          "se": null,
+          "n": 39
+        },
+        {
+          "cohort": "Cohort B",
+          "timepoint": "Month 18",
+          "mean": 1.6938,
+          "sd": 1.5872,
+          "se": null,
+          "n": 39
+        },
+        {
+          "cohort": "Cohort B",
+          "timepoint": "Month 3",
+          "mean": 0.7217,
+          "sd": 1.7043,
+          "se": null,
+          "n": 36
+        },
+        {
+          "cohort": "Cohort B",
+          "timepoint": "Month 6",
+          "mean": 1.4545,
+          "sd": 1.6087,
+          "se": null,
+          "n": 40
+        },
+        {
+          "cohort": "Cohort C",
+          "timepoint": "Baseline",
+          "mean": 0.044,
+          "sd": 1.7412,
+          "se": null,
+          "n": 40
+        },
+        {
+          "cohort": "Cohort C",
+          "timepoint": "Month 12",
+          "mean": 2.7654,
+          "sd": 2.2258,
+          "se": null,
+          "n": 37
+        },
+        {
+          "cohort": "Cohort C",
+          "timepoint": "Month 18",
+          "mean": 3.1821,
+          "sd": 1.9108,
+          "se": null,
+          "n": 38
+        },
+        {
+          "cohort": "Cohort C",
+          "timepoint": "Month 3",
+          "mean": 1.6955,
+          "sd": 1.828,
+          "se": null,
+          "n": 38
+        },
+        {
+          "cohort": "Cohort C",
+          "timepoint": "Month 6",
+          "mean": 1.9072,
+          "sd": 1.6651,
+          "se": null,
+          "n": 40
+        }
+      ],
+      "render_spec": {
+        "data": [
+          {
+            "type": "scatter",
+            "mode": "lines+markers",
+            "name": "Cohort A",
+            "x": [
+              "Baseline",
+              "Month 12",
+              "Month 18",
+              "Month 3",
+              "Month 6"
+            ],
+            "y": [
+              0.2752,
+              0.841,
+              1.013,
+              0.831,
+              1.0528
+            ],
+            "line": {
+              "color": "#0072B2",
+              "dash": "solid",
+              "width": 2.5
+            },
+            "marker": {
+              "color": "#0072B2",
+              "symbol": "circle",
+              "size": 8
+            },
+            "error_y": {
+              "type": "data",
+              "array": [
+                1.4532,
+                1.6698,
+                2.1991,
+                1.3678,
+                1.7771
+              ],
+              "visible": true,
+              "thickness": 1.2,
+              "color": "#0072B2"
+            }
+          },
+          {
+            "type": "scatter",
+            "mode": "lines+markers",
+            "name": "Cohort B",
+            "x": [
+              "Baseline",
+              "Month 12",
+              "Month 18",
+              "Month 3",
+              "Month 6"
+            ],
+            "y": [
+              0.1815,
+              1.9569,
+              1.6938,
+              0.7217,
+              1.4545
+            ],
+            "line": {
+              "color": "#D55E00",
+              "dash": "dash",
+              "width": 2.5
+            },
+            "marker": {
+              "color": "#D55E00",
+              "symbol": "square",
+              "size": 8
+            },
+            "error_y": {
+              "type": "data",
+              "array": [
+                1.5684,
+                1.9869,
+                1.5872,
+                1.7043,
+                1.6087
+              ],
+              "visible": true,
+              "thickness": 1.2,
+              "color": "#D55E00"
+            }
+          },
+          {
+            "type": "scatter",
+            "mode": "lines+markers",
+            "name": "Cohort C",
+            "x": [
+              "Baseline",
+              "Month 12",
+              "Month 18",
+              "Month 3",
+              "Month 6"
+            ],
+            "y": [
+              0.044,
+              2.7654,
+              3.1821,
+              1.6955,
+              1.9072
+            ],
+            "line": {
+              "color": "#009E73",
+              "dash": "dot",
+              "width": 2.5
+            },
+            "marker": {
+              "color": "#009E73",
+              "symbol": "diamond",
+              "size": 8
+            },
+            "error_y": {
+              "type": "data",
+              "array": [
+                1.7412,
+                2.2258,
+                1.9108,
+                1.828,
+                1.6651
+              ],
+              "visible": true,
+              "thickness": 1.2,
+              "color": "#009E73"
+            }
+          }
+        ],
+        "layout": {
+          "title": {
+            "text": "Longitudinal Functional Response by Cohort (Synthetic)",
+            "font": {
+              "size": 16
+            }
+          },
+          "xaxis": {
+            "title": "Visit",
+            "gridcolor": "#E5E7EB"
+          },
+          "yaxis": {
+            "title": "Mean change from baseline (score_0_100)",
+            "gridcolor": "#E5E7EB",
+            "zeroline": true,
+            "zerolinecolor": "#9CA3AF"
+          },
+          "legend": {
+            "title": {
+              "text": "Cohort"
+            },
+            "orientation": "h",
+            "y": -0.25
+          },
+          "plot_bgcolor": "#FFFFFF",
+          "paper_bgcolor": "#FFFFFF",
+          "margin": {
+            "l": 64,
+            "r": 24,
+            "t": 56,
+            "b": 64
+          },
+          "font": {
+            "family": "Inter, system-ui, sans-serif",
+            "size": 12,
+            "color": "#111827"
+          },
+          "annotations": [
+            {
+              "text": "Analysis N (Month 18) = 117",
+              "showarrow": false,
+              "xref": "paper",
+              "yref": "paper",
+              "x": 1,
+              "y": -0.35,
+              "xanchor": "right",
+              "yanchor": "top",
+              "font": {
+                "size": 10,
+                "color": "#6B7280"
+              }
+            },
+            {
+              "text": "Error bars: SD (SE not defined in source)",
+              "showarrow": false,
+              "xref": "paper",
+              "yref": "paper",
+              "x": 1,
+              "y": -0.35,
+              "xanchor": "right",
+              "yanchor": "top",
+              "font": {
+                "size": 10,
+                "color": "#6B7280"
+              }
+            },
+            {
+              "text": "Synthetic / illustrative data — not real clinical evidence.",
+              "showarrow": false,
+              "xref": "paper",
+              "yref": "paper",
+              "x": 1,
+              "y": -0.35,
+              "xanchor": "right",
+              "yanchor": "top",
+              "font": {
+                "size": 10,
+                "color": "#6B7280"
+              }
+            }
+          ]
+        },
+        "config": {
+          "displaylogo": false,
+          "responsive": true
+        }
+      },
+      "caption": "Mean change from baseline in the synthetic functional endpoint by cohort across Baseline, Month 3, 6, 12 and 18. Error bars show SD. Analysis N (Month 18) = 117. Synthetic/illustrative.",
+      "source_calc_ids": [
+        "calc-descstats-292e12d4",
+        "calc-responder-b1a65839",
+        "calc-subject_count-049ea70e"
+      ],
+      "applicable_rule_ids": [
+        "SOP-001",
+        "STD-005",
+        "GUIDE-006"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "tbl-5cf3c2058c",
+      "title": "Month 18 Functional Endpoint Summary by Cohort (Synthetic)",
+      "columns": [
+        "Cohort",
+        "Analysis_N",
+        "Mean_Change",
+        "SD",
+        "Responder_Rate_%"
+      ],
+      "rows": [
+        {
+          "Cohort": "Cohort A",
+          "Analysis_N": 40,
+          "Mean_Change": 1.01,
+          "SD": 2.2,
+          "Responder_Rate_%": 2.5
+        },
+        {
+          "Cohort": "Cohort B",
+          "Analysis_N": 39,
+          "Mean_Change": 1.69,
+          "SD": 1.59,
+          "Responder_Rate_%": 5.1
+        },
+        {
+          "Cohort": "Cohort C",
+          "Analysis_N": 38,
+          "Mean_Change": 3.18,
+          "SD": 1.91,
+          "Responder_Rate_%": 18.4
+        }
+      ],
+      "caption": "Deterministic per-cohort Month 18 summary. Synthetic/illustrative.",
+      "source_calc_ids": [
+        "calc-descstats-292e12d4",
+        "calc-responder-b1a65839",
+        "calc-subject_count-049ea70e"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "sec-5e6dd1306f",
+      "heading": "Longitudinal Treatment Response (Synthetic)",
+      "body": "Cohort C showed the largest mean change from baseline at Month 18 (3.1821 score units) among the three cohorts. Responder rate at Month 18 was 2.5% (Cohort A), 5.13% (Cohort B) and 18.42% (Cohort C), computed as responders / analysis N * 100. The synthetic biomarker change was associated with functional change; causation is not supported by this descriptive design. All values are synthetic/illustrative and not clinically validated.",
+      "claims": [
+        {
+          "claim_id": "clm-8073bbcc70",
+          "text": "Cohort C showed the largest mean change from baseline at Month 18 (3.1821 score units) among the three cohorts.",
+          "evidence_refs": [
+            {
+              "kind": "analysis_output",
+              "id": "functional_assessments",
+              "label": "Change_From_Baseline",
+              "location": "Month 18 / Cohort C",
+              "snippet": null,
+              "metadata": {}
+            }
+          ],
+          "calculation_refs": [
+            "calc-descstats-292e12d4"
+          ],
+          "applicable_rule_refs": [
+            "GUIDE-006"
+          ],
+          "causal_language": false,
+          "interpretive": false
+        },
+        {
+          "claim_id": "clm-db17a2a312",
+          "text": "Responder rate at Month 18 was 2.5% (Cohort A), 5.13% (Cohort B) and 18.42% (Cohort C), computed as responders / analysis N * 100.",
+          "evidence_refs": [
+            {
+              "kind": "analysis_output",
+              "id": "efficacy_endpoints",
+              "label": "Responder_5pt",
+              "location": "Month 18",
+              "snippet": null,
+              "metadata": {}
+            }
+          ],
+          "calculation_refs": [
+            "calc-responder-b1a65839"
+          ],
+          "applicable_rule_refs": [
+            "SOP-002"
+          ],
+          "causal_language": false,
+          "interpretive": false
+        },
+        {
+          "claim_id": "clm-b525cb71b6",
+          "text": "The synthetic biomarker change was associated with functional change; causation is not supported by this descriptive design.",
+          "evidence_refs": [
+            {
+              "kind": "kb_document",
+              "id": "ART-009",
+              "label": "Biomarker and Functional Association (Synthetic)",
+              "location": null,
+              "snippet": null,
+              "metadata": {}
+            }
+          ],
+          "calculation_refs": [],
+          "applicable_rule_refs": [
+            "GUIDE-006",
+            "SOP-001"
+          ],
+          "causal_language": false,
+          "interpretive": true
+        }
+      ],
+      "figure_ids": [
+        "fig-0df5b60a"
+      ],
+      "table_ids": [
+        "tbl-5cf3c2058c"
+      ]
+    }
+  ],
+  "findings": [],
+  "recommendations": [],
+  "approvals": [
+    {
+      "approval_id": "appr-d59e7f6227",
+      "task_id": "task-bd4b00d2dc",
+      "artifact_type": "figure",
+      "artifact_id": "run-de2b4293e1",
+      "decision": "approved",
+      "reviewer": "sme@demo",
+      "open_findings_count": 0,
+      "open_critical_or_high": false,
+      "comment": null,
+      "timestamp": "2026-08-16T20:24:56.011592+00:00",
+      "is_publication_ready": true
+    }
+  ],
+  "audit": [
+    {
+      "event_id": "evt-c7072c8d4d",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "intake",
+      "action": "journey_started",
+      "detail": {
+        "journey": "author",
+        "study_id": null
+      },
+      "timestamp": "2026-08-16T20:24:55.614514+00:00"
+    },
+    {
+      "event_id": "evt-da4d78f58f",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "data_profile",
+      "action": "demo_loaded",
+      "detail": {
+        "datasets": [
+          "study_metadata",
+          "data_dictionary",
+          "demographics",
+          "treatment_exposure",
+          "visits",
+          "functional_assessments",
+          "efficacy_endpoints",
+          "biomarker_results",
+          "adverse_events",
+          "statistical_outputs"
+        ]
+      },
+      "timestamp": "2026-08-16T20:24:55.887461+00:00"
+    },
+    {
+      "event_id": "evt-e84e3be2de",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "study_context",
+      "action": "study_context_built",
+      "detail": {
+        "cohorts": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "timepoints": [
+          "Baseline",
+          "Month 3",
+          "Month 6",
+          "Month 12",
+          "Month 18"
+        ],
+        "ambiguity": [
+          "Analysis population not defined in source metadata.",
+          "Primary endpoint not prescribed in source metadata.",
+          "Statistical method not specified."
+        ]
+      },
+      "timestamp": "2026-08-16T20:24:55.887810+00:00"
+    },
+    {
+      "event_id": "evt-fd1f98c7af",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "study_context",
+      "action": "clarifications_answered",
+      "detail": {
+        "answers": {
+          "q_population": "Month-18 analysis set (N=117)",
+          "q_endpoint": "Synthetic Functional Change Endpoint",
+          "q_method": "Descriptive (mean ± SD, no inferential claim)"
+        }
+      },
+      "timestamp": "2026-08-16T20:24:55.929262+00:00"
+    },
+    {
+      "event_id": "evt-20052bbe27",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "evidence_rag",
+      "action": "sops_selected",
+      "detail": {
+        "sop_ids": [
+          "SOP-001",
+          "STD-005",
+          "GUIDE-006"
+        ]
+      },
+      "timestamp": "2026-08-16T20:24:55.942540+00:00"
+    },
+    {
+      "event_id": "evt-1895823b45",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "analysis",
+      "action": "analysis_plan_built",
+      "detail": {
+        "plan_id": "plan-300f40ca54",
+        "calcs": 3
+      },
+      "timestamp": "2026-08-16T20:24:55.993917+00:00"
+    },
+    {
+      "event_id": "evt-ed9fb3e59c",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "visualization",
+      "action": "figure_authored",
+      "detail": {
+        "figure_id": "fig-0df5b60a",
+        "chart_type": "line",
+        "claims": 3
+      },
+      "timestamp": "2026-08-16T20:24:55.995804+00:00"
+    },
+    {
+      "event_id": "evt-b38b015560",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "assurance",
+      "action": "independent_validation",
+      "detail": {
+        "findings": 0
+      },
+      "timestamp": "2026-08-16T20:24:55.995898+00:00"
+    },
+    {
+      "event_id": "evt-a3f37342f9",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "recommendation",
+      "action": "recommendations_issued",
+      "detail": {
+        "count": 0
+      },
+      "timestamp": "2026-08-16T20:24:55.995944+00:00"
+    },
+    {
+      "event_id": "evt-7a5d48d2cc",
+      "task_id": "task-bd4b00d2dc",
+      "agent": "approval",
+      "action": "approval_recorded",
+      "detail": {
+        "reviewer": "sme@demo",
+        "decision": "approved",
+        "publication_ready": true
+      },
+      "timestamp": "2026-08-16T20:24:56.011684+00:00"
+    }
+  ],
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Started a new **Authoring** workspace. I'll help you create evidence-grounded figures, tables and narrative — without assuming any scientific definitions. Upload your study datasets or load the synthetic demo to begin.",
+      "timestamp": "2026-08-16T20:24:55.614543+00:00",
+      "cards": [],
+      "agent": "Conversation / Intake"
+    },
+    {
+      "role": "assistant",
+      "content": "Loaded **10 synthetic datasets** (SYN-GNEM-016) and profiled each one. All data is labelled synthetic/illustrative. Review the data sources in the right pane, then I'll confirm the study context with you.",
+      "timestamp": "2026-08-16T20:24:55.887524+00:00",
+      "cards": [
+        {
+          "kind": "data_profiles",
+          "count": 10
+        }
+      ],
+      "agent": "Data Profiling & Quality"
+    },
+    {
+      "role": "assistant",
+      "content": "Before I render anything, I need to confirm a few scientific choices (No-Assumption Principle). Please answer the clarification questions, then select applicable SOPs from the Knowledge Base.",
+      "timestamp": "2026-08-16T20:24:55.888565+00:00",
+      "cards": [
+        {
+          "kind": "clarifications",
+          "count": 3
+        }
+      ],
+      "agent": "Study Context"
+    },
+    {
+      "role": "assistant",
+      "content": "Thanks — study context confirmed. Next, please select the applicable SOPs/standards from the Knowledge Base. I've surfaced candidates but will not choose for you.",
+      "timestamp": "2026-08-16T20:24:55.929314+00:00",
+      "cards": [],
+      "agent": "Study Context"
+    },
+    {
+      "role": "assistant",
+      "content": "Applicable SOPs selected: SOP-001, STD-005, GUIDE-006. I'll ground the analysis and validation in these. You can now ask me to create the longitudinal response figure and summarize the evidence.",
+      "timestamp": "2026-08-16T20:24:55.942604+00:00",
+      "cards": [
+        {
+          "kind": "sops_selected",
+          "ids": [
+            "SOP-001",
+            "STD-005",
+            "GUIDE-006"
+          ]
+        }
+      ],
+      "agent": "Evidence / RAG"
+    },
+    {
+      "role": "assistant",
+      "content": "Here's my proposed approach: **Longitudinal line chart of mean change from baseline by cohort vs timepoint (Mean ± SD)** — A repeated functional outcome across cohorts over time is best shown as a line chart with one series per cohort and error bars (per SOP-003 §1). Baseline anchors at zero change. Statistical basis: Descriptive (mean ± SD, no inferential claim). All numbers below are computed deterministically.",
+      "timestamp": "2026-08-16T20:24:55.993942+00:00",
+      "cards": [
+        {
+          "kind": "analysis_plan",
+          "plan_id": "plan-300f40ca54"
+        }
+      ],
+      "agent": "Analysis"
+    },
+    {
+      "role": "assistant",
+      "content": "Figure authored deterministically: **Longitudinal Functional Response by Cohort (Synthetic)**. The narrative below is evidence-grounded — each claim links to its source calculation and applicable rule.",
+      "timestamp": "2026-08-16T20:24:55.995829+00:00",
+      "cards": [
+        {
+          "kind": "figure",
+          "figure_id": "fig-0df5b60a"
+        },
+        {
+          "kind": "table",
+          "table_id": "tbl-5cf3c2058c"
+        },
+        {
+          "kind": "narrative",
+          "claims": 3
+        }
+      ],
+      "agent": "Visualization & Authoring"
+    },
+    {
+      "role": "assistant",
+      "content": "Independent assurance passed — figures, tables and narrative reconcile with source calculations and selected standards.",
+      "timestamp": "2026-08-16T20:24:55.995913+00:00",
+      "cards": [],
+      "agent": "Assurance / Review"
+    },
+    {
+      "role": "assistant",
+      "content": "**Approved / Publication Ready** recorded by sme@demo. Provenance and audit trail retained.",
+      "timestamp": "2026-08-16T20:24:56.011652+00:00",
+      "cards": [],
+      "agent": "Human Approval Gate"
+    }
+  ],
+  "pending_clarifications": [],
+  "completed": true
+}

@@ -1,0 +1,584 @@
+Subject_ID,Study_ID,Cohort,Visit_Name,Visit_Month,Biomarker_Value,Change_From_Baseline,Unit
+S001,SYN-GNEM-016,Cohort A,Baseline,0,58.14,1.74,Synthetic Biomarker Units
+S001,SYN-GNEM-016,Cohort A,Month 3,3,57.28,0.88,Synthetic Biomarker Units
+S001,SYN-GNEM-016,Cohort A,Month 6,6,59.28,2.88,Synthetic Biomarker Units
+S001,SYN-GNEM-016,Cohort A,Month 12,12,58.85,2.45,Synthetic Biomarker Units
+S001,SYN-GNEM-016,Cohort A,Month 18,18,59.18,2.78,Synthetic Biomarker Units
+S002,SYN-GNEM-016,Cohort A,Baseline,0,52.91,0.21,Synthetic Biomarker Units
+S002,SYN-GNEM-016,Cohort A,Month 3,3,53.74,1.04,Synthetic Biomarker Units
+S002,SYN-GNEM-016,Cohort A,Month 6,6,56.18,3.48,Synthetic Biomarker Units
+S002,SYN-GNEM-016,Cohort A,Month 12,12,56.76,4.06,Synthetic Biomarker Units
+S002,SYN-GNEM-016,Cohort A,Month 18,18,56.18,3.48,Synthetic Biomarker Units
+S003,SYN-GNEM-016,Cohort A,Baseline,0,39.62,-0.18,Synthetic Biomarker Units
+S003,SYN-GNEM-016,Cohort A,Month 3,3,42.13,2.33,Synthetic Biomarker Units
+S003,SYN-GNEM-016,Cohort A,Month 6,6,42.68,2.88,Synthetic Biomarker Units
+S003,SYN-GNEM-016,Cohort A,Month 12,12,46.07,6.27,Synthetic Biomarker Units
+S003,SYN-GNEM-016,Cohort A,Month 18,18,43.43,3.63,Synthetic Biomarker Units
+S004,SYN-GNEM-016,Cohort A,Baseline,0,68.53,0.63,Synthetic Biomarker Units
+S004,SYN-GNEM-016,Cohort A,Month 3,3,70.88,2.98,Synthetic Biomarker Units
+S004,SYN-GNEM-016,Cohort A,Month 6,6,70.61,2.71,Synthetic Biomarker Units
+S004,SYN-GNEM-016,Cohort A,Month 12,12,70.4,2.5,Synthetic Biomarker Units
+S004,SYN-GNEM-016,Cohort A,Month 18,18,71.87,3.97,Synthetic Biomarker Units
+S005,SYN-GNEM-016,Cohort A,Baseline,0,67.65,-0.95,Synthetic Biomarker Units
+S005,SYN-GNEM-016,Cohort A,Month 3,3,70.32,1.72,Synthetic Biomarker Units
+S005,SYN-GNEM-016,Cohort A,Month 6,6,70.83,2.23,Synthetic Biomarker Units
+S005,SYN-GNEM-016,Cohort A,Month 12,12,72.22,3.62,Synthetic Biomarker Units
+S005,SYN-GNEM-016,Cohort A,Month 18,18,72.26,3.66,Synthetic Biomarker Units
+S006,SYN-GNEM-016,Cohort A,Baseline,0,61.22,0.32,Synthetic Biomarker Units
+S006,SYN-GNEM-016,Cohort A,Month 3,3,61.55,0.65,Synthetic Biomarker Units
+S006,SYN-GNEM-016,Cohort A,Month 6,6,64.09,3.19,Synthetic Biomarker Units
+S006,SYN-GNEM-016,Cohort A,Month 12,12,65.12,4.22,Synthetic Biomarker Units
+S006,SYN-GNEM-016,Cohort A,Month 18,18,65.67,4.77,Synthetic Biomarker Units
+S007,SYN-GNEM-016,Cohort A,Baseline,0,42.22,0.02,Synthetic Biomarker Units
+S007,SYN-GNEM-016,Cohort A,Month 6,6,45.61,3.41,Synthetic Biomarker Units
+S007,SYN-GNEM-016,Cohort A,Month 12,12,45.34,3.14,Synthetic Biomarker Units
+S007,SYN-GNEM-016,Cohort A,Month 18,18,45.12,2.92,Synthetic Biomarker Units
+S008,SYN-GNEM-016,Cohort A,Baseline,0,45.55,3.35,Synthetic Biomarker Units
+S008,SYN-GNEM-016,Cohort A,Month 3,3,41.72,-0.48,Synthetic Biomarker Units
+S008,SYN-GNEM-016,Cohort A,Month 6,6,45.4,3.2,Synthetic Biomarker Units
+S008,SYN-GNEM-016,Cohort A,Month 12,12,46.66,4.46,Synthetic Biomarker Units
+S008,SYN-GNEM-016,Cohort A,Month 18,18,45.46,3.26,Synthetic Biomarker Units
+S009,SYN-GNEM-016,Cohort A,Baseline,0,53.61,0.01,Synthetic Biomarker Units
+S009,SYN-GNEM-016,Cohort A,Month 3,3,55.94,2.34,Synthetic Biomarker Units
+S009,SYN-GNEM-016,Cohort A,Month 6,6,56.33,2.73,Synthetic Biomarker Units
+S009,SYN-GNEM-016,Cohort A,Month 12,12,57.72,4.12,Synthetic Biomarker Units
+S009,SYN-GNEM-016,Cohort A,Month 18,18,56.94,3.34,Synthetic Biomarker Units
+S010,SYN-GNEM-016,Cohort A,Baseline,0,45.8,-0.4,Synthetic Biomarker Units
+S010,SYN-GNEM-016,Cohort A,Month 3,3,48.03,1.83,Synthetic Biomarker Units
+S010,SYN-GNEM-016,Cohort A,Month 6,6,50.2,4.0,Synthetic Biomarker Units
+S010,SYN-GNEM-016,Cohort A,Month 12,12,48.62,2.42,Synthetic Biomarker Units
+S010,SYN-GNEM-016,Cohort A,Month 18,18,47.91,1.71,Synthetic Biomarker Units
+S011,SYN-GNEM-016,Cohort A,Baseline,0,60.84,-0.56,Synthetic Biomarker Units
+S011,SYN-GNEM-016,Cohort A,Month 3,3,62.73,1.33,Synthetic Biomarker Units
+S011,SYN-GNEM-016,Cohort A,Month 6,6,65.31,3.91,Synthetic Biomarker Units
+S011,SYN-GNEM-016,Cohort A,Month 12,12,64.25,2.85,Synthetic Biomarker Units
+S011,SYN-GNEM-016,Cohort A,Month 18,18,63.6,2.2,Synthetic Biomarker Units
+S012,SYN-GNEM-016,Cohort A,Baseline,0,61.48,0.58,Synthetic Biomarker Units
+S012,SYN-GNEM-016,Cohort A,Month 3,3,62.52,1.62,Synthetic Biomarker Units
+S012,SYN-GNEM-016,Cohort A,Month 6,6,64.07,3.17,Synthetic Biomarker Units
+S012,SYN-GNEM-016,Cohort A,Month 12,12,63.58,2.68,Synthetic Biomarker Units
+S012,SYN-GNEM-016,Cohort A,Month 18,18,62.48,1.58,Synthetic Biomarker Units
+S013,SYN-GNEM-016,Cohort A,Baseline,0,40.55,0.05,Synthetic Biomarker Units
+S013,SYN-GNEM-016,Cohort A,Month 3,3,42.37,1.87,Synthetic Biomarker Units
+S013,SYN-GNEM-016,Cohort A,Month 6,6,44.62,4.12,Synthetic Biomarker Units
+S013,SYN-GNEM-016,Cohort A,Month 12,12,44.52,4.02,Synthetic Biomarker Units
+S013,SYN-GNEM-016,Cohort A,Month 18,18,44.1,3.6,Synthetic Biomarker Units
+S014,SYN-GNEM-016,Cohort A,Baseline,0,53.88,0.18,Synthetic Biomarker Units
+S014,SYN-GNEM-016,Cohort A,Month 3,3,54.86,1.16,Synthetic Biomarker Units
+S014,SYN-GNEM-016,Cohort A,Month 6,6,56.25,2.55,Synthetic Biomarker Units
+S014,SYN-GNEM-016,Cohort A,Month 12,12,58.22,4.52,Synthetic Biomarker Units
+S014,SYN-GNEM-016,Cohort A,Month 18,18,57.57,3.87,Synthetic Biomarker Units
+S015,SYN-GNEM-016,Cohort A,Baseline,0,52.97,0.87,Synthetic Biomarker Units
+S015,SYN-GNEM-016,Cohort A,Month 3,3,54.18,2.08,Synthetic Biomarker Units
+S015,SYN-GNEM-016,Cohort A,Month 6,6,53.95,1.85,Synthetic Biomarker Units
+S015,SYN-GNEM-016,Cohort A,Month 12,12,56.02,3.92,Synthetic Biomarker Units
+S015,SYN-GNEM-016,Cohort A,Month 18,18,55.42,3.32,Synthetic Biomarker Units
+S016,SYN-GNEM-016,Cohort A,Baseline,0,61.92,-0.38,Synthetic Biomarker Units
+S016,SYN-GNEM-016,Cohort A,Month 3,3,64.89,2.59,Synthetic Biomarker Units
+S016,SYN-GNEM-016,Cohort A,Month 6,6,65.28,2.98,Synthetic Biomarker Units
+S016,SYN-GNEM-016,Cohort A,Month 12,12,65.99,3.69,Synthetic Biomarker Units
+S016,SYN-GNEM-016,Cohort A,Month 18,18,66.06,3.76,Synthetic Biomarker Units
+S017,SYN-GNEM-016,Cohort A,Baseline,0,53.59,-1.71,Synthetic Biomarker Units
+S017,SYN-GNEM-016,Cohort A,Month 3,3,57.58,2.28,Synthetic Biomarker Units
+S017,SYN-GNEM-016,Cohort A,Month 6,6,58.46,3.16,Synthetic Biomarker Units
+S017,SYN-GNEM-016,Cohort A,Month 18,18,61.03,5.73,Synthetic Biomarker Units
+S018,SYN-GNEM-016,Cohort A,Baseline,0,51.11,-1.99,Synthetic Biomarker Units
+S018,SYN-GNEM-016,Cohort A,Month 3,3,55.03,1.93,Synthetic Biomarker Units
+S018,SYN-GNEM-016,Cohort A,Month 6,6,54.59,1.49,Synthetic Biomarker Units
+S018,SYN-GNEM-016,Cohort A,Month 12,12,58.63,5.53,Synthetic Biomarker Units
+S018,SYN-GNEM-016,Cohort A,Month 18,18,57.3,4.2,Synthetic Biomarker Units
+S019,SYN-GNEM-016,Cohort A,Baseline,0,59.21,0.11,Synthetic Biomarker Units
+S019,SYN-GNEM-016,Cohort A,Month 3,3,59.72,0.62,Synthetic Biomarker Units
+S019,SYN-GNEM-016,Cohort A,Month 6,6,59.69,0.59,Synthetic Biomarker Units
+S019,SYN-GNEM-016,Cohort A,Month 12,12,62.91,3.81,Synthetic Biomarker Units
+S019,SYN-GNEM-016,Cohort A,Month 18,18,62.39,3.29,Synthetic Biomarker Units
+S020,SYN-GNEM-016,Cohort A,Baseline,0,50.64,-0.46,Synthetic Biomarker Units
+S020,SYN-GNEM-016,Cohort A,Month 3,3,54.9,3.8,Synthetic Biomarker Units
+S020,SYN-GNEM-016,Cohort A,Month 6,6,53.85,2.75,Synthetic Biomarker Units
+S020,SYN-GNEM-016,Cohort A,Month 12,12,55.52,4.42,Synthetic Biomarker Units
+S020,SYN-GNEM-016,Cohort A,Month 18,18,52.81,1.71,Synthetic Biomarker Units
+S021,SYN-GNEM-016,Cohort A,Baseline,0,56.4,-1.2,Synthetic Biomarker Units
+S021,SYN-GNEM-016,Cohort A,Month 3,3,61.05,3.45,Synthetic Biomarker Units
+S021,SYN-GNEM-016,Cohort A,Month 6,6,60.57,2.97,Synthetic Biomarker Units
+S021,SYN-GNEM-016,Cohort A,Month 12,12,61.08,3.48,Synthetic Biomarker Units
+S021,SYN-GNEM-016,Cohort A,Month 18,18,61.44,3.84,Synthetic Biomarker Units
+S022,SYN-GNEM-016,Cohort A,Baseline,0,40.79,1.39,Synthetic Biomarker Units
+S022,SYN-GNEM-016,Cohort A,Month 3,3,41.62,2.22,Synthetic Biomarker Units
+S022,SYN-GNEM-016,Cohort A,Month 6,6,41.46,2.06,Synthetic Biomarker Units
+S022,SYN-GNEM-016,Cohort A,Month 12,12,42.55,3.15,Synthetic Biomarker Units
+S022,SYN-GNEM-016,Cohort A,Month 18,18,45.24,5.84,Synthetic Biomarker Units
+S023,SYN-GNEM-016,Cohort A,Baseline,0,60.18,1.28,Synthetic Biomarker Units
+S023,SYN-GNEM-016,Cohort A,Month 3,3,62.21,3.31,Synthetic Biomarker Units
+S023,SYN-GNEM-016,Cohort A,Month 6,6,61.7,2.8,Synthetic Biomarker Units
+S023,SYN-GNEM-016,Cohort A,Month 12,12,62.72,3.82,Synthetic Biomarker Units
+S023,SYN-GNEM-016,Cohort A,Month 18,18,63.32,4.42,Synthetic Biomarker Units
+S024,SYN-GNEM-016,Cohort A,Baseline,0,42.02,-0.08,Synthetic Biomarker Units
+S024,SYN-GNEM-016,Cohort A,Month 3,3,44.92,2.82,Synthetic Biomarker Units
+S024,SYN-GNEM-016,Cohort A,Month 6,6,44.61,2.51,Synthetic Biomarker Units
+S024,SYN-GNEM-016,Cohort A,Month 12,12,45.46,3.36,Synthetic Biomarker Units
+S024,SYN-GNEM-016,Cohort A,Month 18,18,45.29,3.19,Synthetic Biomarker Units
+S025,SYN-GNEM-016,Cohort A,Baseline,0,52.02,-0.28,Synthetic Biomarker Units
+S025,SYN-GNEM-016,Cohort A,Month 3,3,53.08,0.78,Synthetic Biomarker Units
+S025,SYN-GNEM-016,Cohort A,Month 6,6,54.34,2.04,Synthetic Biomarker Units
+S025,SYN-GNEM-016,Cohort A,Month 12,12,56.79,4.49,Synthetic Biomarker Units
+S025,SYN-GNEM-016,Cohort A,Month 18,18,56.65,4.35,Synthetic Biomarker Units
+S026,SYN-GNEM-016,Cohort A,Baseline,0,61.25,-1.05,Synthetic Biomarker Units
+S026,SYN-GNEM-016,Cohort A,Month 3,3,64.78,2.48,Synthetic Biomarker Units
+S026,SYN-GNEM-016,Cohort A,Month 6,6,65.4,3.1,Synthetic Biomarker Units
+S026,SYN-GNEM-016,Cohort A,Month 12,12,65.55,3.25,Synthetic Biomarker Units
+S026,SYN-GNEM-016,Cohort A,Month 18,18,67.5,5.2,Synthetic Biomarker Units
+S027,SYN-GNEM-016,Cohort A,Baseline,0,33.05,1.25,Synthetic Biomarker Units
+S027,SYN-GNEM-016,Cohort A,Month 3,3,31.93,0.13,Synthetic Biomarker Units
+S027,SYN-GNEM-016,Cohort A,Month 6,6,33.27,1.47,Synthetic Biomarker Units
+S027,SYN-GNEM-016,Cohort A,Month 12,12,35.77,3.97,Synthetic Biomarker Units
+S027,SYN-GNEM-016,Cohort A,Month 18,18,36.55,4.75,Synthetic Biomarker Units
+S028,SYN-GNEM-016,Cohort A,Baseline,0,53.41,-0.19,Synthetic Biomarker Units
+S028,SYN-GNEM-016,Cohort A,Month 3,3,56.56,2.96,Synthetic Biomarker Units
+S028,SYN-GNEM-016,Cohort A,Month 6,6,57.49,3.89,Synthetic Biomarker Units
+S028,SYN-GNEM-016,Cohort A,Month 12,12,57.02,3.42,Synthetic Biomarker Units
+S028,SYN-GNEM-016,Cohort A,Month 18,18,58.88,5.28,Synthetic Biomarker Units
+S029,SYN-GNEM-016,Cohort A,Baseline,0,46.13,-0.07,Synthetic Biomarker Units
+S029,SYN-GNEM-016,Cohort A,Month 3,3,46.93,0.73,Synthetic Biomarker Units
+S029,SYN-GNEM-016,Cohort A,Month 6,6,49.58,3.38,Synthetic Biomarker Units
+S029,SYN-GNEM-016,Cohort A,Month 12,12,50.02,3.82,Synthetic Biomarker Units
+S029,SYN-GNEM-016,Cohort A,Month 18,18,48.63,2.43,Synthetic Biomarker Units
+S030,SYN-GNEM-016,Cohort A,Baseline,0,45.42,0.22,Synthetic Biomarker Units
+S030,SYN-GNEM-016,Cohort A,Month 3,3,48.41,3.21,Synthetic Biomarker Units
+S030,SYN-GNEM-016,Cohort A,Month 6,6,48.72,3.52,Synthetic Biomarker Units
+S030,SYN-GNEM-016,Cohort A,Month 12,12,49.22,4.02,Synthetic Biomarker Units
+S030,SYN-GNEM-016,Cohort A,Month 18,18,50.3,5.1,Synthetic Biomarker Units
+S031,SYN-GNEM-016,Cohort A,Baseline,0,59.32,0.12,Synthetic Biomarker Units
+S031,SYN-GNEM-016,Cohort A,Month 3,3,59.86,0.66,Synthetic Biomarker Units
+S031,SYN-GNEM-016,Cohort A,Month 6,6,62.94,3.74,Synthetic Biomarker Units
+S031,SYN-GNEM-016,Cohort A,Month 12,12,62.15,2.95,Synthetic Biomarker Units
+S031,SYN-GNEM-016,Cohort A,Month 18,18,64.17,4.97,Synthetic Biomarker Units
+S032,SYN-GNEM-016,Cohort A,Baseline,0,53.38,0.78,Synthetic Biomarker Units
+S032,SYN-GNEM-016,Cohort A,Month 3,3,55.85,3.25,Synthetic Biomarker Units
+S032,SYN-GNEM-016,Cohort A,Month 6,6,54.65,2.05,Synthetic Biomarker Units
+S032,SYN-GNEM-016,Cohort A,Month 12,12,57.48,4.88,Synthetic Biomarker Units
+S032,SYN-GNEM-016,Cohort A,Month 18,18,56.2,3.6,Synthetic Biomarker Units
+S033,SYN-GNEM-016,Cohort A,Baseline,0,51.99,-1.41,Synthetic Biomarker Units
+S033,SYN-GNEM-016,Cohort A,Month 3,3,55.65,2.25,Synthetic Biomarker Units
+S033,SYN-GNEM-016,Cohort A,Month 6,6,56.88,3.48,Synthetic Biomarker Units
+S033,SYN-GNEM-016,Cohort A,Month 12,12,56.95,3.55,Synthetic Biomarker Units
+S033,SYN-GNEM-016,Cohort A,Month 18,18,58.18,4.78,Synthetic Biomarker Units
+S034,SYN-GNEM-016,Cohort A,Baseline,0,53.77,0.87,Synthetic Biomarker Units
+S034,SYN-GNEM-016,Cohort A,Month 3,3,54.55,1.65,Synthetic Biomarker Units
+S034,SYN-GNEM-016,Cohort A,Month 6,6,55.34,2.44,Synthetic Biomarker Units
+S034,SYN-GNEM-016,Cohort A,Month 12,12,56.47,3.57,Synthetic Biomarker Units
+S034,SYN-GNEM-016,Cohort A,Month 18,18,55.25,2.35,Synthetic Biomarker Units
+S035,SYN-GNEM-016,Cohort A,Baseline,0,54.17,0.77,Synthetic Biomarker Units
+S035,SYN-GNEM-016,Cohort A,Month 3,3,55.84,2.44,Synthetic Biomarker Units
+S035,SYN-GNEM-016,Cohort A,Month 6,6,55.82,2.42,Synthetic Biomarker Units
+S035,SYN-GNEM-016,Cohort A,Month 12,12,57.71,4.31,Synthetic Biomarker Units
+S035,SYN-GNEM-016,Cohort A,Month 18,18,58.88,5.48,Synthetic Biomarker Units
+S036,SYN-GNEM-016,Cohort A,Baseline,0,57.13,-1.37,Synthetic Biomarker Units
+S036,SYN-GNEM-016,Cohort A,Month 3,3,58.92,0.42,Synthetic Biomarker Units
+S036,SYN-GNEM-016,Cohort A,Month 6,6,60.39,1.89,Synthetic Biomarker Units
+S036,SYN-GNEM-016,Cohort A,Month 12,12,62.57,4.07,Synthetic Biomarker Units
+S036,SYN-GNEM-016,Cohort A,Month 18,18,62.25,3.75,Synthetic Biomarker Units
+S037,SYN-GNEM-016,Cohort A,Baseline,0,37.42,-0.38,Synthetic Biomarker Units
+S037,SYN-GNEM-016,Cohort A,Month 3,3,37.96,0.16,Synthetic Biomarker Units
+S037,SYN-GNEM-016,Cohort A,Month 12,12,40.86,3.06,Synthetic Biomarker Units
+S037,SYN-GNEM-016,Cohort A,Month 18,18,43.53,5.73,Synthetic Biomarker Units
+S038,SYN-GNEM-016,Cohort A,Baseline,0,49.25,-1.75,Synthetic Biomarker Units
+S038,SYN-GNEM-016,Cohort A,Month 3,3,55.53,4.53,Synthetic Biomarker Units
+S038,SYN-GNEM-016,Cohort A,Month 6,6,53.35,2.35,Synthetic Biomarker Units
+S038,SYN-GNEM-016,Cohort A,Month 12,12,54.13,3.13,Synthetic Biomarker Units
+S038,SYN-GNEM-016,Cohort A,Month 18,18,53.96,2.96,Synthetic Biomarker Units
+S039,SYN-GNEM-016,Cohort A,Baseline,0,50.38,0.58,Synthetic Biomarker Units
+S039,SYN-GNEM-016,Cohort A,Month 3,3,50.84,1.04,Synthetic Biomarker Units
+S039,SYN-GNEM-016,Cohort A,Month 6,6,50.92,1.12,Synthetic Biomarker Units
+S039,SYN-GNEM-016,Cohort A,Month 12,12,52.6,2.8,Synthetic Biomarker Units
+S039,SYN-GNEM-016,Cohort A,Month 18,18,54.78,4.98,Synthetic Biomarker Units
+S040,SYN-GNEM-016,Cohort A,Baseline,0,52.82,0.92,Synthetic Biomarker Units
+S040,SYN-GNEM-016,Cohort A,Month 3,3,54.06,2.16,Synthetic Biomarker Units
+S040,SYN-GNEM-016,Cohort A,Month 6,6,54.95,3.05,Synthetic Biomarker Units
+S040,SYN-GNEM-016,Cohort A,Month 12,12,55.76,3.86,Synthetic Biomarker Units
+S040,SYN-GNEM-016,Cohort A,Month 18,18,56.11,4.21,Synthetic Biomarker Units
+S041,SYN-GNEM-016,Cohort B,Baseline,0,53.32,0.82,Synthetic Biomarker Units
+S041,SYN-GNEM-016,Cohort B,Month 6,6,58.93,6.43,Synthetic Biomarker Units
+S041,SYN-GNEM-016,Cohort B,Month 12,12,61.62,9.12,Synthetic Biomarker Units
+S042,SYN-GNEM-016,Cohort B,Baseline,0,51.74,-0.36,Synthetic Biomarker Units
+S042,SYN-GNEM-016,Cohort B,Month 3,3,57.94,5.84,Synthetic Biomarker Units
+S042,SYN-GNEM-016,Cohort B,Month 6,6,59.5,7.4,Synthetic Biomarker Units
+S042,SYN-GNEM-016,Cohort B,Month 12,12,62.24,10.14,Synthetic Biomarker Units
+S042,SYN-GNEM-016,Cohort B,Month 18,18,63.62,11.52,Synthetic Biomarker Units
+S043,SYN-GNEM-016,Cohort B,Baseline,0,44.48,-0.52,Synthetic Biomarker Units
+S043,SYN-GNEM-016,Cohort B,Month 3,3,49.24,4.24,Synthetic Biomarker Units
+S043,SYN-GNEM-016,Cohort B,Month 6,6,51.15,6.15,Synthetic Biomarker Units
+S043,SYN-GNEM-016,Cohort B,Month 12,12,53.78,8.78,Synthetic Biomarker Units
+S043,SYN-GNEM-016,Cohort B,Month 18,18,56.52,11.52,Synthetic Biomarker Units
+S044,SYN-GNEM-016,Cohort B,Baseline,0,71.16,-1.04,Synthetic Biomarker Units
+S044,SYN-GNEM-016,Cohort B,Month 6,6,81.63,9.43,Synthetic Biomarker Units
+S044,SYN-GNEM-016,Cohort B,Month 18,18,85.31,13.11,Synthetic Biomarker Units
+S045,SYN-GNEM-016,Cohort B,Baseline,0,55.45,-0.25,Synthetic Biomarker Units
+S045,SYN-GNEM-016,Cohort B,Month 3,3,60.14,4.44,Synthetic Biomarker Units
+S045,SYN-GNEM-016,Cohort B,Month 6,6,63.6,7.9,Synthetic Biomarker Units
+S045,SYN-GNEM-016,Cohort B,Month 12,12,66.95,11.25,Synthetic Biomarker Units
+S045,SYN-GNEM-016,Cohort B,Month 18,18,67.48,11.78,Synthetic Biomarker Units
+S046,SYN-GNEM-016,Cohort B,Baseline,0,50.61,-0.59,Synthetic Biomarker Units
+S046,SYN-GNEM-016,Cohort B,Month 3,3,57.06,5.86,Synthetic Biomarker Units
+S046,SYN-GNEM-016,Cohort B,Month 6,6,57.99,6.79,Synthetic Biomarker Units
+S046,SYN-GNEM-016,Cohort B,Month 12,12,60.74,9.54,Synthetic Biomarker Units
+S046,SYN-GNEM-016,Cohort B,Month 18,18,63.2,12.0,Synthetic Biomarker Units
+S047,SYN-GNEM-016,Cohort B,Baseline,0,55.06,-0.94,Synthetic Biomarker Units
+S047,SYN-GNEM-016,Cohort B,Month 3,3,60.78,4.78,Synthetic Biomarker Units
+S047,SYN-GNEM-016,Cohort B,Month 6,6,63.19,7.19,Synthetic Biomarker Units
+S047,SYN-GNEM-016,Cohort B,Month 12,12,65.33,9.33,Synthetic Biomarker Units
+S047,SYN-GNEM-016,Cohort B,Month 18,18,66.72,10.72,Synthetic Biomarker Units
+S048,SYN-GNEM-016,Cohort B,Baseline,0,52.54,-0.26,Synthetic Biomarker Units
+S048,SYN-GNEM-016,Cohort B,Month 3,3,57.47,4.67,Synthetic Biomarker Units
+S048,SYN-GNEM-016,Cohort B,Month 6,6,56.88,4.08,Synthetic Biomarker Units
+S048,SYN-GNEM-016,Cohort B,Month 12,12,62.97,10.17,Synthetic Biomarker Units
+S048,SYN-GNEM-016,Cohort B,Month 18,18,60.79,7.99,Synthetic Biomarker Units
+S049,SYN-GNEM-016,Cohort B,Baseline,0,67.06,2.86,Synthetic Biomarker Units
+S049,SYN-GNEM-016,Cohort B,Month 3,3,70.7,6.5,Synthetic Biomarker Units
+S049,SYN-GNEM-016,Cohort B,Month 6,6,71.2,7.0,Synthetic Biomarker Units
+S049,SYN-GNEM-016,Cohort B,Month 12,12,75.59,11.39,Synthetic Biomarker Units
+S049,SYN-GNEM-016,Cohort B,Month 18,18,76.48,12.28,Synthetic Biomarker Units
+S050,SYN-GNEM-016,Cohort B,Baseline,0,45.94,-0.06,Synthetic Biomarker Units
+S050,SYN-GNEM-016,Cohort B,Month 3,3,50.92,4.92,Synthetic Biomarker Units
+S050,SYN-GNEM-016,Cohort B,Month 6,6,54.35,8.35,Synthetic Biomarker Units
+S050,SYN-GNEM-016,Cohort B,Month 12,12,54.82,8.82,Synthetic Biomarker Units
+S050,SYN-GNEM-016,Cohort B,Month 18,18,59.32,13.32,Synthetic Biomarker Units
+S051,SYN-GNEM-016,Cohort B,Baseline,0,46.32,1.42,Synthetic Biomarker Units
+S051,SYN-GNEM-016,Cohort B,Month 3,3,50.84,5.94,Synthetic Biomarker Units
+S051,SYN-GNEM-016,Cohort B,Month 6,6,52.38,7.48,Synthetic Biomarker Units
+S051,SYN-GNEM-016,Cohort B,Month 12,12,55.98,11.08,Synthetic Biomarker Units
+S051,SYN-GNEM-016,Cohort B,Month 18,18,55.06,10.16,Synthetic Biomarker Units
+S052,SYN-GNEM-016,Cohort B,Baseline,0,52.2,0.4,Synthetic Biomarker Units
+S052,SYN-GNEM-016,Cohort B,Month 3,3,56.48,4.68,Synthetic Biomarker Units
+S052,SYN-GNEM-016,Cohort B,Month 6,6,58.34,6.54,Synthetic Biomarker Units
+S052,SYN-GNEM-016,Cohort B,Month 12,12,61.13,9.33,Synthetic Biomarker Units
+S052,SYN-GNEM-016,Cohort B,Month 18,18,63.34,11.54,Synthetic Biomarker Units
+S053,SYN-GNEM-016,Cohort B,Baseline,0,56.23,0.83,Synthetic Biomarker Units
+S053,SYN-GNEM-016,Cohort B,Month 3,3,60.69,5.29,Synthetic Biomarker Units
+S053,SYN-GNEM-016,Cohort B,Month 6,6,63.65,8.25,Synthetic Biomarker Units
+S053,SYN-GNEM-016,Cohort B,Month 12,12,66.03,10.63,Synthetic Biomarker Units
+S053,SYN-GNEM-016,Cohort B,Month 18,18,68.0,12.6,Synthetic Biomarker Units
+S054,SYN-GNEM-016,Cohort B,Baseline,0,50.96,-0.14,Synthetic Biomarker Units
+S054,SYN-GNEM-016,Cohort B,Month 3,3,56.8,5.7,Synthetic Biomarker Units
+S054,SYN-GNEM-016,Cohort B,Month 6,6,57.66,6.56,Synthetic Biomarker Units
+S054,SYN-GNEM-016,Cohort B,Month 12,12,60.11,9.01,Synthetic Biomarker Units
+S054,SYN-GNEM-016,Cohort B,Month 18,18,60.75,9.65,Synthetic Biomarker Units
+S055,SYN-GNEM-016,Cohort B,Baseline,0,63.09,1.19,Synthetic Biomarker Units
+S055,SYN-GNEM-016,Cohort B,Month 3,3,67.19,5.29,Synthetic Biomarker Units
+S055,SYN-GNEM-016,Cohort B,Month 6,6,69.29,7.39,Synthetic Biomarker Units
+S055,SYN-GNEM-016,Cohort B,Month 12,12,71.62,9.72,Synthetic Biomarker Units
+S055,SYN-GNEM-016,Cohort B,Month 18,18,75.24,13.34,Synthetic Biomarker Units
+S056,SYN-GNEM-016,Cohort B,Baseline,0,46.26,-1.14,Synthetic Biomarker Units
+S056,SYN-GNEM-016,Cohort B,Month 3,3,52.4,5.0,Synthetic Biomarker Units
+S056,SYN-GNEM-016,Cohort B,Month 6,6,55.8,8.4,Synthetic Biomarker Units
+S056,SYN-GNEM-016,Cohort B,Month 12,12,56.15,8.75,Synthetic Biomarker Units
+S056,SYN-GNEM-016,Cohort B,Month 18,18,58.67,11.27,Synthetic Biomarker Units
+S057,SYN-GNEM-016,Cohort B,Baseline,0,61.39,-1.51,Synthetic Biomarker Units
+S057,SYN-GNEM-016,Cohort B,Month 6,6,70.03,7.13,Synthetic Biomarker Units
+S057,SYN-GNEM-016,Cohort B,Month 12,12,72.03,9.13,Synthetic Biomarker Units
+S057,SYN-GNEM-016,Cohort B,Month 18,18,75.47,12.57,Synthetic Biomarker Units
+S058,SYN-GNEM-016,Cohort B,Month 3,3,57.18,6.58,Synthetic Biomarker Units
+S058,SYN-GNEM-016,Cohort B,Month 6,6,55.87,5.27,Synthetic Biomarker Units
+S058,SYN-GNEM-016,Cohort B,Month 12,12,60.12,9.52,Synthetic Biomarker Units
+S058,SYN-GNEM-016,Cohort B,Month 18,18,62.79,12.19,Synthetic Biomarker Units
+S059,SYN-GNEM-016,Cohort B,Baseline,0,54.58,-1.12,Synthetic Biomarker Units
+S059,SYN-GNEM-016,Cohort B,Month 3,3,62.18,6.48,Synthetic Biomarker Units
+S059,SYN-GNEM-016,Cohort B,Month 6,6,64.02,8.32,Synthetic Biomarker Units
+S059,SYN-GNEM-016,Cohort B,Month 12,12,65.38,9.68,Synthetic Biomarker Units
+S059,SYN-GNEM-016,Cohort B,Month 18,18,65.96,10.26,Synthetic Biomarker Units
+S060,SYN-GNEM-016,Cohort B,Baseline,0,48.79,-0.51,Synthetic Biomarker Units
+S060,SYN-GNEM-016,Cohort B,Month 3,3,56.18,6.88,Synthetic Biomarker Units
+S060,SYN-GNEM-016,Cohort B,Month 6,6,57.06,7.76,Synthetic Biomarker Units
+S060,SYN-GNEM-016,Cohort B,Month 12,12,60.36,11.06,Synthetic Biomarker Units
+S060,SYN-GNEM-016,Cohort B,Month 18,18,60.12,10.82,Synthetic Biomarker Units
+S061,SYN-GNEM-016,Cohort B,Baseline,0,41.39,0.99,Synthetic Biomarker Units
+S061,SYN-GNEM-016,Cohort B,Month 3,3,47.7,7.3,Synthetic Biomarker Units
+S061,SYN-GNEM-016,Cohort B,Month 6,6,49.11,8.71,Synthetic Biomarker Units
+S061,SYN-GNEM-016,Cohort B,Month 12,12,50.5,10.1,Synthetic Biomarker Units
+S061,SYN-GNEM-016,Cohort B,Month 18,18,52.53,12.13,Synthetic Biomarker Units
+S062,SYN-GNEM-016,Cohort B,Baseline,0,49.45,-0.35,Synthetic Biomarker Units
+S062,SYN-GNEM-016,Cohort B,Month 3,3,54.82,5.02,Synthetic Biomarker Units
+S062,SYN-GNEM-016,Cohort B,Month 6,6,59.3,9.5,Synthetic Biomarker Units
+S062,SYN-GNEM-016,Cohort B,Month 12,12,60.38,10.58,Synthetic Biomarker Units
+S062,SYN-GNEM-016,Cohort B,Month 18,18,60.6,10.8,Synthetic Biomarker Units
+S063,SYN-GNEM-016,Cohort B,Baseline,0,43.89,0.39,Synthetic Biomarker Units
+S063,SYN-GNEM-016,Cohort B,Month 3,3,49.48,5.98,Synthetic Biomarker Units
+S063,SYN-GNEM-016,Cohort B,Month 6,6,49.74,6.24,Synthetic Biomarker Units
+S063,SYN-GNEM-016,Cohort B,Month 12,12,55.13,11.63,Synthetic Biomarker Units
+S063,SYN-GNEM-016,Cohort B,Month 18,18,53.77,10.27,Synthetic Biomarker Units
+S064,SYN-GNEM-016,Cohort B,Baseline,0,56.03,0.33,Synthetic Biomarker Units
+S064,SYN-GNEM-016,Cohort B,Month 6,6,63.45,7.75,Synthetic Biomarker Units
+S064,SYN-GNEM-016,Cohort B,Month 12,12,64.93,9.23,Synthetic Biomarker Units
+S064,SYN-GNEM-016,Cohort B,Month 18,18,67.6,11.9,Synthetic Biomarker Units
+S065,SYN-GNEM-016,Cohort B,Baseline,0,33.38,-0.42,Synthetic Biomarker Units
+S065,SYN-GNEM-016,Cohort B,Month 3,3,39.66,5.86,Synthetic Biomarker Units
+S065,SYN-GNEM-016,Cohort B,Month 6,6,39.93,6.13,Synthetic Biomarker Units
+S065,SYN-GNEM-016,Cohort B,Month 12,12,43.33,9.53,Synthetic Biomarker Units
+S065,SYN-GNEM-016,Cohort B,Month 18,18,44.53,10.73,Synthetic Biomarker Units
+S066,SYN-GNEM-016,Cohort B,Baseline,0,36.31,-0.39,Synthetic Biomarker Units
+S066,SYN-GNEM-016,Cohort B,Month 3,3,42.51,5.81,Synthetic Biomarker Units
+S066,SYN-GNEM-016,Cohort B,Month 6,6,43.94,7.24,Synthetic Biomarker Units
+S066,SYN-GNEM-016,Cohort B,Month 12,12,46.51,9.81,Synthetic Biomarker Units
+S066,SYN-GNEM-016,Cohort B,Month 18,18,47.82,11.12,Synthetic Biomarker Units
+S067,SYN-GNEM-016,Cohort B,Baseline,0,66.6,-1.5,Synthetic Biomarker Units
+S067,SYN-GNEM-016,Cohort B,Month 3,3,71.92,3.82,Synthetic Biomarker Units
+S067,SYN-GNEM-016,Cohort B,Month 6,6,75.85,7.75,Synthetic Biomarker Units
+S067,SYN-GNEM-016,Cohort B,Month 12,12,77.89,9.79,Synthetic Biomarker Units
+S067,SYN-GNEM-016,Cohort B,Month 18,18,79.33,11.23,Synthetic Biomarker Units
+S068,SYN-GNEM-016,Cohort B,Baseline,0,41.95,-2.55,Synthetic Biomarker Units
+S068,SYN-GNEM-016,Cohort B,Month 3,3,49.15,4.65,Synthetic Biomarker Units
+S068,SYN-GNEM-016,Cohort B,Month 6,6,52.28,7.78,Synthetic Biomarker Units
+S068,SYN-GNEM-016,Cohort B,Month 12,12,54.0,9.5,Synthetic Biomarker Units
+S068,SYN-GNEM-016,Cohort B,Month 18,18,57.97,13.47,Synthetic Biomarker Units
+S069,SYN-GNEM-016,Cohort B,Baseline,0,42.45,-1.45,Synthetic Biomarker Units
+S069,SYN-GNEM-016,Cohort B,Month 3,3,49.6,5.7,Synthetic Biomarker Units
+S069,SYN-GNEM-016,Cohort B,Month 6,6,51.89,7.99,Synthetic Biomarker Units
+S069,SYN-GNEM-016,Cohort B,Month 12,12,54.31,10.41,Synthetic Biomarker Units
+S069,SYN-GNEM-016,Cohort B,Month 18,18,54.98,11.08,Synthetic Biomarker Units
+S070,SYN-GNEM-016,Cohort B,Baseline,0,44.9,-0.3,Synthetic Biomarker Units
+S070,SYN-GNEM-016,Cohort B,Month 3,3,50.96,5.76,Synthetic Biomarker Units
+S070,SYN-GNEM-016,Cohort B,Month 6,6,52.43,7.23,Synthetic Biomarker Units
+S070,SYN-GNEM-016,Cohort B,Month 12,12,56.86,11.66,Synthetic Biomarker Units
+S070,SYN-GNEM-016,Cohort B,Month 18,18,57.76,12.56,Synthetic Biomarker Units
+S071,SYN-GNEM-016,Cohort B,Baseline,0,64.21,0.91,Synthetic Biomarker Units
+S071,SYN-GNEM-016,Cohort B,Month 3,3,67.9,4.6,Synthetic Biomarker Units
+S071,SYN-GNEM-016,Cohort B,Month 6,6,70.87,7.57,Synthetic Biomarker Units
+S071,SYN-GNEM-016,Cohort B,Month 12,12,71.63,8.33,Synthetic Biomarker Units
+S071,SYN-GNEM-016,Cohort B,Month 18,18,74.92,11.62,Synthetic Biomarker Units
+S072,SYN-GNEM-016,Cohort B,Baseline,0,68.05,1.95,Synthetic Biomarker Units
+S072,SYN-GNEM-016,Cohort B,Month 3,3,71.52,5.42,Synthetic Biomarker Units
+S072,SYN-GNEM-016,Cohort B,Month 6,6,74.21,8.11,Synthetic Biomarker Units
+S072,SYN-GNEM-016,Cohort B,Month 12,12,76.87,10.77,Synthetic Biomarker Units
+S072,SYN-GNEM-016,Cohort B,Month 18,18,77.73,11.63,Synthetic Biomarker Units
+S073,SYN-GNEM-016,Cohort B,Baseline,0,46.2,-1.6,Synthetic Biomarker Units
+S073,SYN-GNEM-016,Cohort B,Month 3,3,53.4,5.6,Synthetic Biomarker Units
+S073,SYN-GNEM-016,Cohort B,Month 6,6,55.24,7.44,Synthetic Biomarker Units
+S073,SYN-GNEM-016,Cohort B,Month 12,12,57.56,9.76,Synthetic Biomarker Units
+S073,SYN-GNEM-016,Cohort B,Month 18,18,59.23,11.43,Synthetic Biomarker Units
+S074,SYN-GNEM-016,Cohort B,Baseline,0,52.28,0.88,Synthetic Biomarker Units
+S074,SYN-GNEM-016,Cohort B,Month 3,3,57.12,5.72,Synthetic Biomarker Units
+S074,SYN-GNEM-016,Cohort B,Month 6,6,58.02,6.62,Synthetic Biomarker Units
+S074,SYN-GNEM-016,Cohort B,Month 12,12,61.56,10.16,Synthetic Biomarker Units
+S074,SYN-GNEM-016,Cohort B,Month 18,18,62.56,11.16,Synthetic Biomarker Units
+S075,SYN-GNEM-016,Cohort B,Baseline,0,50.58,-1.02,Synthetic Biomarker Units
+S075,SYN-GNEM-016,Cohort B,Month 3,3,56.23,4.63,Synthetic Biomarker Units
+S075,SYN-GNEM-016,Cohort B,Month 6,6,58.79,7.19,Synthetic Biomarker Units
+S075,SYN-GNEM-016,Cohort B,Month 12,12,63.03,11.43,Synthetic Biomarker Units
+S075,SYN-GNEM-016,Cohort B,Month 18,18,61.8,10.2,Synthetic Biomarker Units
+S076,SYN-GNEM-016,Cohort B,Baseline,0,58.08,1.08,Synthetic Biomarker Units
+S076,SYN-GNEM-016,Cohort B,Month 3,3,60.56,3.56,Synthetic Biomarker Units
+S076,SYN-GNEM-016,Cohort B,Month 6,6,64.34,7.34,Synthetic Biomarker Units
+S076,SYN-GNEM-016,Cohort B,Month 12,12,66.97,9.97,Synthetic Biomarker Units
+S076,SYN-GNEM-016,Cohort B,Month 18,18,68.15,11.15,Synthetic Biomarker Units
+S077,SYN-GNEM-016,Cohort B,Baseline,0,65.24,1.14,Synthetic Biomarker Units
+S077,SYN-GNEM-016,Cohort B,Month 3,3,70.44,6.34,Synthetic Biomarker Units
+S077,SYN-GNEM-016,Cohort B,Month 6,6,72.31,8.21,Synthetic Biomarker Units
+S077,SYN-GNEM-016,Cohort B,Month 12,12,75.48,11.38,Synthetic Biomarker Units
+S077,SYN-GNEM-016,Cohort B,Month 18,18,73.81,9.71,Synthetic Biomarker Units
+S078,SYN-GNEM-016,Cohort B,Baseline,0,63.0,0.0,Synthetic Biomarker Units
+S078,SYN-GNEM-016,Cohort B,Month 3,3,67.54,4.54,Synthetic Biomarker Units
+S078,SYN-GNEM-016,Cohort B,Month 6,6,70.44,7.44,Synthetic Biomarker Units
+S078,SYN-GNEM-016,Cohort B,Month 12,12,71.33,8.33,Synthetic Biomarker Units
+S078,SYN-GNEM-016,Cohort B,Month 18,18,74.45,11.45,Synthetic Biomarker Units
+S079,SYN-GNEM-016,Cohort B,Baseline,0,47.19,1.89,Synthetic Biomarker Units
+S079,SYN-GNEM-016,Cohort B,Month 3,3,50.09,4.79,Synthetic Biomarker Units
+S079,SYN-GNEM-016,Cohort B,Month 6,6,55.09,9.79,Synthetic Biomarker Units
+S079,SYN-GNEM-016,Cohort B,Month 12,12,55.16,9.86,Synthetic Biomarker Units
+S079,SYN-GNEM-016,Cohort B,Month 18,18,57.37,12.07,Synthetic Biomarker Units
+S080,SYN-GNEM-016,Cohort B,Baseline,0,44.79,-1.31,Synthetic Biomarker Units
+S080,SYN-GNEM-016,Cohort B,Month 3,3,52.69,6.59,Synthetic Biomarker Units
+S080,SYN-GNEM-016,Cohort B,Month 6,6,54.81,8.71,Synthetic Biomarker Units
+S080,SYN-GNEM-016,Cohort B,Month 12,12,55.15,9.05,Synthetic Biomarker Units
+S080,SYN-GNEM-016,Cohort B,Month 18,18,57.79,11.69,Synthetic Biomarker Units
+S081,SYN-GNEM-016,Cohort C,Baseline,0,47.94,0.34,Synthetic Biomarker Units
+S081,SYN-GNEM-016,Cohort C,Month 3,3,56.42,8.82,Synthetic Biomarker Units
+S081,SYN-GNEM-016,Cohort C,Month 6,6,59.73,12.13,Synthetic Biomarker Units
+S081,SYN-GNEM-016,Cohort C,Month 12,12,62.82,15.22,Synthetic Biomarker Units
+S081,SYN-GNEM-016,Cohort C,Month 18,18,64.67,17.07,Synthetic Biomarker Units
+S082,SYN-GNEM-016,Cohort C,Baseline,0,51.86,0.86,Synthetic Biomarker Units
+S082,SYN-GNEM-016,Cohort C,Month 3,3,60.35,9.35,Synthetic Biomarker Units
+S082,SYN-GNEM-016,Cohort C,Month 6,6,63.0,12.0,Synthetic Biomarker Units
+S082,SYN-GNEM-016,Cohort C,Month 12,12,66.62,15.62,Synthetic Biomarker Units
+S082,SYN-GNEM-016,Cohort C,Month 18,18,67.57,16.57,Synthetic Biomarker Units
+S083,SYN-GNEM-016,Cohort C,Baseline,0,42.22,-0.28,Synthetic Biomarker Units
+S083,SYN-GNEM-016,Cohort C,Month 3,3,49.91,7.41,Synthetic Biomarker Units
+S083,SYN-GNEM-016,Cohort C,Month 6,6,52.26,9.76,Synthetic Biomarker Units
+S083,SYN-GNEM-016,Cohort C,Month 12,12,58.43,15.93,Synthetic Biomarker Units
+S083,SYN-GNEM-016,Cohort C,Month 18,18,60.85,18.35,Synthetic Biomarker Units
+S084,SYN-GNEM-016,Cohort C,Baseline,0,57.67,0.37,Synthetic Biomarker Units
+S084,SYN-GNEM-016,Cohort C,Month 3,3,67.03,9.73,Synthetic Biomarker Units
+S084,SYN-GNEM-016,Cohort C,Month 6,6,67.89,10.59,Synthetic Biomarker Units
+S084,SYN-GNEM-016,Cohort C,Month 12,12,72.01,14.71,Synthetic Biomarker Units
+S084,SYN-GNEM-016,Cohort C,Month 18,18,73.1,15.8,Synthetic Biomarker Units
+S085,SYN-GNEM-016,Cohort C,Baseline,0,54.31,-0.09,Synthetic Biomarker Units
+S085,SYN-GNEM-016,Cohort C,Month 3,3,62.17,7.77,Synthetic Biomarker Units
+S085,SYN-GNEM-016,Cohort C,Month 6,6,65.22,10.82,Synthetic Biomarker Units
+S085,SYN-GNEM-016,Cohort C,Month 12,12,70.53,16.13,Synthetic Biomarker Units
+S085,SYN-GNEM-016,Cohort C,Month 18,18,73.06,18.66,Synthetic Biomarker Units
+S086,SYN-GNEM-016,Cohort C,Baseline,0,47.75,-0.45,Synthetic Biomarker Units
+S086,SYN-GNEM-016,Cohort C,Month 3,3,58.08,9.88,Synthetic Biomarker Units
+S086,SYN-GNEM-016,Cohort C,Month 6,6,59.12,10.92,Synthetic Biomarker Units
+S086,SYN-GNEM-016,Cohort C,Month 12,12,63.81,15.61,Synthetic Biomarker Units
+S086,SYN-GNEM-016,Cohort C,Month 18,18,68.55,20.35,Synthetic Biomarker Units
+S087,SYN-GNEM-016,Cohort C,Baseline,0,60.61,-1.19,Synthetic Biomarker Units
+S087,SYN-GNEM-016,Cohort C,Month 3,3,70.97,9.17,Synthetic Biomarker Units
+S087,SYN-GNEM-016,Cohort C,Month 6,6,73.5,11.7,Synthetic Biomarker Units
+S087,SYN-GNEM-016,Cohort C,Month 12,12,77.19,15.39,Synthetic Biomarker Units
+S087,SYN-GNEM-016,Cohort C,Month 18,18,77.13,15.33,Synthetic Biomarker Units
+S088,SYN-GNEM-016,Cohort C,Baseline,0,39.93,-0.47,Synthetic Biomarker Units
+S088,SYN-GNEM-016,Cohort C,Month 3,3,49.65,9.25,Synthetic Biomarker Units
+S088,SYN-GNEM-016,Cohort C,Month 6,6,52.31,11.91,Synthetic Biomarker Units
+S088,SYN-GNEM-016,Cohort C,Month 18,18,59.45,19.05,Synthetic Biomarker Units
+S089,SYN-GNEM-016,Cohort C,Baseline,0,49.07,-0.93,Synthetic Biomarker Units
+S089,SYN-GNEM-016,Cohort C,Month 3,3,57.46,7.46,Synthetic Biomarker Units
+S089,SYN-GNEM-016,Cohort C,Month 6,6,63.16,13.16,Synthetic Biomarker Units
+S089,SYN-GNEM-016,Cohort C,Month 12,12,63.82,13.82,Synthetic Biomarker Units
+S089,SYN-GNEM-016,Cohort C,Month 18,18,67.24,17.24,Synthetic Biomarker Units
+S090,SYN-GNEM-016,Cohort C,Baseline,0,52.6,1.4,Synthetic Biomarker Units
+S090,SYN-GNEM-016,Cohort C,Month 3,3,59.72,8.52,Synthetic Biomarker Units
+S090,SYN-GNEM-016,Cohort C,Month 6,6,64.08,12.88,Synthetic Biomarker Units
+S090,SYN-GNEM-016,Cohort C,Month 12,12,63.07,11.87,Synthetic Biomarker Units
+S090,SYN-GNEM-016,Cohort C,Month 18,18,68.76,17.56,Synthetic Biomarker Units
+S091,SYN-GNEM-016,Cohort C,Baseline,0,47.01,0.11,Synthetic Biomarker Units
+S091,SYN-GNEM-016,Cohort C,Month 3,3,52.79,5.89,Synthetic Biomarker Units
+S091,SYN-GNEM-016,Cohort C,Month 6,6,58.53,11.63,Synthetic Biomarker Units
+S091,SYN-GNEM-016,Cohort C,Month 12,12,61.18,14.28,Synthetic Biomarker Units
+S091,SYN-GNEM-016,Cohort C,Month 18,18,64.75,17.85,Synthetic Biomarker Units
+S092,SYN-GNEM-016,Cohort C,Baseline,0,64.36,0.96,Synthetic Biomarker Units
+S092,SYN-GNEM-016,Cohort C,Month 3,3,70.39,6.99,Synthetic Biomarker Units
+S092,SYN-GNEM-016,Cohort C,Month 6,6,76.11,12.71,Synthetic Biomarker Units
+S092,SYN-GNEM-016,Cohort C,Month 12,12,80.04,16.64,Synthetic Biomarker Units
+S093,SYN-GNEM-016,Cohort C,Baseline,0,56.7,1.5,Synthetic Biomarker Units
+S093,SYN-GNEM-016,Cohort C,Month 3,3,63.38,8.18,Synthetic Biomarker Units
+S093,SYN-GNEM-016,Cohort C,Month 6,6,65.54,10.34,Synthetic Biomarker Units
+S093,SYN-GNEM-016,Cohort C,Month 12,12,69.09,13.89,Synthetic Biomarker Units
+S093,SYN-GNEM-016,Cohort C,Month 18,18,73.24,18.04,Synthetic Biomarker Units
+S094,SYN-GNEM-016,Cohort C,Baseline,0,62.22,1.22,Synthetic Biomarker Units
+S094,SYN-GNEM-016,Cohort C,Month 3,3,68.46,7.46,Synthetic Biomarker Units
+S094,SYN-GNEM-016,Cohort C,Month 6,6,70.31,9.31,Synthetic Biomarker Units
+S094,SYN-GNEM-016,Cohort C,Month 12,12,77.71,16.71,Synthetic Biomarker Units
+S094,SYN-GNEM-016,Cohort C,Month 18,18,76.99,15.99,Synthetic Biomarker Units
+S095,SYN-GNEM-016,Cohort C,Baseline,0,38.67,-1.53,Synthetic Biomarker Units
+S095,SYN-GNEM-016,Cohort C,Month 3,3,48.37,8.17,Synthetic Biomarker Units
+S095,SYN-GNEM-016,Cohort C,Month 6,6,53.57,13.37,Synthetic Biomarker Units
+S095,SYN-GNEM-016,Cohort C,Month 12,12,55.49,15.29,Synthetic Biomarker Units
+S095,SYN-GNEM-016,Cohort C,Month 18,18,56.62,16.42,Synthetic Biomarker Units
+S096,SYN-GNEM-016,Cohort C,Baseline,0,51.03,1.23,Synthetic Biomarker Units
+S096,SYN-GNEM-016,Cohort C,Month 3,3,56.64,6.84,Synthetic Biomarker Units
+S096,SYN-GNEM-016,Cohort C,Month 6,6,61.07,11.27,Synthetic Biomarker Units
+S096,SYN-GNEM-016,Cohort C,Month 12,12,64.91,15.11,Synthetic Biomarker Units
+S096,SYN-GNEM-016,Cohort C,Month 18,18,68.24,18.44,Synthetic Biomarker Units
+S097,SYN-GNEM-016,Cohort C,Baseline,0,34.25,1.45,Synthetic Biomarker Units
+S097,SYN-GNEM-016,Cohort C,Month 3,3,41.06,8.26,Synthetic Biomarker Units
+S097,SYN-GNEM-016,Cohort C,Month 6,6,45.87,13.07,Synthetic Biomarker Units
+S097,SYN-GNEM-016,Cohort C,Month 18,18,47.6,14.8,Synthetic Biomarker Units
+S098,SYN-GNEM-016,Cohort C,Baseline,0,50.69,1.09,Synthetic Biomarker Units
+S098,SYN-GNEM-016,Cohort C,Month 3,3,59.75,10.15,Synthetic Biomarker Units
+S098,SYN-GNEM-016,Cohort C,Month 6,6,59.52,9.92,Synthetic Biomarker Units
+S098,SYN-GNEM-016,Cohort C,Month 12,12,64.84,15.24,Synthetic Biomarker Units
+S098,SYN-GNEM-016,Cohort C,Month 18,18,67.2,17.6,Synthetic Biomarker Units
+S099,SYN-GNEM-016,Cohort C,Baseline,0,37.03,-0.67,Synthetic Biomarker Units
+S099,SYN-GNEM-016,Cohort C,Month 3,3,48.03,10.33,Synthetic Biomarker Units
+S099,SYN-GNEM-016,Cohort C,Month 6,6,50.41,12.71,Synthetic Biomarker Units
+S099,SYN-GNEM-016,Cohort C,Month 12,12,53.72,16.02,Synthetic Biomarker Units
+S099,SYN-GNEM-016,Cohort C,Month 18,18,54.62,16.92,Synthetic Biomarker Units
+S100,SYN-GNEM-016,Cohort C,Baseline,0,52.7,-0.1,Synthetic Biomarker Units
+S100,SYN-GNEM-016,Cohort C,Month 3,3,61.77,8.97,Synthetic Biomarker Units
+S100,SYN-GNEM-016,Cohort C,Month 6,6,64.39,11.59,Synthetic Biomarker Units
+S100,SYN-GNEM-016,Cohort C,Month 12,12,67.38,14.58,Synthetic Biomarker Units
+S100,SYN-GNEM-016,Cohort C,Month 18,18,70.13,17.33,Synthetic Biomarker Units
+S101,SYN-GNEM-016,Cohort C,Baseline,0,35.35,-1.55,Synthetic Biomarker Units
+S101,SYN-GNEM-016,Cohort C,Month 3,3,44.97,8.07,Synthetic Biomarker Units
+S101,SYN-GNEM-016,Cohort C,Month 6,6,48.76,11.86,Synthetic Biomarker Units
+S101,SYN-GNEM-016,Cohort C,Month 12,12,51.01,14.11,Synthetic Biomarker Units
+S101,SYN-GNEM-016,Cohort C,Month 18,18,54.41,17.51,Synthetic Biomarker Units
+S102,SYN-GNEM-016,Cohort C,Baseline,0,44.31,-1.29,Synthetic Biomarker Units
+S102,SYN-GNEM-016,Cohort C,Month 3,3,55.03,9.43,Synthetic Biomarker Units
+S102,SYN-GNEM-016,Cohort C,Month 6,6,56.02,10.42,Synthetic Biomarker Units
+S102,SYN-GNEM-016,Cohort C,Month 12,12,61.81,16.21,Synthetic Biomarker Units
+S102,SYN-GNEM-016,Cohort C,Month 18,18,65.39,19.79,Synthetic Biomarker Units
+S103,SYN-GNEM-016,Cohort C,Baseline,0,52.08,-0.52,Synthetic Biomarker Units
+S103,SYN-GNEM-016,Cohort C,Month 6,6,64.26,11.66,Synthetic Biomarker Units
+S103,SYN-GNEM-016,Cohort C,Month 12,12,67.66,15.06,Synthetic Biomarker Units
+S103,SYN-GNEM-016,Cohort C,Month 18,18,71.32,18.72,Synthetic Biomarker Units
+S104,SYN-GNEM-016,Cohort C,Baseline,0,64.91,0.91,Synthetic Biomarker Units
+S104,SYN-GNEM-016,Cohort C,Month 3,3,72.82,8.82,Synthetic Biomarker Units
+S104,SYN-GNEM-016,Cohort C,Month 6,6,74.86,10.86,Synthetic Biomarker Units
+S104,SYN-GNEM-016,Cohort C,Month 12,12,79.24,15.24,Synthetic Biomarker Units
+S104,SYN-GNEM-016,Cohort C,Month 18,18,82.65,18.65,Synthetic Biomarker Units
+S105,SYN-GNEM-016,Cohort C,Baseline,0,45.71,-0.99,Synthetic Biomarker Units
+S105,SYN-GNEM-016,Cohort C,Month 3,3,53.91,7.21,Synthetic Biomarker Units
+S105,SYN-GNEM-016,Cohort C,Month 6,6,59.08,12.38,Synthetic Biomarker Units
+S105,SYN-GNEM-016,Cohort C,Month 12,12,62.42,15.72,Synthetic Biomarker Units
+S105,SYN-GNEM-016,Cohort C,Month 18,18,63.86,17.16,Synthetic Biomarker Units
+S106,SYN-GNEM-016,Cohort C,Baseline,0,42.76,-0.74,Synthetic Biomarker Units
+S106,SYN-GNEM-016,Cohort C,Month 3,3,51.13,7.63,Synthetic Biomarker Units
+S106,SYN-GNEM-016,Cohort C,Month 6,6,53.83,10.33,Synthetic Biomarker Units
+S106,SYN-GNEM-016,Cohort C,Month 12,12,60.64,17.14,Synthetic Biomarker Units
+S107,SYN-GNEM-016,Cohort C,Baseline,0,40.49,-0.11,Synthetic Biomarker Units
+S107,SYN-GNEM-016,Cohort C,Month 3,3,48.75,8.15,Synthetic Biomarker Units
+S107,SYN-GNEM-016,Cohort C,Month 6,6,52.38,11.78,Synthetic Biomarker Units
+S107,SYN-GNEM-016,Cohort C,Month 12,12,56.97,16.37,Synthetic Biomarker Units
+S107,SYN-GNEM-016,Cohort C,Month 18,18,56.8,16.2,Synthetic Biomarker Units
+S108,SYN-GNEM-016,Cohort C,Baseline,0,50.76,-1.84,Synthetic Biomarker Units
+S108,SYN-GNEM-016,Cohort C,Month 3,3,60.07,7.47,Synthetic Biomarker Units
+S108,SYN-GNEM-016,Cohort C,Month 6,6,66.56,13.96,Synthetic Biomarker Units
+S108,SYN-GNEM-016,Cohort C,Month 12,12,67.38,14.78,Synthetic Biomarker Units
+S108,SYN-GNEM-016,Cohort C,Month 18,18,70.39,17.79,Synthetic Biomarker Units
+S109,SYN-GNEM-016,Cohort C,Baseline,0,50.53,0.73,Synthetic Biomarker Units
+S109,SYN-GNEM-016,Cohort C,Month 3,3,59.32,9.52,Synthetic Biomarker Units
+S109,SYN-GNEM-016,Cohort C,Month 6,6,61.11,11.31,Synthetic Biomarker Units
+S109,SYN-GNEM-016,Cohort C,Month 12,12,65.45,15.65,Synthetic Biomarker Units
+S109,SYN-GNEM-016,Cohort C,Month 18,18,68.26,18.46,Synthetic Biomarker Units
+S110,SYN-GNEM-016,Cohort C,Baseline,0,43.18,-0.52,Synthetic Biomarker Units
+S110,SYN-GNEM-016,Cohort C,Month 6,6,55.22,11.52,Synthetic Biomarker Units
+S110,SYN-GNEM-016,Cohort C,Month 12,12,59.98,16.28,Synthetic Biomarker Units
+S110,SYN-GNEM-016,Cohort C,Month 18,18,60.84,17.14,Synthetic Biomarker Units
+S111,SYN-GNEM-016,Cohort C,Baseline,0,51.94,-1.16,Synthetic Biomarker Units
+S111,SYN-GNEM-016,Cohort C,Month 3,3,61.76,8.66,Synthetic Biomarker Units
+S111,SYN-GNEM-016,Cohort C,Month 6,6,65.75,12.65,Synthetic Biomarker Units
+S111,SYN-GNEM-016,Cohort C,Month 12,12,67.45,14.35,Synthetic Biomarker Units
+S111,SYN-GNEM-016,Cohort C,Month 18,18,70.63,17.53,Synthetic Biomarker Units
+S112,SYN-GNEM-016,Cohort C,Baseline,0,47.21,-1.69,Synthetic Biomarker Units
+S112,SYN-GNEM-016,Cohort C,Month 3,3,56.22,7.32,Synthetic Biomarker Units
+S112,SYN-GNEM-016,Cohort C,Month 6,6,60.69,11.79,Synthetic Biomarker Units
+S112,SYN-GNEM-016,Cohort C,Month 12,12,64.57,15.67,Synthetic Biomarker Units
+S112,SYN-GNEM-016,Cohort C,Month 18,18,68.51,19.61,Synthetic Biomarker Units
+S113,SYN-GNEM-016,Cohort C,Baseline,0,64.73,1.23,Synthetic Biomarker Units
+S113,SYN-GNEM-016,Cohort C,Month 3,3,70.05,6.55,Synthetic Biomarker Units
+S113,SYN-GNEM-016,Cohort C,Month 6,6,73.77,10.27,Synthetic Biomarker Units
+S113,SYN-GNEM-016,Cohort C,Month 12,12,77.54,14.04,Synthetic Biomarker Units
+S113,SYN-GNEM-016,Cohort C,Month 18,18,81.89,18.39,Synthetic Biomarker Units
+S114,SYN-GNEM-016,Cohort C,Baseline,0,58.05,2.75,Synthetic Biomarker Units
+S114,SYN-GNEM-016,Cohort C,Month 3,3,63.59,8.29,Synthetic Biomarker Units
+S114,SYN-GNEM-016,Cohort C,Month 6,6,67.27,11.97,Synthetic Biomarker Units
+S114,SYN-GNEM-016,Cohort C,Month 12,12,70.56,15.26,Synthetic Biomarker Units
+S114,SYN-GNEM-016,Cohort C,Month 18,18,73.32,18.02,Synthetic Biomarker Units
+S115,SYN-GNEM-016,Cohort C,Baseline,0,56.26,-0.24,Synthetic Biomarker Units
+S115,SYN-GNEM-016,Cohort C,Month 3,3,65.03,8.53,Synthetic Biomarker Units
+S115,SYN-GNEM-016,Cohort C,Month 6,6,68.52,12.02,Synthetic Biomarker Units
+S115,SYN-GNEM-016,Cohort C,Month 12,12,69.31,12.81,Synthetic Biomarker Units
+S115,SYN-GNEM-016,Cohort C,Month 18,18,76.36,19.86,Synthetic Biomarker Units
+S116,SYN-GNEM-016,Cohort C,Baseline,0,42.16,1.16,Synthetic Biomarker Units
+S116,SYN-GNEM-016,Cohort C,Month 3,3,48.93,7.93,Synthetic Biomarker Units
+S116,SYN-GNEM-016,Cohort C,Month 6,6,52.52,11.52,Synthetic Biomarker Units
+S116,SYN-GNEM-016,Cohort C,Month 12,12,55.02,14.02,Synthetic Biomarker Units
+S116,SYN-GNEM-016,Cohort C,Month 18,18,57.58,16.58,Synthetic Biomarker Units
+S117,SYN-GNEM-016,Cohort C,Baseline,0,51.89,1.29,Synthetic Biomarker Units
+S117,SYN-GNEM-016,Cohort C,Month 3,3,57.51,6.91,Synthetic Biomarker Units
+S117,SYN-GNEM-016,Cohort C,Month 6,6,62.31,11.71,Synthetic Biomarker Units
+S117,SYN-GNEM-016,Cohort C,Month 12,12,64.99,14.39,Synthetic Biomarker Units
+S117,SYN-GNEM-016,Cohort C,Month 18,18,67.81,17.21,Synthetic Biomarker Units
+S118,SYN-GNEM-016,Cohort C,Baseline,0,42.54,0.04,Synthetic Biomarker Units
+S118,SYN-GNEM-016,Cohort C,Month 3,3,51.43,8.93,Synthetic Biomarker Units
+S118,SYN-GNEM-016,Cohort C,Month 6,6,52.84,10.34,Synthetic Biomarker Units
+S118,SYN-GNEM-016,Cohort C,Month 12,12,58.63,16.13,Synthetic Biomarker Units
+S118,SYN-GNEM-016,Cohort C,Month 18,18,62.26,19.76,Synthetic Biomarker Units
+S119,SYN-GNEM-016,Cohort C,Baseline,0,61.68,1.08,Synthetic Biomarker Units
+S119,SYN-GNEM-016,Cohort C,Month 3,3,71.32,10.72,Synthetic Biomarker Units
+S119,SYN-GNEM-016,Cohort C,Month 6,6,71.16,10.56,Synthetic Biomarker Units
+S119,SYN-GNEM-016,Cohort C,Month 12,12,75.2,14.6,Synthetic Biomarker Units
+S119,SYN-GNEM-016,Cohort C,Month 18,18,80.48,19.88,Synthetic Biomarker Units
+S120,SYN-GNEM-016,Cohort C,Baseline,0,45.33,-0.37,Synthetic Biomarker Units
+S120,SYN-GNEM-016,Cohort C,Month 3,3,54.51,8.81,Synthetic Biomarker Units
+S120,SYN-GNEM-016,Cohort C,Month 6,6,57.3,11.6,Synthetic Biomarker Units
+S120,SYN-GNEM-016,Cohort C,Month 18,18,61.97,16.27,Synthetic Biomarker Units

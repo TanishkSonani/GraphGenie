@@ -1,0 +1,15 @@
+Field,Value
+Study_ID,SYN-GNEM-016
+Study_Title,UX016 GNE Myopathy Demonstration Study — Synthetic Data
+Study_Version,DEMO-1.0
+Data_Status,Synthetic / Illustrative / Demo only
+Scenario,Substrate replacement therapy for potential treatment of GNE myopathy
+Important_Note,All subject-level values are fabricated and are not real clinical observations.
+Intended_Use,"GraphGenie authoring, review, RAG-grounded validation and demo workflows"
+Analysis_Population,To be confirmed by user in GraphGenie; dataset contains all enrolled synthetic subjects
+Primary_Endpoint_Definition,Not prescribed by this dataset; GraphGenie must ask user to confirm intended endpoint
+Functional_Endpoint_Unit,"Synthetic score, 0-100"
+Biomarker_Unit,Synthetic Biomarker Units
+Visit_Schedule,"Baseline, Month 3, Month 6, Month 12, Month 18"
+Cohorts,"Cohort A, Cohort B, Cohort C"
+Source,User-requested synthetic PoC dataset

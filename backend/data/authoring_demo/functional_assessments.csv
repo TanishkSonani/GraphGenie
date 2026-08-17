@@ -1,0 +1,584 @@
+Subject_ID,Study_ID,Cohort,Visit_Name,Visit_Month,Function_Score,Change_From_Baseline,Unit
+S001,SYN-GNEM-016,Cohort A,Baseline,0,68.92,0.72,score_0_100
+S001,SYN-GNEM-016,Cohort A,Month 3,3,70.59,2.39,score_0_100
+S001,SYN-GNEM-016,Cohort A,Month 6,6,72.97,4.77,score_0_100
+S001,SYN-GNEM-016,Cohort A,Month 12,12,68.68,0.48,score_0_100
+S001,SYN-GNEM-016,Cohort A,Month 18,18,68.28,0.08,score_0_100
+S002,SYN-GNEM-016,Cohort A,Baseline,0,69.84,-2.06,score_0_100
+S002,SYN-GNEM-016,Cohort A,Month 3,3,72.32,0.42,score_0_100
+S002,SYN-GNEM-016,Cohort A,Month 6,6,72.37,0.47,score_0_100
+S002,SYN-GNEM-016,Cohort A,Month 12,12,73.05,1.15,score_0_100
+S002,SYN-GNEM-016,Cohort A,Month 18,18,72.95,1.05,score_0_100
+S003,SYN-GNEM-016,Cohort A,Baseline,0,67.05,2.05,score_0_100
+S003,SYN-GNEM-016,Cohort A,Month 3,3,66.36,1.36,score_0_100
+S003,SYN-GNEM-016,Cohort A,Month 6,6,65.77,0.77,score_0_100
+S003,SYN-GNEM-016,Cohort A,Month 12,12,65.15,0.15,score_0_100
+S003,SYN-GNEM-016,Cohort A,Month 18,18,65.69,0.69,score_0_100
+S004,SYN-GNEM-016,Cohort A,Baseline,0,66.94,2.14,score_0_100
+S004,SYN-GNEM-016,Cohort A,Month 3,3,66.55,1.75,score_0_100
+S004,SYN-GNEM-016,Cohort A,Month 6,6,66.3,1.5,score_0_100
+S004,SYN-GNEM-016,Cohort A,Month 12,12,63.29,-1.51,score_0_100
+S004,SYN-GNEM-016,Cohort A,Month 18,18,63.93,-0.87,score_0_100
+S005,SYN-GNEM-016,Cohort A,Baseline,0,78.91,-1.69,score_0_100
+S005,SYN-GNEM-016,Cohort A,Month 3,3,82.16,1.56,score_0_100
+S005,SYN-GNEM-016,Cohort A,Month 6,6,80.71,0.11,score_0_100
+S005,SYN-GNEM-016,Cohort A,Month 12,12,81.56,0.96,score_0_100
+S005,SYN-GNEM-016,Cohort A,Month 18,18,80.4,-0.2,score_0_100
+S006,SYN-GNEM-016,Cohort A,Baseline,0,83.42,1.12,score_0_100
+S006,SYN-GNEM-016,Cohort A,Month 3,3,83.34,1.04,score_0_100
+S006,SYN-GNEM-016,Cohort A,Month 6,6,83.21,0.91,score_0_100
+S006,SYN-GNEM-016,Cohort A,Month 12,12,83.94,1.64,score_0_100
+S006,SYN-GNEM-016,Cohort A,Month 18,18,86.08,3.78,score_0_100
+S007,SYN-GNEM-016,Cohort A,Baseline,0,65.9,-0.7,score_0_100
+S007,SYN-GNEM-016,Cohort A,Month 6,6,66.68,0.08,score_0_100
+S007,SYN-GNEM-016,Cohort A,Month 12,12,70.59,3.99,score_0_100
+S007,SYN-GNEM-016,Cohort A,Month 18,18,73.95,7.35,score_0_100
+S008,SYN-GNEM-016,Cohort A,Baseline,0,72.98,-1.02,score_0_100
+S008,SYN-GNEM-016,Cohort A,Month 3,3,76.22,2.22,score_0_100
+S008,SYN-GNEM-016,Cohort A,Month 6,6,73.39,-0.61,score_0_100
+S008,SYN-GNEM-016,Cohort A,Month 12,12,75.78,1.78,score_0_100
+S008,SYN-GNEM-016,Cohort A,Month 18,18,74.07,0.07,score_0_100
+S009,SYN-GNEM-016,Cohort A,Baseline,0,77.63,3.43,score_0_100
+S009,SYN-GNEM-016,Cohort A,Month 3,3,76.59,2.39,score_0_100
+S009,SYN-GNEM-016,Cohort A,Month 6,6,73.01,-1.19,score_0_100
+S009,SYN-GNEM-016,Cohort A,Month 12,12,74.95,0.75,score_0_100
+S009,SYN-GNEM-016,Cohort A,Month 18,18,76.61,2.41,score_0_100
+S010,SYN-GNEM-016,Cohort A,Baseline,0,71.85,-2.05,score_0_100
+S010,SYN-GNEM-016,Cohort A,Month 3,3,78.11,4.21,score_0_100
+S010,SYN-GNEM-016,Cohort A,Month 6,6,76.92,3.02,score_0_100
+S010,SYN-GNEM-016,Cohort A,Month 12,12,74.32,0.42,score_0_100
+S010,SYN-GNEM-016,Cohort A,Month 18,18,77.29,3.39,score_0_100
+S011,SYN-GNEM-016,Cohort A,Baseline,0,61.59,1.79,score_0_100
+S011,SYN-GNEM-016,Cohort A,Month 3,3,61.16,1.36,score_0_100
+S011,SYN-GNEM-016,Cohort A,Month 6,6,57.03,-2.77,score_0_100
+S011,SYN-GNEM-016,Cohort A,Month 12,12,61.24,1.44,score_0_100
+S011,SYN-GNEM-016,Cohort A,Month 18,18,55.41,-4.39,score_0_100
+S012,SYN-GNEM-016,Cohort A,Baseline,0,67.82,-0.48,score_0_100
+S012,SYN-GNEM-016,Cohort A,Month 3,3,67.64,-0.66,score_0_100
+S012,SYN-GNEM-016,Cohort A,Month 6,6,71.65,3.35,score_0_100
+S012,SYN-GNEM-016,Cohort A,Month 12,12,69.78,1.48,score_0_100
+S012,SYN-GNEM-016,Cohort A,Month 18,18,71.33,3.03,score_0_100
+S013,SYN-GNEM-016,Cohort A,Baseline,0,77.54,0.94,score_0_100
+S013,SYN-GNEM-016,Cohort A,Month 3,3,77.72,1.12,score_0_100
+S013,SYN-GNEM-016,Cohort A,Month 6,6,77.02,0.42,score_0_100
+S013,SYN-GNEM-016,Cohort A,Month 12,12,78.77,2.17,score_0_100
+S013,SYN-GNEM-016,Cohort A,Month 18,18,73.44,-3.16,score_0_100
+S014,SYN-GNEM-016,Cohort A,Baseline,0,64.59,-0.71,score_0_100
+S014,SYN-GNEM-016,Cohort A,Month 3,3,67.04,1.74,score_0_100
+S014,SYN-GNEM-016,Cohort A,Month 6,6,66.37,1.07,score_0_100
+S014,SYN-GNEM-016,Cohort A,Month 12,12,65.7,0.4,score_0_100
+S014,SYN-GNEM-016,Cohort A,Month 18,18,64.12,-1.18,score_0_100
+S015,SYN-GNEM-016,Cohort A,Baseline,0,50.48,1.18,score_0_100
+S015,SYN-GNEM-016,Cohort A,Month 3,3,49.75,0.45,score_0_100
+S015,SYN-GNEM-016,Cohort A,Month 6,6,52.02,2.72,score_0_100
+S015,SYN-GNEM-016,Cohort A,Month 12,12,48.68,-0.62,score_0_100
+S015,SYN-GNEM-016,Cohort A,Month 18,18,49.12,-0.18,score_0_100
+S016,SYN-GNEM-016,Cohort A,Baseline,0,68.69,0.49,score_0_100
+S016,SYN-GNEM-016,Cohort A,Month 3,3,67.76,-0.44,score_0_100
+S016,SYN-GNEM-016,Cohort A,Month 6,6,72.01,3.81,score_0_100
+S016,SYN-GNEM-016,Cohort A,Month 12,12,72.44,4.24,score_0_100
+S016,SYN-GNEM-016,Cohort A,Month 18,18,72.86,4.66,score_0_100
+S017,SYN-GNEM-016,Cohort A,Baseline,0,63.0,0.1,score_0_100
+S017,SYN-GNEM-016,Cohort A,Month 3,3,63.86,0.96,score_0_100
+S017,SYN-GNEM-016,Cohort A,Month 6,6,66.45,3.55,score_0_100
+S017,SYN-GNEM-016,Cohort A,Month 18,18,66.4,3.5,score_0_100
+S018,SYN-GNEM-016,Cohort A,Baseline,0,72.89,0.79,score_0_100
+S018,SYN-GNEM-016,Cohort A,Month 3,3,71.2,-0.9,score_0_100
+S018,SYN-GNEM-016,Cohort A,Month 6,6,76.25,4.15,score_0_100
+S018,SYN-GNEM-016,Cohort A,Month 12,12,71.98,-0.12,score_0_100
+S018,SYN-GNEM-016,Cohort A,Month 18,18,72.41,0.31,score_0_100
+S019,SYN-GNEM-016,Cohort A,Baseline,0,61.0,2.1,score_0_100
+S019,SYN-GNEM-016,Cohort A,Month 3,3,58.17,-0.73,score_0_100
+S019,SYN-GNEM-016,Cohort A,Month 6,6,61.32,2.42,score_0_100
+S019,SYN-GNEM-016,Cohort A,Month 12,12,59.79,0.89,score_0_100
+S019,SYN-GNEM-016,Cohort A,Month 18,18,56.37,-2.53,score_0_100
+S020,SYN-GNEM-016,Cohort A,Baseline,0,70.11,1.21,score_0_100
+S020,SYN-GNEM-016,Cohort A,Month 3,3,71.98,3.08,score_0_100
+S020,SYN-GNEM-016,Cohort A,Month 6,6,68.77,-0.13,score_0_100
+S020,SYN-GNEM-016,Cohort A,Month 12,12,70.98,2.08,score_0_100
+S020,SYN-GNEM-016,Cohort A,Month 18,18,69.69,0.79,score_0_100
+S021,SYN-GNEM-016,Cohort A,Baseline,0,65.18,1.18,score_0_100
+S021,SYN-GNEM-016,Cohort A,Month 3,3,63.97,-0.03,score_0_100
+S021,SYN-GNEM-016,Cohort A,Month 6,6,63.47,-0.53,score_0_100
+S021,SYN-GNEM-016,Cohort A,Month 12,12,66.46,2.46,score_0_100
+S021,SYN-GNEM-016,Cohort A,Month 18,18,64.6,0.6,score_0_100
+S022,SYN-GNEM-016,Cohort A,Baseline,0,66.07,0.57,score_0_100
+S022,SYN-GNEM-016,Cohort A,Month 3,3,67.41,1.91,score_0_100
+S022,SYN-GNEM-016,Cohort A,Month 6,6,66.41,0.91,score_0_100
+S022,SYN-GNEM-016,Cohort A,Month 12,12,64.22,-1.28,score_0_100
+S022,SYN-GNEM-016,Cohort A,Month 18,18,66.78,1.28,score_0_100
+S023,SYN-GNEM-016,Cohort A,Baseline,0,80.53,2.63,score_0_100
+S023,SYN-GNEM-016,Cohort A,Month 3,3,76.47,-1.43,score_0_100
+S023,SYN-GNEM-016,Cohort A,Month 6,6,79.87,1.97,score_0_100
+S023,SYN-GNEM-016,Cohort A,Month 12,12,78.01,0.11,score_0_100
+S023,SYN-GNEM-016,Cohort A,Month 18,18,77.34,-0.56,score_0_100
+S024,SYN-GNEM-016,Cohort A,Baseline,0,69.49,0.59,score_0_100
+S024,SYN-GNEM-016,Cohort A,Month 3,3,67.25,-1.65,score_0_100
+S024,SYN-GNEM-016,Cohort A,Month 6,6,70.1,1.2,score_0_100
+S024,SYN-GNEM-016,Cohort A,Month 12,12,69.26,0.36,score_0_100
+S024,SYN-GNEM-016,Cohort A,Month 18,18,68.43,-0.47,score_0_100
+S025,SYN-GNEM-016,Cohort A,Baseline,0,62.99,-0.61,score_0_100
+S025,SYN-GNEM-016,Cohort A,Month 3,3,65.54,1.94,score_0_100
+S025,SYN-GNEM-016,Cohort A,Month 6,6,64.03,0.43,score_0_100
+S025,SYN-GNEM-016,Cohort A,Month 12,12,64.65,1.05,score_0_100
+S025,SYN-GNEM-016,Cohort A,Month 18,18,63.92,0.32,score_0_100
+S026,SYN-GNEM-016,Cohort A,Baseline,0,67.95,-0.75,score_0_100
+S026,SYN-GNEM-016,Cohort A,Month 3,3,70.71,2.01,score_0_100
+S026,SYN-GNEM-016,Cohort A,Month 6,6,68.72,0.02,score_0_100
+S026,SYN-GNEM-016,Cohort A,Month 12,12,71.65,2.95,score_0_100
+S026,SYN-GNEM-016,Cohort A,Month 18,18,66.74,-1.96,score_0_100
+S027,SYN-GNEM-016,Cohort A,Baseline,0,76.06,-1.94,score_0_100
+S027,SYN-GNEM-016,Cohort A,Month 3,3,79.61,1.61,score_0_100
+S027,SYN-GNEM-016,Cohort A,Month 6,6,79.62,1.62,score_0_100
+S027,SYN-GNEM-016,Cohort A,Month 12,12,82.7,4.7,score_0_100
+S027,SYN-GNEM-016,Cohort A,Month 18,18,78.85,0.85,score_0_100
+S028,SYN-GNEM-016,Cohort A,Baseline,0,56.52,-0.28,score_0_100
+S028,SYN-GNEM-016,Cohort A,Month 3,3,57.64,0.84,score_0_100
+S028,SYN-GNEM-016,Cohort A,Month 6,6,55.58,-1.22,score_0_100
+S028,SYN-GNEM-016,Cohort A,Month 12,12,56.99,0.19,score_0_100
+S028,SYN-GNEM-016,Cohort A,Month 18,18,59.07,2.27,score_0_100
+S029,SYN-GNEM-016,Cohort A,Baseline,0,80.04,-1.56,score_0_100
+S029,SYN-GNEM-016,Cohort A,Month 3,3,81.06,-0.54,score_0_100
+S029,SYN-GNEM-016,Cohort A,Month 6,6,81.81,0.21,score_0_100
+S029,SYN-GNEM-016,Cohort A,Month 12,12,83.53,1.93,score_0_100
+S029,SYN-GNEM-016,Cohort A,Month 18,18,82.89,1.29,score_0_100
+S030,SYN-GNEM-016,Cohort A,Baseline,0,63.09,-0.81,score_0_100
+S030,SYN-GNEM-016,Cohort A,Month 3,3,64.63,0.73,score_0_100
+S030,SYN-GNEM-016,Cohort A,Month 6,6,63.5,-0.4,score_0_100
+S030,SYN-GNEM-016,Cohort A,Month 12,12,63.01,-0.89,score_0_100
+S030,SYN-GNEM-016,Cohort A,Month 18,18,64.18,0.28,score_0_100
+S031,SYN-GNEM-016,Cohort A,Baseline,0,70.79,1.49,score_0_100
+S031,SYN-GNEM-016,Cohort A,Month 3,3,67.39,-1.91,score_0_100
+S031,SYN-GNEM-016,Cohort A,Month 6,6,72.73,3.43,score_0_100
+S031,SYN-GNEM-016,Cohort A,Month 12,12,68.39,-0.91,score_0_100
+S031,SYN-GNEM-016,Cohort A,Month 18,18,69.7,0.4,score_0_100
+S032,SYN-GNEM-016,Cohort A,Baseline,0,83.63,1.53,score_0_100
+S032,SYN-GNEM-016,Cohort A,Month 3,3,80.96,-1.14,score_0_100
+S032,SYN-GNEM-016,Cohort A,Month 6,6,83.24,1.14,score_0_100
+S032,SYN-GNEM-016,Cohort A,Month 12,12,83.7,1.6,score_0_100
+S032,SYN-GNEM-016,Cohort A,Month 18,18,82.48,0.38,score_0_100
+S033,SYN-GNEM-016,Cohort A,Baseline,0,73.49,-2.41,score_0_100
+S033,SYN-GNEM-016,Cohort A,Month 3,3,76.73,0.83,score_0_100
+S033,SYN-GNEM-016,Cohort A,Month 6,6,76.1,0.2,score_0_100
+S033,SYN-GNEM-016,Cohort A,Month 12,12,75.28,-0.62,score_0_100
+S033,SYN-GNEM-016,Cohort A,Month 18,18,79.88,3.98,score_0_100
+S034,SYN-GNEM-016,Cohort A,Baseline,0,55.12,-1.68,score_0_100
+S034,SYN-GNEM-016,Cohort A,Month 3,3,57.22,0.42,score_0_100
+S034,SYN-GNEM-016,Cohort A,Month 6,6,56.45,-0.35,score_0_100
+S034,SYN-GNEM-016,Cohort A,Month 12,12,53.37,-3.43,score_0_100
+S034,SYN-GNEM-016,Cohort A,Month 18,18,58.98,2.18,score_0_100
+S035,SYN-GNEM-016,Cohort A,Baseline,0,58.13,-0.77,score_0_100
+S035,SYN-GNEM-016,Cohort A,Month 3,3,58.38,-0.52,score_0_100
+S035,SYN-GNEM-016,Cohort A,Month 6,6,61.79,2.89,score_0_100
+S035,SYN-GNEM-016,Cohort A,Month 12,12,61.93,3.03,score_0_100
+S035,SYN-GNEM-016,Cohort A,Month 18,18,58.95,0.05,score_0_100
+S036,SYN-GNEM-016,Cohort A,Baseline,0,63.38,0.98,score_0_100
+S036,SYN-GNEM-016,Cohort A,Month 3,3,62.68,0.28,score_0_100
+S036,SYN-GNEM-016,Cohort A,Month 6,6,61.96,-0.44,score_0_100
+S036,SYN-GNEM-016,Cohort A,Month 12,12,62.55,0.15,score_0_100
+S036,SYN-GNEM-016,Cohort A,Month 18,18,65.23,2.83,score_0_100
+S037,SYN-GNEM-016,Cohort A,Baseline,0,66.24,0.44,score_0_100
+S037,SYN-GNEM-016,Cohort A,Month 3,3,68.05,2.25,score_0_100
+S037,SYN-GNEM-016,Cohort A,Month 12,12,66.74,0.94,score_0_100
+S037,SYN-GNEM-016,Cohort A,Month 18,18,68.45,2.65,score_0_100
+S038,SYN-GNEM-016,Cohort A,Baseline,0,63.24,0.04,score_0_100
+S038,SYN-GNEM-016,Cohort A,Month 3,3,63.96,0.76,score_0_100
+S038,SYN-GNEM-016,Cohort A,Month 6,6,64.76,1.56,score_0_100
+S038,SYN-GNEM-016,Cohort A,Month 12,12,62.39,-0.81,score_0_100
+S038,SYN-GNEM-016,Cohort A,Month 18,18,64.53,1.33,score_0_100
+S039,SYN-GNEM-016,Cohort A,Baseline,0,71.33,0.83,score_0_100
+S039,SYN-GNEM-016,Cohort A,Month 3,3,72.48,1.98,score_0_100
+S039,SYN-GNEM-016,Cohort A,Month 6,6,73.02,2.52,score_0_100
+S039,SYN-GNEM-016,Cohort A,Month 12,12,71.46,0.96,score_0_100
+S039,SYN-GNEM-016,Cohort A,Month 18,18,72.57,2.07,score_0_100
+S040,SYN-GNEM-016,Cohort A,Baseline,0,87.29,2.19,score_0_100
+S040,SYN-GNEM-016,Cohort A,Month 3,3,85.85,0.75,score_0_100
+S040,SYN-GNEM-016,Cohort A,Month 6,6,82.58,-2.52,score_0_100
+S040,SYN-GNEM-016,Cohort A,Month 12,12,83.64,-1.46,score_0_100
+S040,SYN-GNEM-016,Cohort A,Month 18,18,87.25,2.15,score_0_100
+S041,SYN-GNEM-016,Cohort B,Baseline,0,61.46,-0.34,score_0_100
+S041,SYN-GNEM-016,Cohort B,Month 6,6,63.74,1.94,score_0_100
+S041,SYN-GNEM-016,Cohort B,Month 12,12,65.57,3.77,score_0_100
+S042,SYN-GNEM-016,Cohort B,Baseline,0,76.63,-0.37,score_0_100
+S042,SYN-GNEM-016,Cohort B,Month 3,3,79.91,2.91,score_0_100
+S042,SYN-GNEM-016,Cohort B,Month 6,6,80.58,3.58,score_0_100
+S042,SYN-GNEM-016,Cohort B,Month 12,12,76.51,-0.49,score_0_100
+S042,SYN-GNEM-016,Cohort B,Month 18,18,79.15,2.15,score_0_100
+S043,SYN-GNEM-016,Cohort B,Baseline,0,89.01,-2.99,score_0_100
+S043,SYN-GNEM-016,Cohort B,Month 3,3,93.36,1.36,score_0_100
+S043,SYN-GNEM-016,Cohort B,Month 6,6,91.32,-0.68,score_0_100
+S043,SYN-GNEM-016,Cohort B,Month 12,12,94.19,2.19,score_0_100
+S043,SYN-GNEM-016,Cohort B,Month 18,18,95.25,3.25,score_0_100
+S044,SYN-GNEM-016,Cohort B,Baseline,0,61.87,0.77,score_0_100
+S044,SYN-GNEM-016,Cohort B,Month 6,6,61.76,0.66,score_0_100
+S044,SYN-GNEM-016,Cohort B,Month 18,18,62.81,1.71,score_0_100
+S045,SYN-GNEM-016,Cohort B,Baseline,0,80.69,1.49,score_0_100
+S045,SYN-GNEM-016,Cohort B,Month 3,3,79.64,0.44,score_0_100
+S045,SYN-GNEM-016,Cohort B,Month 6,6,80.55,1.35,score_0_100
+S045,SYN-GNEM-016,Cohort B,Month 12,12,76.05,-3.15,score_0_100
+S045,SYN-GNEM-016,Cohort B,Month 18,18,81.14,1.94,score_0_100
+S046,SYN-GNEM-016,Cohort B,Baseline,0,50.19,-0.21,score_0_100
+S046,SYN-GNEM-016,Cohort B,Month 3,3,48.83,-1.57,score_0_100
+S046,SYN-GNEM-016,Cohort B,Month 6,6,50.46,0.06,score_0_100
+S046,SYN-GNEM-016,Cohort B,Month 12,12,52.43,2.03,score_0_100
+S046,SYN-GNEM-016,Cohort B,Month 18,18,50.86,0.46,score_0_100
+S047,SYN-GNEM-016,Cohort B,Baseline,0,68.69,0.29,score_0_100
+S047,SYN-GNEM-016,Cohort B,Month 3,3,67.3,-1.1,score_0_100
+S047,SYN-GNEM-016,Cohort B,Month 6,6,71.38,2.98,score_0_100
+S047,SYN-GNEM-016,Cohort B,Month 12,12,68.41,0.01,score_0_100
+S047,SYN-GNEM-016,Cohort B,Month 18,18,69.8,1.4,score_0_100
+S048,SYN-GNEM-016,Cohort B,Baseline,0,72.33,0.73,score_0_100
+S048,SYN-GNEM-016,Cohort B,Month 3,3,72.28,0.68,score_0_100
+S048,SYN-GNEM-016,Cohort B,Month 6,6,70.9,-0.7,score_0_100
+S048,SYN-GNEM-016,Cohort B,Month 12,12,73.92,2.32,score_0_100
+S048,SYN-GNEM-016,Cohort B,Month 18,18,72.42,0.82,score_0_100
+S049,SYN-GNEM-016,Cohort B,Baseline,0,72.79,0.79,score_0_100
+S049,SYN-GNEM-016,Cohort B,Month 3,3,73.18,1.18,score_0_100
+S049,SYN-GNEM-016,Cohort B,Month 6,6,71.71,-0.29,score_0_100
+S049,SYN-GNEM-016,Cohort B,Month 12,12,76.3,4.3,score_0_100
+S049,SYN-GNEM-016,Cohort B,Month 18,18,71.99,-0.01,score_0_100
+S050,SYN-GNEM-016,Cohort B,Baseline,0,63.51,-0.89,score_0_100
+S050,SYN-GNEM-016,Cohort B,Month 3,3,63.27,-1.13,score_0_100
+S050,SYN-GNEM-016,Cohort B,Month 6,6,67.21,2.81,score_0_100
+S050,SYN-GNEM-016,Cohort B,Month 12,12,67.28,2.88,score_0_100
+S050,SYN-GNEM-016,Cohort B,Month 18,18,68.64,4.24,score_0_100
+S051,SYN-GNEM-016,Cohort B,Baseline,0,59.59,-0.01,score_0_100
+S051,SYN-GNEM-016,Cohort B,Month 3,3,61.64,2.04,score_0_100
+S051,SYN-GNEM-016,Cohort B,Month 6,6,59.99,0.39,score_0_100
+S051,SYN-GNEM-016,Cohort B,Month 12,12,62.89,3.29,score_0_100
+S051,SYN-GNEM-016,Cohort B,Month 18,18,59.18,-0.42,score_0_100
+S052,SYN-GNEM-016,Cohort B,Baseline,0,66.7,3.5,score_0_100
+S052,SYN-GNEM-016,Cohort B,Month 3,3,63.31,0.11,score_0_100
+S052,SYN-GNEM-016,Cohort B,Month 6,6,65.24,2.04,score_0_100
+S052,SYN-GNEM-016,Cohort B,Month 12,12,64.7,1.5,score_0_100
+S052,SYN-GNEM-016,Cohort B,Month 18,18,63.85,0.65,score_0_100
+S053,SYN-GNEM-016,Cohort B,Baseline,0,63.43,-0.97,score_0_100
+S053,SYN-GNEM-016,Cohort B,Month 3,3,64.61,0.21,score_0_100
+S053,SYN-GNEM-016,Cohort B,Month 6,6,67.16,2.76,score_0_100
+S053,SYN-GNEM-016,Cohort B,Month 12,12,70.17,5.77,score_0_100
+S053,SYN-GNEM-016,Cohort B,Month 18,18,62.76,-1.64,score_0_100
+S054,SYN-GNEM-016,Cohort B,Baseline,0,82.26,1.16,score_0_100
+S054,SYN-GNEM-016,Cohort B,Month 3,3,84.0,2.9,score_0_100
+S054,SYN-GNEM-016,Cohort B,Month 6,6,81.44,0.34,score_0_100
+S054,SYN-GNEM-016,Cohort B,Month 12,12,84.01,2.91,score_0_100
+S054,SYN-GNEM-016,Cohort B,Month 18,18,82.85,1.75,score_0_100
+S055,SYN-GNEM-016,Cohort B,Baseline,0,83.44,0.74,score_0_100
+S055,SYN-GNEM-016,Cohort B,Month 3,3,80.83,-1.87,score_0_100
+S055,SYN-GNEM-016,Cohort B,Month 6,6,86.69,3.99,score_0_100
+S055,SYN-GNEM-016,Cohort B,Month 12,12,86.26,3.56,score_0_100
+S055,SYN-GNEM-016,Cohort B,Month 18,18,82.72,0.02,score_0_100
+S056,SYN-GNEM-016,Cohort B,Baseline,0,68.48,0.68,score_0_100
+S056,SYN-GNEM-016,Cohort B,Month 3,3,69.55,1.75,score_0_100
+S056,SYN-GNEM-016,Cohort B,Month 6,6,68.52,0.72,score_0_100
+S056,SYN-GNEM-016,Cohort B,Month 12,12,70.93,3.13,score_0_100
+S056,SYN-GNEM-016,Cohort B,Month 18,18,67.99,0.19,score_0_100
+S057,SYN-GNEM-016,Cohort B,Baseline,0,71.3,-0.4,score_0_100
+S057,SYN-GNEM-016,Cohort B,Month 6,6,76.03,4.33,score_0_100
+S057,SYN-GNEM-016,Cohort B,Month 12,12,71.18,-0.52,score_0_100
+S057,SYN-GNEM-016,Cohort B,Month 18,18,75.0,3.3,score_0_100
+S058,SYN-GNEM-016,Cohort B,Month 3,3,72.93,2.53,score_0_100
+S058,SYN-GNEM-016,Cohort B,Month 6,6,72.42,2.02,score_0_100
+S058,SYN-GNEM-016,Cohort B,Month 12,12,72.22,1.82,score_0_100
+S058,SYN-GNEM-016,Cohort B,Month 18,18,72.96,2.56,score_0_100
+S059,SYN-GNEM-016,Cohort B,Baseline,0,67.33,1.73,score_0_100
+S059,SYN-GNEM-016,Cohort B,Month 3,3,66.44,0.84,score_0_100
+S059,SYN-GNEM-016,Cohort B,Month 6,6,66.77,1.17,score_0_100
+S059,SYN-GNEM-016,Cohort B,Month 12,12,70.38,4.78,score_0_100
+S059,SYN-GNEM-016,Cohort B,Month 18,18,67.03,1.43,score_0_100
+S060,SYN-GNEM-016,Cohort B,Baseline,0,61.95,2.95,score_0_100
+S060,SYN-GNEM-016,Cohort B,Month 3,3,59.39,0.39,score_0_100
+S060,SYN-GNEM-016,Cohort B,Month 6,6,59.2,0.2,score_0_100
+S060,SYN-GNEM-016,Cohort B,Month 12,12,61.51,2.51,score_0_100
+S060,SYN-GNEM-016,Cohort B,Month 18,18,60.85,1.85,score_0_100
+S061,SYN-GNEM-016,Cohort B,Baseline,0,81.57,-0.93,score_0_100
+S061,SYN-GNEM-016,Cohort B,Month 3,3,86.37,3.87,score_0_100
+S061,SYN-GNEM-016,Cohort B,Month 6,6,85.28,2.78,score_0_100
+S061,SYN-GNEM-016,Cohort B,Month 12,12,81.94,-0.56,score_0_100
+S061,SYN-GNEM-016,Cohort B,Month 18,18,84.33,1.83,score_0_100
+S062,SYN-GNEM-016,Cohort B,Baseline,0,60.94,-2.66,score_0_100
+S062,SYN-GNEM-016,Cohort B,Month 3,3,65.52,1.92,score_0_100
+S062,SYN-GNEM-016,Cohort B,Month 6,6,66.74,3.14,score_0_100
+S062,SYN-GNEM-016,Cohort B,Month 12,12,63.89,0.29,score_0_100
+S062,SYN-GNEM-016,Cohort B,Month 18,18,69.53,5.93,score_0_100
+S063,SYN-GNEM-016,Cohort B,Baseline,0,81.67,0.77,score_0_100
+S063,SYN-GNEM-016,Cohort B,Month 3,3,81.87,0.97,score_0_100
+S063,SYN-GNEM-016,Cohort B,Month 6,6,82.88,1.98,score_0_100
+S063,SYN-GNEM-016,Cohort B,Month 12,12,84.29,3.39,score_0_100
+S063,SYN-GNEM-016,Cohort B,Month 18,18,84.01,3.11,score_0_100
+S064,SYN-GNEM-016,Cohort B,Baseline,0,64.06,-3.94,score_0_100
+S064,SYN-GNEM-016,Cohort B,Month 6,6,68.16,0.16,score_0_100
+S064,SYN-GNEM-016,Cohort B,Month 12,12,67.95,-0.05,score_0_100
+S064,SYN-GNEM-016,Cohort B,Month 18,18,69.36,1.36,score_0_100
+S065,SYN-GNEM-016,Cohort B,Baseline,0,69.13,1.23,score_0_100
+S065,SYN-GNEM-016,Cohort B,Month 3,3,69.09,1.19,score_0_100
+S065,SYN-GNEM-016,Cohort B,Month 6,6,69.29,1.39,score_0_100
+S065,SYN-GNEM-016,Cohort B,Month 12,12,67.95,0.05,score_0_100
+S065,SYN-GNEM-016,Cohort B,Month 18,18,69.44,1.54,score_0_100
+S066,SYN-GNEM-016,Cohort B,Baseline,0,74.7,-0.2,score_0_100
+S066,SYN-GNEM-016,Cohort B,Month 3,3,77.9,3.0,score_0_100
+S066,SYN-GNEM-016,Cohort B,Month 6,6,75.46,0.56,score_0_100
+S066,SYN-GNEM-016,Cohort B,Month 12,12,75.94,1.04,score_0_100
+S066,SYN-GNEM-016,Cohort B,Month 18,18,76.41,1.51,score_0_100
+S067,SYN-GNEM-016,Cohort B,Baseline,0,58.65,0.95,score_0_100
+S067,SYN-GNEM-016,Cohort B,Month 3,3,59.86,2.16,score_0_100
+S067,SYN-GNEM-016,Cohort B,Month 6,6,60.63,2.93,score_0_100
+S067,SYN-GNEM-016,Cohort B,Month 12,12,63.55,5.85,score_0_100
+S067,SYN-GNEM-016,Cohort B,Month 18,18,60.25,2.55,score_0_100
+S068,SYN-GNEM-016,Cohort B,Baseline,0,64.73,-0.57,score_0_100
+S068,SYN-GNEM-016,Cohort B,Month 3,3,67.75,2.45,score_0_100
+S068,SYN-GNEM-016,Cohort B,Month 6,6,66.23,0.93,score_0_100
+S068,SYN-GNEM-016,Cohort B,Month 12,12,67.82,2.52,score_0_100
+S068,SYN-GNEM-016,Cohort B,Month 18,18,71.38,6.08,score_0_100
+S069,SYN-GNEM-016,Cohort B,Baseline,0,73.55,1.45,score_0_100
+S069,SYN-GNEM-016,Cohort B,Month 3,3,70.48,-1.62,score_0_100
+S069,SYN-GNEM-016,Cohort B,Month 6,6,72.63,0.53,score_0_100
+S069,SYN-GNEM-016,Cohort B,Month 12,12,74.6,2.5,score_0_100
+S069,SYN-GNEM-016,Cohort B,Month 18,18,74.3,2.2,score_0_100
+S070,SYN-GNEM-016,Cohort B,Baseline,0,62.94,-0.16,score_0_100
+S070,SYN-GNEM-016,Cohort B,Month 3,3,63.1,0.0,score_0_100
+S070,SYN-GNEM-016,Cohort B,Month 6,6,64.91,1.81,score_0_100
+S070,SYN-GNEM-016,Cohort B,Month 12,12,64.22,1.12,score_0_100
+S070,SYN-GNEM-016,Cohort B,Month 18,18,64.29,1.19,score_0_100
+S071,SYN-GNEM-016,Cohort B,Baseline,0,69.54,3.84,score_0_100
+S071,SYN-GNEM-016,Cohort B,Month 3,3,68.74,3.04,score_0_100
+S071,SYN-GNEM-016,Cohort B,Month 6,6,62.57,-3.13,score_0_100
+S071,SYN-GNEM-016,Cohort B,Month 12,12,66.16,0.46,score_0_100
+S071,SYN-GNEM-016,Cohort B,Month 18,18,67.02,1.32,score_0_100
+S072,SYN-GNEM-016,Cohort B,Baseline,0,86.42,0.52,score_0_100
+S072,SYN-GNEM-016,Cohort B,Month 3,3,86.35,0.45,score_0_100
+S072,SYN-GNEM-016,Cohort B,Month 6,6,85.52,-0.38,score_0_100
+S072,SYN-GNEM-016,Cohort B,Month 12,12,87.73,1.83,score_0_100
+S072,SYN-GNEM-016,Cohort B,Month 18,18,86.5,0.6,score_0_100
+S073,SYN-GNEM-016,Cohort B,Baseline,0,61.4,0.2,score_0_100
+S073,SYN-GNEM-016,Cohort B,Month 3,3,58.81,-2.39,score_0_100
+S073,SYN-GNEM-016,Cohort B,Month 6,6,62.91,1.71,score_0_100
+S073,SYN-GNEM-016,Cohort B,Month 12,12,63.9,2.7,score_0_100
+S073,SYN-GNEM-016,Cohort B,Month 18,18,62.1,0.9,score_0_100
+S074,SYN-GNEM-016,Cohort B,Baseline,0,58.52,-0.58,score_0_100
+S074,SYN-GNEM-016,Cohort B,Month 3,3,57.12,-1.98,score_0_100
+S074,SYN-GNEM-016,Cohort B,Month 6,6,60.63,1.53,score_0_100
+S074,SYN-GNEM-016,Cohort B,Month 12,12,60.78,1.68,score_0_100
+S074,SYN-GNEM-016,Cohort B,Month 18,18,61.24,2.14,score_0_100
+S075,SYN-GNEM-016,Cohort B,Baseline,0,68.9,1.0,score_0_100
+S075,SYN-GNEM-016,Cohort B,Month 3,3,68.39,0.49,score_0_100
+S075,SYN-GNEM-016,Cohort B,Month 6,6,71.71,3.81,score_0_100
+S075,SYN-GNEM-016,Cohort B,Month 12,12,71.27,3.37,score_0_100
+S075,SYN-GNEM-016,Cohort B,Month 18,18,69.69,1.79,score_0_100
+S076,SYN-GNEM-016,Cohort B,Baseline,0,80.37,0.37,score_0_100
+S076,SYN-GNEM-016,Cohort B,Month 3,3,78.45,-1.55,score_0_100
+S076,SYN-GNEM-016,Cohort B,Month 6,6,81.26,1.26,score_0_100
+S076,SYN-GNEM-016,Cohort B,Month 12,12,81.61,1.61,score_0_100
+S076,SYN-GNEM-016,Cohort B,Month 18,18,80.79,0.79,score_0_100
+S077,SYN-GNEM-016,Cohort B,Baseline,0,82.44,0.74,score_0_100
+S077,SYN-GNEM-016,Cohort B,Month 3,3,82.53,0.83,score_0_100
+S077,SYN-GNEM-016,Cohort B,Month 6,6,81.3,-0.4,score_0_100
+S077,SYN-GNEM-016,Cohort B,Month 12,12,83.97,2.27,score_0_100
+S077,SYN-GNEM-016,Cohort B,Month 18,18,81.95,0.25,score_0_100
+S078,SYN-GNEM-016,Cohort B,Baseline,0,59.79,-1.81,score_0_100
+S078,SYN-GNEM-016,Cohort B,Month 3,3,59.54,-2.06,score_0_100
+S078,SYN-GNEM-016,Cohort B,Month 6,6,62.53,0.93,score_0_100
+S078,SYN-GNEM-016,Cohort B,Month 12,12,65.88,4.28,score_0_100
+S078,SYN-GNEM-016,Cohort B,Month 18,18,64.4,2.8,score_0_100
+S079,SYN-GNEM-016,Cohort B,Baseline,0,63.69,0.19,score_0_100
+S079,SYN-GNEM-016,Cohort B,Month 3,3,65.73,2.23,score_0_100
+S079,SYN-GNEM-016,Cohort B,Month 6,6,68.16,4.66,score_0_100
+S079,SYN-GNEM-016,Cohort B,Month 12,12,60.78,-2.72,score_0_100
+S079,SYN-GNEM-016,Cohort B,Month 18,18,62.66,-0.84,score_0_100
+S080,SYN-GNEM-016,Cohort B,Baseline,0,69.82,-1.98,score_0_100
+S080,SYN-GNEM-016,Cohort B,Month 3,3,73.11,1.31,score_0_100
+S080,SYN-GNEM-016,Cohort B,Month 6,6,74.11,2.31,score_0_100
+S080,SYN-GNEM-016,Cohort B,Month 12,12,73.88,2.08,score_0_100
+S080,SYN-GNEM-016,Cohort B,Month 18,18,75.16,3.36,score_0_100
+S081,SYN-GNEM-016,Cohort C,Baseline,0,61.32,-0.48,score_0_100
+S081,SYN-GNEM-016,Cohort C,Month 3,3,60.59,-1.21,score_0_100
+S081,SYN-GNEM-016,Cohort C,Month 6,6,65.44,3.64,score_0_100
+S081,SYN-GNEM-016,Cohort C,Month 12,12,63.77,1.97,score_0_100
+S081,SYN-GNEM-016,Cohort C,Month 18,18,62.81,1.01,score_0_100
+S082,SYN-GNEM-016,Cohort C,Baseline,0,52.81,0.81,score_0_100
+S082,SYN-GNEM-016,Cohort C,Month 3,3,52.87,0.87,score_0_100
+S082,SYN-GNEM-016,Cohort C,Month 6,6,52.47,0.47,score_0_100
+S082,SYN-GNEM-016,Cohort C,Month 12,12,55.91,3.91,score_0_100
+S082,SYN-GNEM-016,Cohort C,Month 18,18,53.56,1.56,score_0_100
+S083,SYN-GNEM-016,Cohort C,Baseline,0,63.05,1.45,score_0_100
+S083,SYN-GNEM-016,Cohort C,Month 3,3,63.6,2.0,score_0_100
+S083,SYN-GNEM-016,Cohort C,Month 6,6,65.04,3.44,score_0_100
+S083,SYN-GNEM-016,Cohort C,Month 12,12,65.34,3.74,score_0_100
+S083,SYN-GNEM-016,Cohort C,Month 18,18,65.22,3.62,score_0_100
+S084,SYN-GNEM-016,Cohort C,Baseline,0,66.41,-2.59,score_0_100
+S084,SYN-GNEM-016,Cohort C,Month 3,3,69.82,0.82,score_0_100
+S084,SYN-GNEM-016,Cohort C,Month 6,6,71.59,2.59,score_0_100
+S084,SYN-GNEM-016,Cohort C,Month 12,12,70.92,1.92,score_0_100
+S084,SYN-GNEM-016,Cohort C,Month 18,18,71.52,2.52,score_0_100
+S085,SYN-GNEM-016,Cohort C,Baseline,0,46.88,-3.82,score_0_100
+S085,SYN-GNEM-016,Cohort C,Month 3,3,49.3,-1.4,score_0_100
+S085,SYN-GNEM-016,Cohort C,Month 6,6,54.47,3.77,score_0_100
+S085,SYN-GNEM-016,Cohort C,Month 12,12,55.97,5.27,score_0_100
+S085,SYN-GNEM-016,Cohort C,Month 18,18,52.37,1.67,score_0_100
+S086,SYN-GNEM-016,Cohort C,Baseline,0,64.13,0.23,score_0_100
+S086,SYN-GNEM-016,Cohort C,Month 3,3,65.89,1.99,score_0_100
+S086,SYN-GNEM-016,Cohort C,Month 6,6,65.54,1.64,score_0_100
+S086,SYN-GNEM-016,Cohort C,Month 12,12,64.17,0.27,score_0_100
+S086,SYN-GNEM-016,Cohort C,Month 18,18,70.53,6.63,score_0_100
+S087,SYN-GNEM-016,Cohort C,Baseline,0,76.64,0.44,score_0_100
+S087,SYN-GNEM-016,Cohort C,Month 3,3,79.92,3.72,score_0_100
+S087,SYN-GNEM-016,Cohort C,Month 6,6,78.77,2.57,score_0_100
+S087,SYN-GNEM-016,Cohort C,Month 12,12,80.51,4.31,score_0_100
+S087,SYN-GNEM-016,Cohort C,Month 18,18,80.59,4.39,score_0_100
+S088,SYN-GNEM-016,Cohort C,Baseline,0,71.85,-0.75,score_0_100
+S088,SYN-GNEM-016,Cohort C,Month 3,3,71.89,-0.71,score_0_100
+S088,SYN-GNEM-016,Cohort C,Month 6,6,72.99,0.39,score_0_100
+S088,SYN-GNEM-016,Cohort C,Month 18,18,75.3,2.7,score_0_100
+S089,SYN-GNEM-016,Cohort C,Baseline,0,73.35,1.35,score_0_100
+S089,SYN-GNEM-016,Cohort C,Month 3,3,71.58,-0.42,score_0_100
+S089,SYN-GNEM-016,Cohort C,Month 6,6,72.2,0.2,score_0_100
+S089,SYN-GNEM-016,Cohort C,Month 12,12,75.8,3.8,score_0_100
+S089,SYN-GNEM-016,Cohort C,Month 18,18,74.63,2.63,score_0_100
+S090,SYN-GNEM-016,Cohort C,Baseline,0,81.17,1.07,score_0_100
+S090,SYN-GNEM-016,Cohort C,Month 3,3,80.79,0.69,score_0_100
+S090,SYN-GNEM-016,Cohort C,Month 6,6,83.15,3.05,score_0_100
+S090,SYN-GNEM-016,Cohort C,Month 12,12,78.4,-1.7,score_0_100
+S090,SYN-GNEM-016,Cohort C,Month 18,18,82.34,2.24,score_0_100
+S091,SYN-GNEM-016,Cohort C,Baseline,0,49.55,-0.15,score_0_100
+S091,SYN-GNEM-016,Cohort C,Month 3,3,52.94,3.24,score_0_100
+S091,SYN-GNEM-016,Cohort C,Month 6,6,49.22,-0.48,score_0_100
+S091,SYN-GNEM-016,Cohort C,Month 12,12,53.52,3.82,score_0_100
+S091,SYN-GNEM-016,Cohort C,Month 18,18,55.7,6.0,score_0_100
+S092,SYN-GNEM-016,Cohort C,Baseline,0,69.12,0.92,score_0_100
+S092,SYN-GNEM-016,Cohort C,Month 3,3,69.91,1.71,score_0_100
+S092,SYN-GNEM-016,Cohort C,Month 6,6,72.51,4.31,score_0_100
+S092,SYN-GNEM-016,Cohort C,Month 12,12,68.85,0.65,score_0_100
+S093,SYN-GNEM-016,Cohort C,Baseline,0,65.58,-1.82,score_0_100
+S093,SYN-GNEM-016,Cohort C,Month 3,3,71.83,4.43,score_0_100
+S093,SYN-GNEM-016,Cohort C,Month 6,6,70.34,2.94,score_0_100
+S093,SYN-GNEM-016,Cohort C,Month 12,12,69.58,2.18,score_0_100
+S093,SYN-GNEM-016,Cohort C,Month 18,18,71.31,3.91,score_0_100
+S094,SYN-GNEM-016,Cohort C,Baseline,0,62.79,-0.41,score_0_100
+S094,SYN-GNEM-016,Cohort C,Month 3,3,64.29,1.09,score_0_100
+S094,SYN-GNEM-016,Cohort C,Month 6,6,68.4,5.2,score_0_100
+S094,SYN-GNEM-016,Cohort C,Month 12,12,69.57,6.37,score_0_100
+S094,SYN-GNEM-016,Cohort C,Month 18,18,71.01,7.81,score_0_100
+S095,SYN-GNEM-016,Cohort C,Baseline,0,60.76,-2.34,score_0_100
+S095,SYN-GNEM-016,Cohort C,Month 3,3,63.23,0.13,score_0_100
+S095,SYN-GNEM-016,Cohort C,Month 6,6,62.36,-0.74,score_0_100
+S095,SYN-GNEM-016,Cohort C,Month 12,12,68.8,5.7,score_0_100
+S095,SYN-GNEM-016,Cohort C,Month 18,18,66.05,2.95,score_0_100
+S096,SYN-GNEM-016,Cohort C,Baseline,0,58.55,-0.45,score_0_100
+S096,SYN-GNEM-016,Cohort C,Month 3,3,62.29,3.29,score_0_100
+S096,SYN-GNEM-016,Cohort C,Month 6,6,61.14,2.14,score_0_100
+S096,SYN-GNEM-016,Cohort C,Month 12,12,61.92,2.92,score_0_100
+S096,SYN-GNEM-016,Cohort C,Month 18,18,63.2,4.2,score_0_100
+S097,SYN-GNEM-016,Cohort C,Baseline,0,70.95,0.25,score_0_100
+S097,SYN-GNEM-016,Cohort C,Month 3,3,74.13,3.43,score_0_100
+S097,SYN-GNEM-016,Cohort C,Month 6,6,73.18,2.48,score_0_100
+S097,SYN-GNEM-016,Cohort C,Month 18,18,75.94,5.24,score_0_100
+S098,SYN-GNEM-016,Cohort C,Baseline,0,73.06,-2.04,score_0_100
+S098,SYN-GNEM-016,Cohort C,Month 3,3,75.23,0.13,score_0_100
+S098,SYN-GNEM-016,Cohort C,Month 6,6,77.61,2.51,score_0_100
+S098,SYN-GNEM-016,Cohort C,Month 12,12,78.81,3.71,score_0_100
+S098,SYN-GNEM-016,Cohort C,Month 18,18,80.73,5.63,score_0_100
+S099,SYN-GNEM-016,Cohort C,Baseline,0,68.46,2.06,score_0_100
+S099,SYN-GNEM-016,Cohort C,Month 3,3,68.63,2.23,score_0_100
+S099,SYN-GNEM-016,Cohort C,Month 6,6,70.46,4.06,score_0_100
+S099,SYN-GNEM-016,Cohort C,Month 12,12,66.45,0.05,score_0_100
+S099,SYN-GNEM-016,Cohort C,Month 18,18,68.78,2.38,score_0_100
+S100,SYN-GNEM-016,Cohort C,Baseline,0,63.18,-2.82,score_0_100
+S100,SYN-GNEM-016,Cohort C,Month 3,3,70.91,4.91,score_0_100
+S100,SYN-GNEM-016,Cohort C,Month 6,6,67.27,1.27,score_0_100
+S100,SYN-GNEM-016,Cohort C,Month 12,12,67.03,1.03,score_0_100
+S100,SYN-GNEM-016,Cohort C,Month 18,18,73.12,7.12,score_0_100
+S101,SYN-GNEM-016,Cohort C,Baseline,0,77.72,-1.18,score_0_100
+S101,SYN-GNEM-016,Cohort C,Month 3,3,80.43,1.53,score_0_100
+S101,SYN-GNEM-016,Cohort C,Month 6,6,80.96,2.06,score_0_100
+S101,SYN-GNEM-016,Cohort C,Month 12,12,82.16,3.26,score_0_100
+S101,SYN-GNEM-016,Cohort C,Month 18,18,80.31,1.41,score_0_100
+S102,SYN-GNEM-016,Cohort C,Baseline,0,60.94,4.04,score_0_100
+S102,SYN-GNEM-016,Cohort C,Month 3,3,57.35,0.45,score_0_100
+S102,SYN-GNEM-016,Cohort C,Month 6,6,57.56,0.66,score_0_100
+S102,SYN-GNEM-016,Cohort C,Month 12,12,55.77,-1.13,score_0_100
+S102,SYN-GNEM-016,Cohort C,Month 18,18,60.21,3.31,score_0_100
+S103,SYN-GNEM-016,Cohort C,Baseline,0,64.62,-0.58,score_0_100
+S103,SYN-GNEM-016,Cohort C,Month 6,6,69.28,4.08,score_0_100
+S103,SYN-GNEM-016,Cohort C,Month 12,12,64.82,-0.38,score_0_100
+S103,SYN-GNEM-016,Cohort C,Month 18,18,66.41,1.21,score_0_100
+S104,SYN-GNEM-016,Cohort C,Baseline,0,59.62,-1.28,score_0_100
+S104,SYN-GNEM-016,Cohort C,Month 3,3,61.51,0.61,score_0_100
+S104,SYN-GNEM-016,Cohort C,Month 6,6,60.56,-0.34,score_0_100
+S104,SYN-GNEM-016,Cohort C,Month 12,12,63.15,2.25,score_0_100
+S104,SYN-GNEM-016,Cohort C,Month 18,18,64.14,3.24,score_0_100
+S105,SYN-GNEM-016,Cohort C,Baseline,0,72.75,1.35,score_0_100
+S105,SYN-GNEM-016,Cohort C,Month 3,3,72.79,1.39,score_0_100
+S105,SYN-GNEM-016,Cohort C,Month 6,6,71.15,-0.25,score_0_100
+S105,SYN-GNEM-016,Cohort C,Month 12,12,75.61,4.21,score_0_100
+S105,SYN-GNEM-016,Cohort C,Month 18,18,75.44,4.04,score_0_100
+S106,SYN-GNEM-016,Cohort C,Baseline,0,34.92,-0.08,score_0_100
+S106,SYN-GNEM-016,Cohort C,Month 3,3,42.35,7.35,score_0_100
+S106,SYN-GNEM-016,Cohort C,Month 6,6,36.86,1.86,score_0_100
+S106,SYN-GNEM-016,Cohort C,Month 12,12,40.07,5.07,score_0_100
+S107,SYN-GNEM-016,Cohort C,Baseline,0,72.26,1.76,score_0_100
+S107,SYN-GNEM-016,Cohort C,Month 3,3,72.92,2.42,score_0_100
+S107,SYN-GNEM-016,Cohort C,Month 6,6,73.78,3.28,score_0_100
+S107,SYN-GNEM-016,Cohort C,Month 12,12,70.18,-0.32,score_0_100
+S107,SYN-GNEM-016,Cohort C,Month 18,18,73.64,3.14,score_0_100
+S108,SYN-GNEM-016,Cohort C,Baseline,0,75.4,2.3,score_0_100
+S108,SYN-GNEM-016,Cohort C,Month 3,3,75.34,2.24,score_0_100
+S108,SYN-GNEM-016,Cohort C,Month 6,6,75.62,2.52,score_0_100
+S108,SYN-GNEM-016,Cohort C,Month 12,12,75.97,2.87,score_0_100
+S108,SYN-GNEM-016,Cohort C,Month 18,18,74.87,1.77,score_0_100
+S109,SYN-GNEM-016,Cohort C,Baseline,0,61.72,-0.48,score_0_100
+S109,SYN-GNEM-016,Cohort C,Month 3,3,65.11,2.91,score_0_100
+S109,SYN-GNEM-016,Cohort C,Month 6,6,64.14,1.94,score_0_100
+S109,SYN-GNEM-016,Cohort C,Month 12,12,64.61,2.41,score_0_100
+S109,SYN-GNEM-016,Cohort C,Month 18,18,64.11,1.91,score_0_100
+S110,SYN-GNEM-016,Cohort C,Baseline,0,56.61,0.31,score_0_100
+S110,SYN-GNEM-016,Cohort C,Month 6,6,59.29,2.99,score_0_100
+S110,SYN-GNEM-016,Cohort C,Month 12,12,57.4,1.1,score_0_100
+S110,SYN-GNEM-016,Cohort C,Month 18,18,58.33,2.03,score_0_100
+S111,SYN-GNEM-016,Cohort C,Baseline,0,69.28,-0.32,score_0_100
+S111,SYN-GNEM-016,Cohort C,Month 3,3,69.67,0.07,score_0_100
+S111,SYN-GNEM-016,Cohort C,Month 6,6,71.41,1.81,score_0_100
+S111,SYN-GNEM-016,Cohort C,Month 12,12,70.59,0.99,score_0_100
+S111,SYN-GNEM-016,Cohort C,Month 18,18,69.25,-0.35,score_0_100
+S112,SYN-GNEM-016,Cohort C,Baseline,0,68.17,0.97,score_0_100
+S112,SYN-GNEM-016,Cohort C,Month 3,3,69.01,1.81,score_0_100
+S112,SYN-GNEM-016,Cohort C,Month 6,6,65.56,-1.64,score_0_100
+S112,SYN-GNEM-016,Cohort C,Month 12,12,69.15,1.95,score_0_100
+S112,SYN-GNEM-016,Cohort C,Month 18,18,71.07,3.87,score_0_100
+S113,SYN-GNEM-016,Cohort C,Baseline,0,63.72,0.12,score_0_100
+S113,SYN-GNEM-016,Cohort C,Month 3,3,64.86,1.26,score_0_100
+S113,SYN-GNEM-016,Cohort C,Month 6,6,61.39,-2.21,score_0_100
+S113,SYN-GNEM-016,Cohort C,Month 12,12,71.19,7.59,score_0_100
+S113,SYN-GNEM-016,Cohort C,Month 18,18,66.9,3.3,score_0_100
+S114,SYN-GNEM-016,Cohort C,Baseline,0,62.11,1.91,score_0_100
+S114,SYN-GNEM-016,Cohort C,Month 3,3,60.23,0.03,score_0_100
+S114,SYN-GNEM-016,Cohort C,Month 6,6,63.34,3.14,score_0_100
+S114,SYN-GNEM-016,Cohort C,Month 12,12,62.9,2.7,score_0_100
+S114,SYN-GNEM-016,Cohort C,Month 18,18,63.64,3.44,score_0_100
+S115,SYN-GNEM-016,Cohort C,Baseline,0,60.39,1.59,score_0_100
+S115,SYN-GNEM-016,Cohort C,Month 3,3,59.67,0.87,score_0_100
+S115,SYN-GNEM-016,Cohort C,Month 6,6,61.55,2.75,score_0_100
+S115,SYN-GNEM-016,Cohort C,Month 12,12,62.69,3.89,score_0_100
+S115,SYN-GNEM-016,Cohort C,Month 18,18,64.02,5.22,score_0_100
+S116,SYN-GNEM-016,Cohort C,Baseline,0,76.61,1.91,score_0_100
+S116,SYN-GNEM-016,Cohort C,Month 3,3,77.8,3.1,score_0_100
+S116,SYN-GNEM-016,Cohort C,Month 6,6,77.22,2.52,score_0_100
+S116,SYN-GNEM-016,Cohort C,Month 12,12,81.38,6.68,score_0_100
+S116,SYN-GNEM-016,Cohort C,Month 18,18,74.21,-0.49,score_0_100
+S117,SYN-GNEM-016,Cohort C,Baseline,0,73.98,-1.02,score_0_100
+S117,SYN-GNEM-016,Cohort C,Month 3,3,77.6,2.6,score_0_100
+S117,SYN-GNEM-016,Cohort C,Month 6,6,76.96,1.96,score_0_100
+S117,SYN-GNEM-016,Cohort C,Month 12,12,77.21,2.21,score_0_100
+S117,SYN-GNEM-016,Cohort C,Month 18,18,78.07,3.07,score_0_100
+S118,SYN-GNEM-016,Cohort C,Baseline,0,71.84,-1.66,score_0_100
+S118,SYN-GNEM-016,Cohort C,Month 3,3,76.56,3.06,score_0_100
+S118,SYN-GNEM-016,Cohort C,Month 6,6,74.09,0.59,score_0_100
+S118,SYN-GNEM-016,Cohort C,Month 12,12,79.2,5.7,score_0_100
+S118,SYN-GNEM-016,Cohort C,Month 18,18,74.92,1.42,score_0_100
+S119,SYN-GNEM-016,Cohort C,Baseline,0,87.51,3.61,score_0_100
+S119,SYN-GNEM-016,Cohort C,Month 3,3,82.8,-1.1,score_0_100
+S119,SYN-GNEM-016,Cohort C,Month 6,6,85.49,1.59,score_0_100
+S119,SYN-GNEM-016,Cohort C,Month 12,12,85.25,1.35,score_0_100
+S119,SYN-GNEM-016,Cohort C,Month 18,18,84.83,0.93,score_0_100
+S120,SYN-GNEM-016,Cohort C,Baseline,0,61.58,-2.42,score_0_100
+S120,SYN-GNEM-016,Cohort C,Month 3,3,66.89,2.89,score_0_100
+S120,SYN-GNEM-016,Cohort C,Month 6,6,65.53,1.53,score_0_100
+S120,SYN-GNEM-016,Cohort C,Month 18,18,68.24,4.24,score_0_100

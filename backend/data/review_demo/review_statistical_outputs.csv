@@ -1,0 +1,4 @@
+Study_ID,Visit_Name,Cohort,Analysis_N,Mean_Change,SD_Change,SE_Change,Error_Bar_Statistic,Responder_Rate_Pct,Responders,Endpoint_Name,Interpretation_Note,Data_Status
+SYN-GNEM-016,Month 18,Cohort A,40,1.01,2.2,,SD (SE not provided),2.5,1,Synthetic Functional Change Endpoint,Descriptive; no inferential claim intended,Synthetic / illustrative — not real clinical data.
+SYN-GNEM-016,Month 18,Cohort B,39,1.69,1.59,,SD (SE not provided),5.1,2,Synthetic Functional Change Endpoint,Descriptive; no inferential claim intended,Synthetic / illustrative — not real clinical data.
+SYN-GNEM-016,Month 18,Cohort C,38,3.18,1.91,,SD (SE not provided),18.4,7,Synthetic Functional Change Endpoint,Descriptive; no inferential claim intended,Synthetic / illustrative — not real clinical data.

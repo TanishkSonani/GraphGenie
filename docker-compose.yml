@@ -1,0 +1,37 @@
+# GraphGenie PoC — Docker Compose
+# The PoC runs fully offline (deterministic demo mode). Real LLM / vector
+# backends can be enabled by editing backend/.env before bringing up.
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      - GRAPHGENIE_ENV=dev
+      - GRAPHGENIE_HOST=0.0.0.0
+      - GRAPHGENIE_PORT=8000
+      - GRAPHGENIE_LLM_PROVIDER=offline
+      - GRAPHGENIE_EMBEDDING_PROVIDER=local
+      - GRAPHGENIE_VECTOR_STORE=local
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data
+      - ./backend/artifacts:/app/artifacts
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    environment:
+      - VITE_API_BASE=http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy

@@ -1,0 +1,63 @@
+{
+  "run_id": "run-1cb9cfd7c0",
+  "task_id": "task-924be328f8",
+  "journey": "review",
+  "state": "Ready",
+  "steps": [
+    {
+      "agent": "Conversation / Intake",
+      "state": "Ready",
+      "title": "Review workspace created",
+      "summary": "Review journey initialized. Awaiting report + sources.",
+      "started_at": "2026-08-16T20:24:56.034129+00:00",
+      "finished_at": "2026-08-16T20:24:56.034133+00:00",
+      "artifacts": []
+    }
+  ],
+  "task_context": {
+    "task_id": "task-924be328f8",
+    "journey": "review",
+    "study_id": null,
+    "user_objective": "Independently review an existing report against source data and selected standards.",
+    "audience": null,
+    "output_type": null,
+    "publication_target": null,
+    "selected_sop_ids": [],
+    "pending_clarifications": [],
+    "resolved_clarifications": [],
+    "created_at": "2026-08-16T20:24:56.033960+00:00"
+  },
+  "study_context": null,
+  "data_profiles": [],
+  "evidence": null,
+  "analysis_plan": null,
+  "figures": [],
+  "tables": [],
+  "sections": [],
+  "findings": [],
+  "recommendations": [],
+  "approvals": [],
+  "audit": [
+    {
+      "event_id": "evt-ee2e0210e1",
+      "task_id": "task-924be328f8",
+      "agent": "intake",
+      "action": "journey_started",
+      "detail": {
+        "journey": "review"
+      },
+      "timestamp": "2026-08-16T20:24:56.034081+00:00"
+    }
+  ],
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Started a **Review / Assurance** workspace. Upload the manually prepared report plus source data and statistical outputs, then select the SOPs to apply. I'll independently check numerical accuracy, statistics, scientific claims, visuals, consistency and publication readiness.",
+      "timestamp": "2026-08-16T20:24:56.034110+00:00",
+      "cards": [],
+      "agent": "Conversation / Intake"
+    }
+  ],
+  "pending_clarifications": [],
+  "completed": false
+}

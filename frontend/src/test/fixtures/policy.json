@@ -1,0 +1,13 @@
+{
+  "block_approval_on_severity": [
+    "Critical",
+    "High"
+  ],
+  "auto_fix_enabled": true,
+  "require_sme_review_categories": [
+    "Scientific"
+  ],
+  "min_severity_to_report": "Info",
+  "require_human_approval_for_publication": true,
+  "revalidation_mode": "reconcile"
+}

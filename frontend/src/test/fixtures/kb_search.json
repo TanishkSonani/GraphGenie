@@ -1,0 +1,35 @@
+[
+  {
+    "document_id": "SOP-001",
+    "title": "Clinical Figure Authoring SOP (Synthetic)",
+    "document_type": "SOP",
+    "version": "DEMO-1.0",
+    "section": "2. No-assumption rule",
+    "page": null,
+    "excerpt": "2. No-assumption rule\nBefore rendering, the authoring agent must confirm study identifier, analysis population, endpoint definition, endpoint unit, timepoints, treatment groups/cohorts, statistical method and applicable SOPs. Missing or ambiguous information must trigger a clarif",
+    "why_retrieved": "Top matching terms: endpoint, endpoint",
+    "score": 0.309
+  },
+  {
+    "document_id": "SOP-011",
+    "title": "Cross-Content Consistency SOP (Synthetic)",
+    "document_type": "SOP",
+    "version": "DEMO-1.0",
+    "section": "1. Repeated values",
+    "page": null,
+    "excerpt": "1. Repeated values\nThe same N, percentage, mean or endpoint definition appearing in a figure, table and narrative must be identical across all elements.",
+    "why_retrieved": "Top matching terms: endpoint",
+    "score": 0.2527
+  },
+  {
+    "document_id": "SOP-004",
+    "title": "Publication Readiness Standard (Synthetic)",
+    "document_type": "Standard",
+    "version": "DEMO-1.0",
+    "section": "4. Disclaimer and terminology",
+    "page": null,
+    "excerpt": "4. Disclaimer and terminology\nReports must use consistent endpoint terminology and include a disclaimer stating that PoC data and documents are synthetic and illustrative and are not clinically or regulatorily validated.",
+    "why_retrieved": "Top matching terms: endpoint",
+    "score": 0.1878
+  }
+]

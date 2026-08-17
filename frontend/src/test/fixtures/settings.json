@@ -1,0 +1,31 @@
+{
+  "fields": {
+    "env": "dev",
+    "host": "127.0.0.1",
+    "port": 8000,
+    "data_dir": "data",
+    "artifact_dir": "artifacts",
+    "db_path": "data\\graphgenie.db",
+    "llm_provider": "offline",
+    "llm_model": "graphgenie-offline",
+    "llm_api_base": null,
+    "llm_timeout": 60,
+    "embedding_provider": "local",
+    "embedding_model": "local-tfidf",
+    "embedding_api_base": null,
+    "vector_store": "local",
+    "vector_store_path": "data\\vector_store.json",
+    "authoring_demo_dir": "data\\authoring_demo",
+    "review_demo_dir": "data\\review_demo",
+    "llm_api_key_set": false,
+    "embedding_api_key_set": false
+  },
+  "llm_api_key_set": false,
+  "embedding_api_key_set": false,
+  "runtime": {
+    "env": "dev",
+    "llm_provider": "offline",
+    "vector_store": "local",
+    "embedding_provider": "local"
+  }
+}

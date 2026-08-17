@@ -1,0 +1,10 @@
+Dataset,Field,Definition,Type,Unit,Required,Notes
+Demographics,Subject_ID,Synthetic participant identifier,string,,Yes,No real identifiers
+Demographics,Cohort,Synthetic treatment cohort,categorical,,Yes,Requires user confirmation in workflow
+Demographics,Age_Years,Age at enrollment,numeric,years,Yes,Synthetic
+Treatment,Dose_Level,Synthetic relative exposure indicator,numeric,demo units,Yes,Not a real clinical dose
+Visits,Visit_Name,Scheduled study visit,categorical,,Yes,Synthetic schedule
+Functional,Function_Score,Synthetic continuous functional score,numeric,0-100 score,Yes,Not a validated clinical scale
+Efficacy,Change_From_Baseline,Synthetic change in functional endpoint,numeric,score units,Yes,Derived deterministically from synthetic data
+Biomarker,Biomarker_Value,Synthetic biomarker measurement,numeric,Synthetic Biomarker Units,Yes,Not a real assay
+Safety,Event_Term,Synthetic adverse-event term,categorical,,No,Illustrative only

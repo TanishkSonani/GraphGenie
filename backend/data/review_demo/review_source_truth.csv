@@ -1,0 +1,4 @@
+Study_ID,Visit_Name,Cohort,Enrolled_N,Analysis_N,Mean_Change,SD_Change,SE_Change,Responder_Rate_Pct,Responders,Endpoint_Name,Error_Bar_Defined,Causal_Supported,Interpretation
+SYN-GNEM-016,Month 18,Cohort A,120,40,1.01,2.2,,2.5,1,Synthetic Functional Change Endpoint,No,No,Descriptive; association only; no inferential/causal claim
+SYN-GNEM-016,Month 18,Cohort B,120,39,1.69,1.59,,5.1,2,Synthetic Functional Change Endpoint,No,No,Descriptive; association only; no inferential/causal claim
+SYN-GNEM-016,Month 18,Cohort C,120,38,3.18,1.91,,18.4,7,Synthetic Functional Change Endpoint,No,No,Descriptive; association only; no inferential/causal claim

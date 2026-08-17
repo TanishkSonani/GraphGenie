@@ -1,0 +1,124 @@
+[
+  {
+    "event_id": "evt-ee2e0210e1",
+    "run_id": "task-924be328f8",
+    "agent": "intake",
+    "action": "journey_started",
+    "detail": {
+      "journey": "review"
+    },
+    "timestamp": "2026-08-16T20:24:56.034081+00:00"
+  },
+  {
+    "event_id": "evt-3c6a9ef9c7",
+    "run_id": "task-924be328f8",
+    "agent": "data_profile",
+    "action": "review_demo_loaded",
+    "detail": {},
+    "timestamp": "2026-08-16T20:24:56.109264+00:00"
+  },
+  {
+    "event_id": "evt-397b618d98",
+    "run_id": "task-924be328f8",
+    "agent": "evidence_rag",
+    "action": "sops_selected",
+    "detail": {
+      "sop_ids": [
+        "SOP-001",
+        "SOP-002",
+        "SOP-003",
+        "STD-005",
+        "GUIDE-006"
+      ]
+    },
+    "timestamp": "2026-08-16T20:24:56.126741+00:00"
+  },
+  {
+    "event_id": "evt-047d8cd41f",
+    "run_id": "task-924be328f8",
+    "agent": "parsing",
+    "action": "report_elements_extracted",
+    "detail": {
+      "count": 10
+    },
+    "timestamp": "2026-08-16T20:24:56.137470+00:00"
+  },
+  {
+    "event_id": "evt-ae7df70b10",
+    "run_id": "task-924be328f8",
+    "agent": "assurance",
+    "action": "findings_detected",
+    "detail": {
+      "count": 5,
+      "ids": [
+        "F-001",
+        "F-003",
+        "F-002",
+        "F-005",
+        "F-004"
+      ]
+    },
+    "timestamp": "2026-08-16T20:24:56.207292+00:00"
+  },
+  {
+    "event_id": "evt-28be5bafca",
+    "run_id": "task-924be328f8",
+    "agent": "recommendation",
+    "action": "recommendations_issued",
+    "detail": {
+      "count": 5
+    },
+    "timestamp": "2026-08-16T20:24:56.207855+00:00"
+  },
+  {
+    "event_id": "evt-046ab3c2e3",
+    "run_id": "task-924be328f8",
+    "agent": "approval",
+    "action": "approval_blocked",
+    "detail": {
+      "reviewer": "sme@demo"
+    },
+    "timestamp": "2026-08-16T20:24:56.229361+00:00"
+  },
+  {
+    "event_id": "evt-e7631075d5",
+    "run_id": "task-924be328f8",
+    "agent": "recommendation",
+    "action": "remediation_applied",
+    "detail": {
+      "applied": [
+        "F-001",
+        "F-002",
+        "F-005",
+        "F-004"
+      ],
+      "deferred": [],
+      "sme_signed": [
+        "F-003"
+      ]
+    },
+    "timestamp": "2026-08-16T20:24:56.243359+00:00"
+  },
+  {
+    "event_id": "evt-bb237112c8",
+    "run_id": "task-924be328f8",
+    "agent": "assurance",
+    "action": "revalidation",
+    "detail": {
+      "count": 5
+    },
+    "timestamp": "2026-08-16T20:24:56.304115+00:00"
+  },
+  {
+    "event_id": "evt-c75afef6b7",
+    "run_id": "task-924be328f8",
+    "agent": "approval",
+    "action": "approval_recorded",
+    "detail": {
+      "reviewer": "sme@demo",
+      "decision": "approved",
+      "publication_ready": true
+    },
+    "timestamp": "2026-08-16T20:24:56.320430+00:00"
+  }
+]

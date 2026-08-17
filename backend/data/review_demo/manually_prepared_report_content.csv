@@ -1,0 +1,11 @@
+Element_ID,Section,Element_Type,Text,Reported_Value,Cohort,Visit,Defect_ID
+R-001,Title,title,UX016 GNE Myopathy — Month 18 Functional Response (Synthetic Report),,,,
+R-002,Methods,metric,Analysis population (Month 18): N = 120,120,,Month 18,F-001
+R-003,Results,table,"Cohort A: mean change 1.01 (SD 2.2), responder rate 2.5%",2.5,Cohort A,Month 18,
+R-004,Results,table,"Cohort B: mean change 1.69 (SD 1.59), responder rate 5.1%",5.1,Cohort B,Month 18,
+R-005,Results,table,"Cohort C: mean change 3.18 (SD 1.91), responder rate 28.4%",28.4,Cohort C,Month 18,F-002
+R-006,Figures,figure_ref,Figure 1: Mean change from baseline by cohort over time (Mean ± SE),Mean ± SE,,,F-004
+R-007,Discussion,claim,The increase in the synthetic biomarker caused the observed functional improvement.,,,,F-003
+R-008,Discussion,claim,Cohort C showed the largest mean change from baseline at Month 18.,,Cohort C,Month 18,
+R-009,Status,status,Ready for publication,Ready for publication,,,F-005
+R-010,Disclaimer,disclaimer,Synthetic / illustrative PoC content. Not clinically or regulatorily validated.,,,,

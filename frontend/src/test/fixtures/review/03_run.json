@@ -1,0 +1,1345 @@
+{
+  "run_id": "run-1cb9cfd7c0",
+  "task_id": "task-924be328f8",
+  "journey": "review",
+  "state": "Recommendation",
+  "steps": [
+    {
+      "agent": "Conversation / Intake",
+      "state": "Ready",
+      "title": "Review workspace created",
+      "summary": "Review journey initialized. Awaiting report + sources.",
+      "started_at": "2026-08-16T20:24:56.034129+00:00",
+      "finished_at": "2026-08-16T20:24:56.034133+00:00",
+      "artifacts": []
+    },
+    {
+      "agent": "Data Profiling & Quality",
+      "state": "Processing",
+      "title": "Report + sources loaded & profiled",
+      "summary": "3 review inputs loaded and profiled.",
+      "started_at": "2026-08-16T20:24:56.109305+00:00",
+      "finished_at": "2026-08-16T20:24:56.109309+00:00",
+      "artifacts": [
+        "manually_prepared_report",
+        "review_source_truth",
+        "review_statistical_outputs"
+      ]
+    },
+    {
+      "agent": "Evidence / RAG",
+      "state": "Needs Your Input",
+      "title": "Select applicable SOPs",
+      "summary": "Candidate review SOPs retrieved; user must select.",
+      "started_at": "2026-08-16T20:24:56.111332+00:00",
+      "finished_at": "2026-08-16T20:24:56.111337+00:00",
+      "artifacts": [
+        "SOP-001",
+        "SOP-002",
+        "SOP-003",
+        "SOP-004",
+        "STD-005",
+        "GUIDE-006",
+        "SOP-011"
+      ]
+    },
+    {
+      "agent": "Evidence / RAG",
+      "state": "Ready",
+      "title": "Standards selected",
+      "summary": "5 SOPs/standards selected: SOP-001, SOP-002, SOP-003, STD-005, GUIDE-006",
+      "started_at": "2026-08-16T20:24:56.126814+00:00",
+      "finished_at": "2026-08-16T20:24:56.126819+00:00",
+      "artifacts": [
+        "SOP-001",
+        "SOP-002",
+        "SOP-003",
+        "STD-005",
+        "GUIDE-006"
+      ]
+    },
+    {
+      "agent": "Report Parsing",
+      "state": "Processing",
+      "title": "Report parsed",
+      "summary": "Extracted 10 report elements (metrics, claims, figure refs, status).",
+      "started_at": "2026-08-16T20:24:56.137388+00:00",
+      "finished_at": "2026-08-16T20:24:56.137407+00:00",
+      "artifacts": [
+        "10 elements"
+      ]
+    },
+    {
+      "agent": "Assurance / Review",
+      "state": "Critical Finding",
+      "title": "Findings severity-ranked",
+      "summary": "5 findings; 2 Critical, 2 High.",
+      "started_at": "2026-08-16T20:24:56.207572+00:00",
+      "finished_at": "2026-08-16T20:24:56.207585+00:00",
+      "artifacts": [
+        "F-001",
+        "F-003",
+        "F-002",
+        "F-005",
+        "F-004"
+      ]
+    },
+    {
+      "agent": "Recommendation / Remediation",
+      "state": "Recommendation",
+      "title": "Recommendations ready",
+      "summary": "4 auto-fixable, 1 need SME.",
+      "started_at": "2026-08-16T20:24:56.207954+00:00",
+      "finished_at": "2026-08-16T20:24:56.207967+00:00",
+      "artifacts": [
+        "rec-2550984a94",
+        "rec-6c1a428626",
+        "rec-33b3d90e22",
+        "rec-d06142cd75",
+        "rec-d3bde636da"
+      ]
+    }
+  ],
+  "task_context": {
+    "task_id": "task-924be328f8",
+    "journey": "review",
+    "study_id": null,
+    "user_objective": "Independently review an existing report against source data and selected standards.",
+    "audience": null,
+    "output_type": null,
+    "publication_target": null,
+    "selected_sop_ids": [
+      "SOP-001",
+      "SOP-002",
+      "SOP-003",
+      "STD-005",
+      "GUIDE-006"
+    ],
+    "pending_clarifications": [],
+    "resolved_clarifications": [],
+    "created_at": "2026-08-16T20:24:56.033960+00:00"
+  },
+  "study_context": null,
+  "data_profiles": [
+    {
+      "dataset_id": "ds-23ad8269b4",
+      "dataset_name": "manually_prepared_report",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "review_demo",
+      "timestamp": "2026-08-16T20:24:56.072307+00:00",
+      "row_count": 10,
+      "column_count": 8,
+      "columns": [
+        {
+          "name": "Element_ID",
+          "dtype": "str",
+          "non_null": 10,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 10,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "R-001",
+            "R-002",
+            "R-003"
+          ]
+        },
+        {
+          "name": "Section",
+          "dtype": "str",
+          "non_null": 10,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 7,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Title",
+            "Methods",
+            "Results"
+          ]
+        },
+        {
+          "name": "Element_Type",
+          "dtype": "str",
+          "non_null": 10,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 7,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "title",
+            "metric",
+            "table"
+          ]
+        },
+        {
+          "name": "Text",
+          "dtype": "str",
+          "non_null": 10,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 10,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "UX016 GNE Myopathy — Month 18 Functional Response (Synthetic Report)",
+            "Analysis population (Month 18): N = 120",
+            "Cohort A: mean change 1.01 (SD 2.2), responder rate 2.5%"
+          ]
+        },
+        {
+          "name": "Reported_Value",
+          "dtype": "str",
+          "non_null": 6,
+          "null_count": 4,
+          "null_pct": 40,
+          "unique_count": 6,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "120",
+            "2.5",
+            "5.1"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 4,
+          "null_count": 6,
+          "null_pct": 60,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Visit",
+          "dtype": "str",
+          "non_null": 5,
+          "null_count": 5,
+          "null_pct": 50,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Month 18"
+          ]
+        },
+        {
+          "name": "Defect_ID",
+          "dtype": "str",
+          "non_null": 5,
+          "null_count": 5,
+          "null_pct": 50,
+          "unique_count": 5,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "F-001",
+            "F-002",
+            "F-004"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 20,
+      "units": {},
+      "categorical_labels": {
+        "Element_ID": [
+          "R-001",
+          "R-002",
+          "R-003",
+          "R-004",
+          "R-005",
+          "R-006",
+          "R-007",
+          "R-008",
+          "R-009",
+          "R-010"
+        ],
+        "Section": [
+          "Title",
+          "Methods",
+          "Results",
+          "Figures",
+          "Discussion",
+          "Status",
+          "Disclaimer"
+        ],
+        "Element_Type": [
+          "title",
+          "metric",
+          "table",
+          "figure_ref",
+          "claim",
+          "status",
+          "disclaimer"
+        ],
+        "Text": [
+          "UX016 GNE Myopathy — Month 18 Functional Response (Synthetic Report)",
+          "Analysis population (Month 18): N = 120",
+          "Cohort A: mean change 1.01 (SD 2.2), responder rate 2.5%",
+          "Cohort B: mean change 1.69 (SD 1.59), responder rate 5.1%",
+          "Cohort C: mean change 3.18 (SD 1.91), responder rate 28.4%",
+          "Figure 1: Mean change from baseline by cohort over time (Mean ± SE)",
+          "The increase in the synthetic biomarker caused the observed functional improvement.",
+          "Cohort C showed the largest mean change from baseline at Month 18.",
+          "Ready for publication",
+          "Synthetic / illustrative PoC content. Not clinically or regulatorily validated."
+        ],
+        "Reported_Value": [
+          "120",
+          "2.5",
+          "5.1",
+          "28.4",
+          "Mean ± SE",
+          "Ready for publication"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Visit": [
+          "Month 18"
+        ],
+        "Defect_ID": [
+          "F-001",
+          "F-002",
+          "F-004",
+          "F-003",
+          "F-005"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-e6dc150a9f",
+      "dataset_name": "review_source_truth",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "review_demo",
+      "timestamp": "2026-08-16T20:24:56.090830+00:00",
+      "row_count": 3,
+      "column_count": 14,
+      "columns": [
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Month 18"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Enrolled_N",
+          "dtype": "int64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "120"
+          ]
+        },
+        {
+          "name": "Analysis_N",
+          "dtype": "int64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "40",
+            "39",
+            "38"
+          ]
+        },
+        {
+          "name": "Mean_Change",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            1.01,
+            1.69,
+            3.18
+          ]
+        },
+        {
+          "name": "SD_Change",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            2.2,
+            1.59,
+            1.91
+          ]
+        },
+        {
+          "name": "SE_Change",
+          "dtype": "float64",
+          "non_null": 0,
+          "null_count": 3,
+          "null_pct": 100,
+          "unique_count": 0,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": []
+        },
+        {
+          "name": "Responder_Rate_Pct",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            2.5,
+            5.1,
+            18.4
+          ]
+        },
+        {
+          "name": "Responders",
+          "dtype": "int64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "1",
+            "2",
+            "7"
+          ]
+        },
+        {
+          "name": "Endpoint_Name",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Synthetic Functional Change Endpoint"
+          ]
+        },
+        {
+          "name": "Error_Bar_Defined",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "No"
+          ]
+        },
+        {
+          "name": "Causal_Supported",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "No"
+          ]
+        },
+        {
+          "name": "Interpretation",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Descriptive; association only; no inferential/causal claim"
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 3,
+      "units": {},
+      "categorical_labels": {
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Visit_Name": [
+          "Month 18"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Endpoint_Name": [
+          "Synthetic Functional Change Endpoint"
+        ],
+        "Error_Bar_Defined": [
+          "No"
+        ],
+        "Causal_Supported": [
+          "No"
+        ],
+        "Interpretation": [
+          "Descriptive; association only; no inferential/causal claim"
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    },
+    {
+      "dataset_id": "ds-9e31a85457",
+      "dataset_name": "review_statistical_outputs",
+      "study_id": "SYN-GNEM-016",
+      "version": "DEMO-1.0",
+      "source": "review_demo",
+      "timestamp": "2026-08-16T20:24:56.109203+00:00",
+      "row_count": 3,
+      "column_count": 13,
+      "columns": [
+        {
+          "name": "Study_ID",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SYN-GNEM-016"
+          ]
+        },
+        {
+          "name": "Visit_Name",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Month 18"
+          ]
+        },
+        {
+          "name": "Cohort",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ]
+        },
+        {
+          "name": "Analysis_N",
+          "dtype": "int64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "40",
+            "39",
+            "38"
+          ]
+        },
+        {
+          "name": "Mean_Change",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            1.01,
+            1.69,
+            3.18
+          ]
+        },
+        {
+          "name": "SD_Change",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            2.2,
+            1.59,
+            1.91
+          ]
+        },
+        {
+          "name": "SE_Change",
+          "dtype": "float64",
+          "non_null": 0,
+          "null_count": 3,
+          "null_pct": 100,
+          "unique_count": 0,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": []
+        },
+        {
+          "name": "Error_Bar_Statistic",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "SD (SE not provided)"
+          ]
+        },
+        {
+          "name": "Responder_Rate_Pct",
+          "dtype": "float64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            2.5,
+            5.1,
+            18.4
+          ]
+        },
+        {
+          "name": "Responders",
+          "dtype": "int64",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 3,
+          "unit": null,
+          "is_candidate_key": true,
+          "sample_values": [
+            "1",
+            "2",
+            "7"
+          ]
+        },
+        {
+          "name": "Endpoint_Name",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Synthetic Functional Change Endpoint"
+          ]
+        },
+        {
+          "name": "Interpretation_Note",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Descriptive; no inferential claim intended"
+          ]
+        },
+        {
+          "name": "Data_Status",
+          "dtype": "str",
+          "non_null": 3,
+          "null_count": 0,
+          "null_pct": 0,
+          "unique_count": 1,
+          "unit": null,
+          "is_candidate_key": false,
+          "sample_values": [
+            "Synthetic / illustrative — not real clinical data."
+          ]
+        }
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_total": 3,
+      "units": {},
+      "categorical_labels": {
+        "Study_ID": [
+          "SYN-GNEM-016"
+        ],
+        "Visit_Name": [
+          "Month 18"
+        ],
+        "Cohort": [
+          "Cohort A",
+          "Cohort B",
+          "Cohort C"
+        ],
+        "Error_Bar_Statistic": [
+          "SD (SE not provided)"
+        ],
+        "Endpoint_Name": [
+          "Synthetic Functional Change Endpoint"
+        ],
+        "Interpretation_Note": [
+          "Descriptive; no inferential claim intended"
+        ],
+        "Data_Status": [
+          "Synthetic / illustrative — not real clinical data."
+        ]
+      },
+      "issues": [],
+      "is_synthetic": true
+    }
+  ],
+  "evidence": {
+    "evidence_id": "ev-a83d213802",
+    "citations": [],
+    "selected_sop_ids": [
+      "SOP-001",
+      "SOP-002",
+      "SOP-003",
+      "STD-005",
+      "GUIDE-006"
+    ],
+    "candidate_sop_ids": [
+      "SOP-001",
+      "SOP-002",
+      "SOP-003",
+      "SOP-004",
+      "STD-005",
+      "GUIDE-006",
+      "SOP-011"
+    ],
+    "needs_user_selection": false,
+    "note": "Several SOPs/standards appear applicable to this review. Please select which apply."
+  },
+  "analysis_plan": null,
+  "figures": [],
+  "tables": [],
+  "sections": [],
+  "findings": [
+    {
+      "finding_id": "F-001",
+      "severity": "Critical",
+      "category": "Data Integrity",
+      "affected_element": "Analysis population (Methods, R-002)",
+      "reported_value": 120,
+      "source_value": 117,
+      "expected_value": null,
+      "description": "Report states Month 18 analysis population N=120; source analysis population is N=117 (40+39+38).",
+      "evidence": [
+        {
+          "kind": "analysis_output",
+          "id": "review_source_truth",
+          "label": "review_source_truth.csv",
+          "location": "Analysis_N",
+          "snippet": "total=117",
+          "metadata": {}
+        },
+        {
+          "kind": "calculation",
+          "id": "calc-reconcile-4e259bf7",
+          "label": "analysis_population_reconciliation",
+          "location": null,
+          "snippet": "reported 120 vs source 117",
+          "metadata": {}
+        }
+      ],
+      "applicable_rules": [
+        {
+          "kind": "kb_document",
+          "id": "SOP-002",
+          "label": "Report Review and Traceability SOP (Synthetic)",
+          "location": null,
+          "snippet": "2. Data integrity checks\nReconcile analysis population N, denominators, percentages, means and medians against source. Reported N must equal the controlled analysis population. Percentages must recompute as numerator/denominator*100 within tolerance.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: denominator, population, analysis, analysis",
+            "score": 0.3291
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-003",
+          "label": "Statistical Graphic Selection Guidance (Synthetic)",
+          "location": null,
+          "snippet": "3. Responder analysis\nResponder rates across cohorts are best shown as a grouped bar chart with the analysis N annotated per bar, so the denominator is visible.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: denominator, analysis, analysis",
+            "score": 0.2617
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "GUIDE-006",
+          "label": "Scientific Data-to-Insight Guidance (Synthetic)",
+          "location": null,
+          "snippet": "1. Evidence-grounded claims\nEach narrative claim must reference the supporting calculation or data and state the population, timepoint and cohort. Distinguish descriptive from inferential statements.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: population",
+            "score": 0.1483
+          }
+        }
+      ],
+      "recommendation": "Reconcile the analysis population and change to the controlled value (117).",
+      "auto_fixable": true,
+      "requires_sme_review": false,
+      "status": "Open",
+      "resolution_note": null
+    },
+    {
+      "finding_id": "F-003",
+      "severity": "Critical",
+      "category": "Scientific",
+      "affected_element": "Discussion causal claim (R-007)",
+      "reported_value": "caused",
+      "source_value": "association only",
+      "expected_value": null,
+      "description": "Report claims the biomarker increase caused the functional improvement. Supplied evidence supports at most an association.",
+      "evidence": [
+        {
+          "kind": "analysis_output",
+          "id": "review_source_truth",
+          "label": "review_source_truth.csv",
+          "location": "Causal_Supported",
+          "snippet": "Causal_Supported=No",
+          "metadata": {}
+        },
+        {
+          "kind": "report_element",
+          "id": "report",
+          "label": "report claim",
+          "location": "Discussion",
+          "snippet": "The increase in the synthetic biomarker caused the observed functional improvement.",
+          "metadata": {}
+        }
+      ],
+      "applicable_rules": [
+        {
+          "kind": "kb_document",
+          "id": "GUIDE-006",
+          "label": "Scientific Data-to-Insight Guidance (Synthetic)",
+          "location": null,
+          "snippet": "2. Causation vs association\nObservational or single-arm evidence supports association only. Use phrases such as 'was associated with' rather than 'caused' or 'led to'. Causal claims require a confirmatory causal design and SME review.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: causation, causal, causal, association, association",
+            "score": 0.3864
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-001",
+          "label": "Clinical Figure Authoring SOP (Synthetic)",
+          "location": null,
+          "snippet": "5. Caption and narrative\nCaptions and narratives must be evidence-grounded. Each material claim must link to source data and/or calculation provenance and applicable rules. Causal language is prohibited unless supported by a confirmatory causal analysis; observational evidence su",
+          "metadata": {
+            "why_retrieved": "Top matching terms: causal, causal, claim, association",
+            "score": 0.2901
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-003",
+          "label": "Statistical Graphic Selection Guidance (Synthetic)",
+          "location": null,
+          "snippet": "4. Association\nFor biomarker-versus-function relationships, a scatter plot with a regression line and a clearly labelled association (not causation) note is appropriate.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: causation, association, association",
+            "score": 0.2772
+          }
+        }
+      ],
+      "recommendation": "Rewrite using evidence-grounded non-causal language (e.g. 'was associated with') and require SME review.",
+      "auto_fixable": false,
+      "requires_sme_review": true,
+      "status": "Open",
+      "resolution_note": null
+    },
+    {
+      "finding_id": "F-002",
+      "severity": "High",
+      "category": "Data Integrity",
+      "affected_element": "Cohort C responder rate (Results, R-005)",
+      "reported_value": 28.4,
+      "source_value": 18.4,
+      "expected_value": null,
+      "description": "Report states Cohort C responder rate = 28.4%; source is 18.4%.",
+      "evidence": [
+        {
+          "kind": "analysis_output",
+          "id": "review_source_truth",
+          "label": "review_source_truth.csv",
+          "location": "Cohort C",
+          "snippet": "Responder_Rate_Pct=18.4",
+          "metadata": {}
+        },
+        {
+          "kind": "calculation",
+          "id": "calc-reconcile-891e9b6d",
+          "label": "responder_rate_reconciliation",
+          "location": null,
+          "snippet": "reported 28.4 vs source 18.4",
+          "metadata": {}
+        }
+      ],
+      "applicable_rules": [
+        {
+          "kind": "kb_document",
+          "id": "SOP-003",
+          "label": "Statistical Graphic Selection Guidance (Synthetic)",
+          "location": null,
+          "snippet": "3. Responder analysis\nResponder rates across cohorts are best shown as a grouped bar chart with the analysis N annotated per bar, so the denominator is visible.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: responder, responder",
+            "score": 0.2985
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-001",
+          "label": "Clinical Figure Authoring SOP (Synthetic)",
+          "location": null,
+          "snippet": "Defines the controlled process for authoring clinical figures from validated analytical objects. [Synthetic / illustrative PoC document — not a real SOP, standard or research article. Do not use as authoritative guidance.]",
+          "metadata": {
+            "why_retrieved": "Semantic similarity to query.",
+            "score": 0
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-001",
+          "label": "Clinical Figure Authoring SOP (Synthetic)",
+          "location": null,
+          "snippet": "1. Purpose\nEnsure every clinical figure is generated from a validated analytical object using deterministic rendering, with full provenance to source data and applicable rules.",
+          "metadata": {
+            "why_retrieved": "Semantic similarity to query.",
+            "score": 0
+          }
+        }
+      ],
+      "recommendation": "Correct the responder rate to 18.4% and revalidate all dependent narrative/table references.",
+      "auto_fixable": true,
+      "requires_sme_review": false,
+      "status": "Open",
+      "resolution_note": null
+    },
+    {
+      "finding_id": "F-005",
+      "severity": "High",
+      "category": "Standards",
+      "affected_element": "Report status (Status, R-009)",
+      "reported_value": "Ready for publication",
+      "source_value": "open Critical/High findings",
+      "expected_value": null,
+      "description": "Report says 'Ready for publication' even though Critical/High issues remain unresolved.",
+      "evidence": [
+        {
+          "kind": "report_element",
+          "id": "report",
+          "label": "report status",
+          "location": "Status",
+          "snippet": "Ready for publication",
+          "metadata": {}
+        }
+      ],
+      "applicable_rules": [
+        {
+          "kind": "kb_document",
+          "id": "SOP-002",
+          "label": "Report Review and Traceability SOP (Synthetic)",
+          "location": null,
+          "snippet": "4. Scientific claim checks\nClaims must map to evidence. Unsupported causal language (caused, led to, due to, resulted in) must be flagged as Critical when the evidence supports association only. Exploratory findings must not be presented as confirmatory.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: findings, critical",
+            "score": 0.1509
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-001",
+          "label": "Clinical Figure Authoring SOP (Synthetic)",
+          "location": null,
+          "snippet": "Defines the controlled process for authoring clinical figures from validated analytical objects. [Synthetic / illustrative PoC document — not a real SOP, standard or research article. Do not use as authoritative guidance.]",
+          "metadata": {
+            "why_retrieved": "Semantic similarity to query.",
+            "score": 0
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-001",
+          "label": "Clinical Figure Authoring SOP (Synthetic)",
+          "location": null,
+          "snippet": "1. Purpose\nEnsure every clinical figure is generated from a validated analytical object using deterministic rendering, with full provenance to source data and applicable rules.",
+          "metadata": {
+            "why_retrieved": "Semantic similarity to query.",
+            "score": 0
+          }
+        }
+      ],
+      "recommendation": "Change status to 'Needs Revision' until findings are resolved and human approval is recorded.",
+      "auto_fixable": true,
+      "requires_sme_review": false,
+      "status": "Open",
+      "resolution_note": null
+    },
+    {
+      "finding_id": "F-004",
+      "severity": "Medium",
+      "category": "Statistical",
+      "affected_element": "Figure annotation (Figures, R-006)",
+      "reported_value": "Mean ± SE",
+      "source_value": "SE not defined",
+      "expected_value": null,
+      "description": "Figure annotation states 'Mean ± SE', but the supplied statistical output does not define SE (only SD).",
+      "evidence": [
+        {
+          "kind": "analysis_output",
+          "id": "review_statistical_outputs",
+          "label": "review_statistical_outputs.csv",
+          "location": "Error_Bar_Statistic",
+          "snippet": "SE_Change not provided",
+          "metadata": {}
+        },
+        {
+          "kind": "analysis_output",
+          "id": "review_source_truth",
+          "label": "review_source_truth.csv",
+          "location": "Error_Bar_Defined",
+          "snippet": "Error_Bar_Defined=No",
+          "metadata": {}
+        }
+      ],
+      "applicable_rules": [
+        {
+          "kind": "kb_document",
+          "id": "SOP-002",
+          "label": "Report Review and Traceability SOP (Synthetic)",
+          "location": null,
+          "snippet": "3. Statistical checks\nReconcile p-values and confidence intervals where supplied. Verify the definition of error bars (SD/SE/CI). If a statistic such as SE is not defined in the approved analysis or supplied output, it must not be asserted in a figure annotation.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: sd, error, defined",
+            "score": 0.2741
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-001",
+          "label": "Clinical Figure Authoring SOP (Synthetic)",
+          "location": null,
+          "snippet": "4. Figure specification\nA FigureSpec must record title, chart type, axis fields and labels, units, grouping, error-bar definition and the source calculation IDs. Error bars must reference a statistic that is explicitly defined in the approved analysis or supplied statistical outp",
+          "metadata": {
+            "why_retrieved": "Top matching terms: error, defined",
+            "score": 0.1837
+          }
+        },
+        {
+          "kind": "kb_document",
+          "id": "SOP-003",
+          "label": "Statistical Graphic Selection Guidance (Synthetic)",
+          "location": null,
+          "snippet": "3. Responder analysis\nResponder rates across cohorts are best shown as a grouped bar chart with the analysis N annotated per bar, so the denominator is visible.",
+          "metadata": {
+            "why_retrieved": "Top matching terms: bar, bar",
+            "score": 0.1707
+          }
+        }
+      ],
+      "recommendation": "Use a statistic explicitly defined in the approved analysis (e.g. Mean ± SD) or obtain appropriate analytical evidence for SE.",
+      "auto_fixable": true,
+      "requires_sme_review": false,
+      "status": "Open",
+      "resolution_note": null
+    }
+  ],
+  "recommendations": [
+    {
+      "recommendation_id": "rec-2550984a94",
+      "finding_id": "F-001",
+      "action": "Reconcile the analysis population and change to the controlled value (117).",
+      "rationale": "Report states Month 18 analysis population N=120; source analysis population is N=117 (40+39+38).",
+      "safe_to_automate": true,
+      "requires_user_decision": false,
+      "requires_sme_review": false,
+      "affected_artifact_ids": [
+        "F-001"
+      ],
+      "status": "Open"
+    },
+    {
+      "recommendation_id": "rec-6c1a428626",
+      "finding_id": "F-003",
+      "action": "Rewrite using evidence-grounded non-causal language (e.g. 'was associated with') and require SME review.",
+      "rationale": "Report claims the biomarker increase caused the functional improvement. Supplied evidence supports at most an association.",
+      "safe_to_automate": false,
+      "requires_user_decision": true,
+      "requires_sme_review": true,
+      "affected_artifact_ids": [
+        "F-003"
+      ],
+      "status": "Open"
+    },
+    {
+      "recommendation_id": "rec-33b3d90e22",
+      "finding_id": "F-002",
+      "action": "Correct the responder rate to 18.4% and revalidate all dependent narrative/table references.",
+      "rationale": "Report states Cohort C responder rate = 28.4%; source is 18.4%.",
+      "safe_to_automate": true,
+      "requires_user_decision": false,
+      "requires_sme_review": false,
+      "affected_artifact_ids": [
+        "F-002"
+      ],
+      "status": "Open"
+    },
+    {
+      "recommendation_id": "rec-d06142cd75",
+      "finding_id": "F-005",
+      "action": "Change status to 'Needs Revision' until findings are resolved and human approval is recorded.",
+      "rationale": "Report says 'Ready for publication' even though Critical/High issues remain unresolved.",
+      "safe_to_automate": true,
+      "requires_user_decision": false,
+      "requires_sme_review": false,
+      "affected_artifact_ids": [
+        "F-005"
+      ],
+      "status": "Open"
+    },
+    {
+      "recommendation_id": "rec-d3bde636da",
+      "finding_id": "F-004",
+      "action": "Use a statistic explicitly defined in the approved analysis (e.g. Mean ± SD) or obtain appropriate analytical evidence for SE.",
+      "rationale": "Figure annotation states 'Mean ± SE', but the supplied statistical output does not define SE (only SD).",
+      "safe_to_automate": true,
+      "requires_user_decision": false,
+      "requires_sme_review": false,
+      "affected_artifact_ids": [
+        "F-004"
+      ],
+      "status": "Open"
+    }
+  ],
+  "approvals": [],
+  "audit": [
+    {
+      "event_id": "evt-ee2e0210e1",
+      "task_id": "task-924be328f8",
+      "agent": "intake",
+      "action": "journey_started",
+      "detail": {
+        "journey": "review"
+      },
+      "timestamp": "2026-08-16T20:24:56.034081+00:00"
+    },
+    {
+      "event_id": "evt-3c6a9ef9c7",
+      "task_id": "task-924be328f8",
+      "agent": "data_profile",
+      "action": "review_demo_loaded",
+      "detail": {},
+      "timestamp": "2026-08-16T20:24:56.109264+00:00"
+    },
+    {
+      "event_id": "evt-397b618d98",
+      "task_id": "task-924be328f8",
+      "agent": "evidence_rag",
+      "action": "sops_selected",
+      "detail": {
+        "sop_ids": [
+          "SOP-001",
+          "SOP-002",
+          "SOP-003",
+          "STD-005",
+          "GUIDE-006"
+        ]
+      },
+      "timestamp": "2026-08-16T20:24:56.126741+00:00"
+    },
+    {
+      "event_id": "evt-047d8cd41f",
+      "task_id": "task-924be328f8",
+      "agent": "parsing",
+      "action": "report_elements_extracted",
+      "detail": {
+        "count": 10
+      },
+      "timestamp": "2026-08-16T20:24:56.137470+00:00"
+    },
+    {
+      "event_id": "evt-ae7df70b10",
+      "task_id": "task-924be328f8",
+      "agent": "assurance",
+      "action": "findings_detected",
+      "detail": {
+        "count": 5,
+        "ids": [
+          "F-001",
+          "F-003",
+          "F-002",
+          "F-005",
+          "F-004"
+        ]
+      },
+      "timestamp": "2026-08-16T20:24:56.207292+00:00"
+    },
+    {
+      "event_id": "evt-28be5bafca",
+      "task_id": "task-924be328f8",
+      "agent": "recommendation",
+      "action": "recommendations_issued",
+      "detail": {
+        "count": 5
+      },
+      "timestamp": "2026-08-16T20:24:56.207855+00:00"
+    }
+  ],
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Started a **Review / Assurance** workspace. Upload the manually prepared report plus source data and statistical outputs, then select the SOPs to apply. I'll independently check numerical accuracy, statistics, scientific claims, visuals, consistency and publication readiness.",
+      "timestamp": "2026-08-16T20:24:56.034110+00:00",
+      "cards": [],
+      "agent": "Conversation / Intake"
+    },
+    {
+      "role": "assistant",
+      "content": "Loaded the synthetic **review demo**: manually prepared report (with deliberate controlled issues), source truth and statistical outputs. All synthetic/illustrative. Now select the applicable SOPs, then run the assurance review.",
+      "timestamp": "2026-08-16T20:24:56.109284+00:00",
+      "cards": [
+        {
+          "kind": "data_profiles",
+          "count": 3
+        }
+      ],
+      "agent": "Data Profiling & Quality"
+    },
+    {
+      "role": "assistant",
+      "content": "I've surfaced candidate SOPs/standards for this review. Please select the applicable ones — I will not choose for you.",
+      "timestamp": "2026-08-16T20:24:56.111308+00:00",
+      "cards": [],
+      "agent": "Evidence / RAG"
+    },
+    {
+      "role": "assistant",
+      "content": "Applicable SOPs selected: SOP-001, SOP-002, SOP-003, STD-005, GUIDE-006. I'll ground the analysis and validation in these. You can now ask me to create the longitudinal response figure and summarize the evidence.",
+      "timestamp": "2026-08-16T20:24:56.126789+00:00",
+      "cards": [
+        {
+          "kind": "sops_selected",
+          "ids": [
+            "SOP-001",
+            "SOP-002",
+            "SOP-003",
+            "STD-005",
+            "GUIDE-006"
+          ]
+        }
+      ],
+      "agent": "Evidence / RAG"
+    },
+    {
+      "role": "assistant",
+      "content": "Independent assurance complete. Detected **5 finding(s)**: 2 Critical, 2 High. Each is severity-ranked with source evidence and applicable rules. Review them and apply safe corrections; scientific-interpretation fixes need SME review.",
+      "timestamp": "2026-08-16T20:24:56.207497+00:00",
+      "cards": [
+        {
+          "kind": "findings",
+          "count": 5,
+          "critical": 2,
+          "high": 2
+        }
+      ],
+      "agent": "Assurance / Review"
+    }
+  ],
+  "pending_clarifications": [],
+  "completed": false
+}

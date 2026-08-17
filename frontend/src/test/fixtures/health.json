@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "env": "dev",
+  "llm_provider": "offline",
+  "vector_store": "local",
+  "embedding_provider": "local"
+}

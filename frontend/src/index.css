@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* motion tokens — consumed by Framer Motion variants in src/lib/motion.ts */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-1: 0.14s;
+  --dur-2: 0.22s;
+  --dur-3: 0.32s;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, "Segoe UI", sans-serif;
+  background: #f7f8fb;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars */
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 8px; }
+*::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+*::-webkit-scrollbar-track { background: transparent; }
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-ink-200 bg-white shadow-card;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary { @apply btn bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-ghost { @apply btn text-ink-700 hover:bg-ink-100; }
+  .btn-outline { @apply btn border border-ink-300 text-ink-700 hover:bg-ink-50; }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium;
+  }
+  .nav-item {
+    @apply flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-ink-600 hover:bg-ink-100 cursor-pointer;
+  }
+  .nav-item.active { @apply bg-brand-50 text-brand-700; }
+  .section-title { @apply text-[11px] font-semibold uppercase tracking-wider text-ink-400; }
+
+  /* shared form input — crisp light-theme field */
+  .input-field {
+    @apply w-full rounded-lg border border-ink-300 bg-white px-2.5 py-1.5 text-xs text-ink-800 placeholder:text-ink-300;
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 focus-visible:border-brand-400;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .input-label { @apply mb-1 block text-[10px] font-semibold uppercase tracking-wide text-ink-500; }
+
+  /* focus ring — consistent keyboard focus across inputs/buttons */
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 focus-visible:ring-offset-1 focus-visible:ring-offset-white;
+  }
+
+  /* skeleton shimmer */
+  .bg-shimmer {
+    position: relative;
+    overflow: hidden;
+    @apply bg-ink-100;
+  }
+  .bg-shimmer::after {
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    content: "";
+    background-image: linear-gradient(90deg, transparent, rgba(255,255,255,0.65), transparent);
+    animation: shimmer 1.6s infinite;
+  }
+  @keyframes shimmer {
+    100% { transform: translateX(100%); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

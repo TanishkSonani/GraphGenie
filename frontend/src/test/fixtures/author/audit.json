@@ -1,0 +1,143 @@
+[
+  {
+    "event_id": "evt-c7072c8d4d",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "intake",
+    "action": "journey_started",
+    "detail": {
+      "journey": "author",
+      "study_id": null
+    },
+    "timestamp": "2026-08-16T20:24:55.614514+00:00"
+  },
+  {
+    "event_id": "evt-da4d78f58f",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "data_profile",
+    "action": "demo_loaded",
+    "detail": {
+      "datasets": [
+        "study_metadata",
+        "data_dictionary",
+        "demographics",
+        "treatment_exposure",
+        "visits",
+        "functional_assessments",
+        "efficacy_endpoints",
+        "biomarker_results",
+        "adverse_events",
+        "statistical_outputs"
+      ]
+    },
+    "timestamp": "2026-08-16T20:24:55.887461+00:00"
+  },
+  {
+    "event_id": "evt-e84e3be2de",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "study_context",
+    "action": "study_context_built",
+    "detail": {
+      "cohorts": [
+        "Cohort A",
+        "Cohort B",
+        "Cohort C"
+      ],
+      "timepoints": [
+        "Baseline",
+        "Month 3",
+        "Month 6",
+        "Month 12",
+        "Month 18"
+      ],
+      "ambiguity": [
+        "Analysis population not defined in source metadata.",
+        "Primary endpoint not prescribed in source metadata.",
+        "Statistical method not specified."
+      ]
+    },
+    "timestamp": "2026-08-16T20:24:55.887810+00:00"
+  },
+  {
+    "event_id": "evt-fd1f98c7af",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "study_context",
+    "action": "clarifications_answered",
+    "detail": {
+      "answers": {
+        "q_population": "Month-18 analysis set (N=117)",
+        "q_endpoint": "Synthetic Functional Change Endpoint",
+        "q_method": "Descriptive (mean ± SD, no inferential claim)"
+      }
+    },
+    "timestamp": "2026-08-16T20:24:55.929262+00:00"
+  },
+  {
+    "event_id": "evt-20052bbe27",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "evidence_rag",
+    "action": "sops_selected",
+    "detail": {
+      "sop_ids": [
+        "SOP-001",
+        "STD-005",
+        "GUIDE-006"
+      ]
+    },
+    "timestamp": "2026-08-16T20:24:55.942540+00:00"
+  },
+  {
+    "event_id": "evt-1895823b45",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "analysis",
+    "action": "analysis_plan_built",
+    "detail": {
+      "plan_id": "plan-300f40ca54",
+      "calcs": 3
+    },
+    "timestamp": "2026-08-16T20:24:55.993917+00:00"
+  },
+  {
+    "event_id": "evt-ed9fb3e59c",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "visualization",
+    "action": "figure_authored",
+    "detail": {
+      "figure_id": "fig-0df5b60a",
+      "chart_type": "line",
+      "claims": 3
+    },
+    "timestamp": "2026-08-16T20:24:55.995804+00:00"
+  },
+  {
+    "event_id": "evt-b38b015560",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "assurance",
+    "action": "independent_validation",
+    "detail": {
+      "findings": 0
+    },
+    "timestamp": "2026-08-16T20:24:55.995898+00:00"
+  },
+  {
+    "event_id": "evt-a3f37342f9",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "recommendation",
+    "action": "recommendations_issued",
+    "detail": {
+      "count": 0
+    },
+    "timestamp": "2026-08-16T20:24:55.995944+00:00"
+  },
+  {
+    "event_id": "evt-7a5d48d2cc",
+    "run_id": "task-bd4b00d2dc",
+    "agent": "approval",
+    "action": "approval_recorded",
+    "detail": {
+      "reviewer": "sme@demo",
+      "decision": "approved",
+      "publication_ready": true
+    },
+    "timestamp": "2026-08-16T20:24:56.011684+00:00"
+  }
+]

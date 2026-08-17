@@ -1,0 +1,106 @@
+{
+  "filename": "manually_prepared_report_content_corrected.csv",
+  "rows": [
+    {
+      "Element_ID": "R-001",
+      "Section": "Title",
+      "Element_Type": "title",
+      "Text": "UX016 GNE Myopathy — Month 18 Functional Response (Synthetic Report)",
+      "Reported_Value": null,
+      "Cohort": null,
+      "Visit": null,
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-002",
+      "Section": "Methods",
+      "Element_Type": "metric",
+      "Text": "Analysis population (Month 18): N = 117",
+      "Reported_Value": "117",
+      "Cohort": null,
+      "Visit": "Month 18",
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-003",
+      "Section": "Results",
+      "Element_Type": "table",
+      "Text": "Cohort A: mean change 1.01 (SD 2.2), responder rate 2.5%",
+      "Reported_Value": "2.5",
+      "Cohort": "Cohort A",
+      "Visit": "Month 18",
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-004",
+      "Section": "Results",
+      "Element_Type": "table",
+      "Text": "Cohort B: mean change 1.69 (SD 1.59), responder rate 5.1%",
+      "Reported_Value": "5.1",
+      "Cohort": "Cohort B",
+      "Visit": "Month 18",
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-005",
+      "Section": "Results",
+      "Element_Type": "table",
+      "Text": "Cohort C: mean change 3.18 (SD 1.91), responder rate 18.4%",
+      "Reported_Value": "18.4",
+      "Cohort": "Cohort C",
+      "Visit": "Month 18",
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-006",
+      "Section": "Figures",
+      "Element_Type": "figure_ref",
+      "Text": "Figure 1: Mean change from baseline by cohort over time (Mean ± SD; SE not defined in source)",
+      "Reported_Value": "Mean ± SD",
+      "Cohort": null,
+      "Visit": null,
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-007",
+      "Section": "Discussion",
+      "Element_Type": "claim",
+      "Text": "The increase in the synthetic biomarker was associated with the observed functional improvement (association only; SME review required).",
+      "Reported_Value": null,
+      "Cohort": null,
+      "Visit": null,
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-008",
+      "Section": "Discussion",
+      "Element_Type": "claim",
+      "Text": "Cohort C showed the largest mean change from baseline at Month 18.",
+      "Reported_Value": null,
+      "Cohort": "Cohort C",
+      "Visit": "Month 18",
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-009",
+      "Section": "Status",
+      "Element_Type": "status",
+      "Text": "Needs Revision",
+      "Reported_Value": "Needs Revision",
+      "Cohort": null,
+      "Visit": null,
+      "Defect_ID": null
+    },
+    {
+      "Element_ID": "R-010",
+      "Section": "Disclaimer",
+      "Element_Type": "disclaimer",
+      "Text": "Synthetic / illustrative PoC content. Not clinically or regulatorily validated.",
+      "Reported_Value": null,
+      "Cohort": null,
+      "Visit": null,
+      "Defect_ID": null
+    }
+  ],
+  "is_synthetic": true
+}

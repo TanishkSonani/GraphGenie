@@ -1,0 +1,88 @@
+Subject_ID,Study_ID,Cohort,Event_ID,Event_Date,Event_Term,Severity,Relationship,Serious,Outcome
+S001,SYN-GNEM-016,Cohort A,AE-S001-1,2025-03-11 00:00:00,Nausea,Mild,Probably related,No,Resolved
+S003,SYN-GNEM-016,Cohort A,AE-S003-1,2025-09-05 00:00:00,Headache,Mild,Possibly related,No,Resolved
+S003,SYN-GNEM-016,Cohort A,AE-S003-2,2025-09-09 00:00:00,Fatigue,Severe,Possibly related,No,Resolved
+S006,SYN-GNEM-016,Cohort A,AE-S006-1,2026-02-10 00:00:00,Injection-site discomfort,Mild,Probably related,No,Resolved
+S007,SYN-GNEM-016,Cohort A,AE-S007-1,2025-06-05 00:00:00,Headache,Moderate,Unrelated,No,Resolved
+S008,SYN-GNEM-016,Cohort A,AE-S008-1,2025-03-20 00:00:00,Headache,Mild,Possibly related,No,Resolved
+S011,SYN-GNEM-016,Cohort A,AE-S011-1,2025-04-23 00:00:00,Upper respiratory infection,Mild,Possibly related,No,Ongoing
+S012,SYN-GNEM-016,Cohort A,AE-S012-1,2025-03-18 00:00:00,Upper respiratory infection,Severe,Possibly related,No,Resolved
+S013,SYN-GNEM-016,Cohort A,AE-S013-1,2025-07-25 00:00:00,Headache,Mild,Unrelated,No,Ongoing
+S014,SYN-GNEM-016,Cohort A,AE-S014-1,2025-03-15 00:00:00,Headache,Mild,Possibly related,No,Ongoing
+S016,SYN-GNEM-016,Cohort A,AE-S016-1,2025-05-17 00:00:00,Upper respiratory infection,Moderate,Unrelated,No,Ongoing
+S018,SYN-GNEM-016,Cohort A,AE-S018-1,2025-04-09 00:00:00,Muscle discomfort,Moderate,Possibly related,No,Ongoing
+S022,SYN-GNEM-016,Cohort A,AE-S022-1,2026-01-16 00:00:00,Nausea,Moderate,Unrelated,No,Resolved
+S023,SYN-GNEM-016,Cohort A,AE-S023-1,2025-09-20 00:00:00,Fatigue,Severe,Unrelated,No,Ongoing
+S026,SYN-GNEM-016,Cohort A,AE-S026-1,2025-08-06 00:00:00,Nausea,Mild,Possibly related,No,Resolved
+S026,SYN-GNEM-016,Cohort A,AE-S026-2,2026-02-10 00:00:00,Fatigue,Mild,Possibly related,No,Resolved
+S027,SYN-GNEM-016,Cohort A,AE-S027-1,2025-04-24 00:00:00,Nausea,Mild,Unrelated,No,Ongoing
+S028,SYN-GNEM-016,Cohort A,AE-S028-1,2025-06-03 00:00:00,Muscle discomfort,Mild,Probably related,No,Resolved
+S032,SYN-GNEM-016,Cohort A,AE-S032-1,2025-08-02 00:00:00,Upper respiratory infection,Moderate,Possibly related,No,Ongoing
+S034,SYN-GNEM-016,Cohort A,AE-S034-1,2025-01-25 00:00:00,Muscle discomfort,Mild,Unrelated,No,Ongoing
+S034,SYN-GNEM-016,Cohort A,AE-S034-2,2025-07-23 00:00:00,Upper respiratory infection,Mild,Unrelated,No,Resolved
+S034,SYN-GNEM-016,Cohort A,AE-S034-3,2025-04-21 00:00:00,Injection-site discomfort,Mild,Possibly related,No,Ongoing
+S035,SYN-GNEM-016,Cohort A,AE-S035-1,2025-02-20 00:00:00,Muscle discomfort,Moderate,Possibly related,No,Ongoing
+S037,SYN-GNEM-016,Cohort A,AE-S037-1,2025-03-01 00:00:00,Headache,Mild,Probably related,No,Ongoing
+S039,SYN-GNEM-016,Cohort A,AE-S039-1,2025-03-04 00:00:00,Nausea,Moderate,Possibly related,No,Resolved
+S039,SYN-GNEM-016,Cohort A,AE-S039-2,2025-08-02 00:00:00,Nausea,Mild,Unrelated,No,Resolved
+S041,SYN-GNEM-016,Cohort B,AE-S041-1,2025-04-15 00:00:00,Nausea,Mild,Probably related,No,Resolved
+S042,SYN-GNEM-016,Cohort B,AE-S042-1,2025-05-09 00:00:00,Muscle discomfort,Moderate,Unrelated,No,Ongoing
+S046,SYN-GNEM-016,Cohort B,AE-S046-1,2025-03-14 00:00:00,Fatigue,Moderate,Probably related,No,Resolved
+S048,SYN-GNEM-016,Cohort B,AE-S048-1,2025-05-09 00:00:00,Nausea,Moderate,Probably related,No,Ongoing
+S048,SYN-GNEM-016,Cohort B,AE-S048-2,2025-05-03 00:00:00,Fatigue,Moderate,Probably related,No,Ongoing
+S049,SYN-GNEM-016,Cohort B,AE-S049-1,2025-08-02 00:00:00,Upper respiratory infection,Mild,Possibly related,No,Ongoing
+S051,SYN-GNEM-016,Cohort B,AE-S051-1,2025-03-14 00:00:00,Headache,Severe,Probably related,No,Resolved
+S053,SYN-GNEM-016,Cohort B,AE-S053-1,2025-05-25 00:00:00,Muscle discomfort,Mild,Unrelated,No,Resolved
+S053,SYN-GNEM-016,Cohort B,AE-S053-2,2026-02-17 00:00:00,Injection-site discomfort,Moderate,Possibly related,No,Resolved
+S055,SYN-GNEM-016,Cohort B,AE-S055-1,2025-04-06 00:00:00,Upper respiratory infection,Mild,Unrelated,No,Resolved
+S056,SYN-GNEM-016,Cohort B,AE-S056-1,2025-07-09 00:00:00,Nausea,Mild,Unrelated,No,Resolved
+S057,SYN-GNEM-016,Cohort B,AE-S057-1,2025-09-19 00:00:00,Muscle discomfort,Mild,Probably related,No,Ongoing
+S058,SYN-GNEM-016,Cohort B,AE-S058-1,2026-01-21 00:00:00,Nausea,Severe,Possibly related,No,Resolved
+S059,SYN-GNEM-016,Cohort B,AE-S059-1,2026-03-15 00:00:00,Nausea,Mild,Probably related,No,Ongoing
+S060,SYN-GNEM-016,Cohort B,AE-S060-1,2026-02-21 00:00:00,Fatigue,Mild,Probably related,No,Resolved
+S062,SYN-GNEM-016,Cohort B,AE-S062-1,2025-01-21 00:00:00,Upper respiratory infection,Mild,Possibly related,No,Resolved
+S062,SYN-GNEM-016,Cohort B,AE-S062-2,2025-07-26 00:00:00,Upper respiratory infection,Mild,Unrelated,No,Ongoing
+S064,SYN-GNEM-016,Cohort B,AE-S064-1,2025-07-21 00:00:00,Fatigue,Mild,Probably related,No,Ongoing
+S066,SYN-GNEM-016,Cohort B,AE-S066-1,2025-01-23 00:00:00,Fatigue,Mild,Possibly related,No,Ongoing
+S069,SYN-GNEM-016,Cohort B,AE-S069-1,2026-01-17 00:00:00,Fatigue,Mild,Unrelated,No,Ongoing
+S070,SYN-GNEM-016,Cohort B,AE-S070-1,2025-04-13 00:00:00,Nausea,Moderate,Probably related,No,Ongoing
+S072,SYN-GNEM-016,Cohort B,AE-S072-1,2025-04-14 00:00:00,Nausea,Mild,Probably related,No,Ongoing
+S073,SYN-GNEM-016,Cohort B,AE-S073-1,2025-02-16 00:00:00,Fatigue,Mild,Possibly related,No,Resolved
+S074,SYN-GNEM-016,Cohort B,AE-S074-1,2026-03-10 00:00:00,Muscle discomfort,Mild,Unrelated,No,Resolved
+S075,SYN-GNEM-016,Cohort B,AE-S075-1,2026-02-22 00:00:00,Headache,Mild,Unrelated,No,Ongoing
+S075,SYN-GNEM-016,Cohort B,AE-S075-2,2025-02-17 00:00:00,Injection-site discomfort,Mild,Probably related,No,Resolved
+S076,SYN-GNEM-016,Cohort B,AE-S076-1,2026-07-18 00:00:00,Injection-site discomfort,Moderate,Unrelated,No,Resolved
+S077,SYN-GNEM-016,Cohort B,AE-S077-1,2025-01-24 00:00:00,Injection-site discomfort,Mild,Possibly related,No,Resolved
+S078,SYN-GNEM-016,Cohort B,AE-S078-1,2026-01-11 00:00:00,Muscle discomfort,Mild,Possibly related,No,Resolved
+S078,SYN-GNEM-016,Cohort B,AE-S078-2,2025-02-15 00:00:00,Fatigue,Moderate,Probably related,No,Resolved
+S081,SYN-GNEM-016,Cohort C,AE-S081-1,2025-07-24 00:00:00,Nausea,Mild,Unrelated,No,Ongoing
+S083,SYN-GNEM-016,Cohort C,AE-S083-1,2025-04-23 00:00:00,Muscle discomfort,Moderate,Possibly related,No,Ongoing
+S083,SYN-GNEM-016,Cohort C,AE-S083-2,2025-02-23 00:00:00,Injection-site discomfort,Mild,Possibly related,No,Resolved
+S083,SYN-GNEM-016,Cohort C,AE-S083-3,2025-01-28 00:00:00,Fatigue,Mild,Probably related,No,Resolved
+S086,SYN-GNEM-016,Cohort C,AE-S086-1,2025-06-02 00:00:00,Headache,Mild,Probably related,No,Resolved
+S087,SYN-GNEM-016,Cohort C,AE-S087-1,2026-02-16 00:00:00,Upper respiratory infection,Mild,Probably related,No,Resolved
+S088,SYN-GNEM-016,Cohort C,AE-S088-1,2026-03-02 00:00:00,Upper respiratory infection,Mild,Possibly related,No,Resolved
+S092,SYN-GNEM-016,Cohort C,AE-S092-1,2026-02-08 00:00:00,Injection-site discomfort,Mild,Probably related,No,Resolved
+S094,SYN-GNEM-016,Cohort C,AE-S094-1,2025-02-14 00:00:00,Fatigue,Mild,Possibly related,No,Resolved
+S094,SYN-GNEM-016,Cohort C,AE-S094-2,2026-07-13 00:00:00,Injection-site discomfort,Mild,Probably related,No,Resolved
+S095,SYN-GNEM-016,Cohort C,AE-S095-1,2025-05-30 00:00:00,Upper respiratory infection,Mild,Possibly related,No,Resolved
+S096,SYN-GNEM-016,Cohort C,AE-S096-1,2025-09-09 00:00:00,Muscle discomfort,Moderate,Probably related,No,Resolved
+S096,SYN-GNEM-016,Cohort C,AE-S096-2,2025-04-13 00:00:00,Headache,Moderate,Possibly related,No,Resolved
+S096,SYN-GNEM-016,Cohort C,AE-S096-3,2025-06-18 00:00:00,Muscle discomfort,Mild,Possibly related,No,Ongoing
+S099,SYN-GNEM-016,Cohort C,AE-S099-1,2026-08-05 00:00:00,Nausea,Moderate,Probably related,No,Resolved
+S101,SYN-GNEM-016,Cohort C,AE-S101-1,2025-03-29 00:00:00,Upper respiratory infection,Mild,Unrelated,No,Resolved
+S103,SYN-GNEM-016,Cohort C,AE-S103-1,2026-07-08 00:00:00,Headache,Mild,Possibly related,No,Resolved
+S103,SYN-GNEM-016,Cohort C,AE-S103-2,2026-01-09 00:00:00,Nausea,Moderate,Probably related,No,Ongoing
+S105,SYN-GNEM-016,Cohort C,AE-S105-1,2025-01-31 00:00:00,Headache,Moderate,Possibly related,No,Resolved
+S105,SYN-GNEM-016,Cohort C,AE-S105-2,2025-04-26 00:00:00,Upper respiratory infection,Mild,Possibly related,No,Resolved
+S106,SYN-GNEM-016,Cohort C,AE-S106-1,2026-08-06 00:00:00,Nausea,Mild,Probably related,No,Resolved
+S107,SYN-GNEM-016,Cohort C,AE-S107-1,2026-08-14 00:00:00,Headache,Mild,Unrelated,No,Resolved
+S109,SYN-GNEM-016,Cohort C,AE-S109-1,2025-05-23 00:00:00,Headache,Severe,Possibly related,No,Ongoing
+S110,SYN-GNEM-016,Cohort C,AE-S110-1,2025-02-07 00:00:00,Fatigue,Moderate,Possibly related,No,Resolved
+S110,SYN-GNEM-016,Cohort C,AE-S110-2,2025-02-11 00:00:00,Headache,Mild,Possibly related,No,Resolved
+S111,SYN-GNEM-016,Cohort C,AE-S111-1,2025-01-31 00:00:00,Injection-site discomfort,Mild,Unrelated,No,Ongoing
+S112,SYN-GNEM-016,Cohort C,AE-S112-1,2025-03-21 00:00:00,Upper respiratory infection,Mild,Probably related,No,Resolved
+S113,SYN-GNEM-016,Cohort C,AE-S113-1,2025-05-05 00:00:00,Headache,Moderate,Possibly related,No,Ongoing
+S114,SYN-GNEM-016,Cohort C,AE-S114-1,2025-06-17 00:00:00,Headache,Mild,Probably related,No,Resolved
+S115,SYN-GNEM-016,Cohort C,AE-S115-1,2026-01-20 00:00:00,Fatigue,Moderate,Unrelated,No,Resolved
+S120,SYN-GNEM-016,Cohort C,AE-S120-1,2025-03-17 00:00:00,Fatigue,Mild,Possibly related,No,Resolved
